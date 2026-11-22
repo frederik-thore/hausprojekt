@@ -142,9 +142,9 @@ window.HOUSE_PRODUCTS = {
       "detail": "Schrankkorpusse"
     },
     {
-      "name": "IKEA HAVSTORP",
-      "detail": "Fronten, beige",
-      "url": "https://www.ikea.com/de/de/p/havstorp-tuer-beige-40475261/"
+      "name": "IKEA NICKEBO",
+      "detail": "Fronten, graugrün mattiert",
+      "url": "https://www.ikea.com/de/de/p/nickebo-tuer-mattiert-graugruen-20562532/"
     },
     {
       "name": "IKEA HAMPHULT",
@@ -152,8 +152,9 @@ window.HOUSE_PRODUCTS = {
       "url": "https://www.ikea.com/de/de/p/hamphult-griff-eiche-40614243/"
     },
     {
-      "name": "IKEA HOLMARED",
-      "detail": "Holzarbeitsplatte"
+      "name": "IKEA PINNARP",
+      "detail": "Eschenfurnier, 3,8 cm stark, auf 83 cm zugeschnitten",
+      "url": "https://www.ikea.com/de/de/p/pinnarp-arbeitsplatte-esche-furnier-00372298/"
     },
     {
       "name": "Siemens WG44G2Z40",

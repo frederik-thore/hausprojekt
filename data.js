@@ -1,5 +1,5 @@
 window.HOUSE_DATA = {
-  "version": 110,
+  "version": 111,
   "date": "2026-11-22",
   "rooms": [
     {
@@ -57,10 +57,10 @@ window.HOUSE_DATA = {
       "id": "hwr",
       "title": "Hauswirtschaftsraum",
       "floor": "EG",
-      "summary": "Beige HAVSTORP-Fronten mit Eichengriffen, Siemens-Waschturm und aktualisierte Haustechnik.",
+      "summary": "Matt graugrüne NICKEBO-Fronten, HAMPHULT-Griffe aus Eiche und eine PINNARP-Arbeitsplatte aus Eschenfurnier.",
       "facts": [
-        "IKEA METOD mit glatten HAVSTORP-Fronten in Beige und HAMPHULT-Griffen aus Eiche, 146 mm",
-        "Bestehende Schrankaufteilung und HOLMARED-Arbeitsplatte bleiben erhalten",
+        "IKEA METOD mit NICKEBO in Graugrün mattiert und HAMPHULT-Griffen aus Eiche, 146 mm",
+        "PINNARP Eschenfurnier, auf 83 × 63,5 cm zugeschnitten, 3,8 cm stark",
         "Waschmaschine Siemens WG44G2Z40: H × B × T 84,5 × 59,8 × 59 cm; mit Tür 63,6 cm tief",
         "Trockner Siemens WT47R440: H × B × T 84,2 × 59,8 × 61,3 cm; im Waschturm mit modelliertem Verbinder",
         "Vaillant uniTOWER VIH QW 190/7 E 18L: 59,5 × 60 cm Stellfläche; Gehäuse 190 cm laut Maßzeichnung, technisches Datenblatt nennt 195 cm Gesamthöhe",
@@ -684,7 +684,7 @@ window.HOUSE_DATA = {
     {
       "id": "hwr-standard-06",
       "room": "hwr",
-      "title": "Waschturm und neue HAVSTORP-Fronten",
+      "title": "Waschturm und graugrüne NICKEBO-Fronten",
       "lens": 18,
       "projection": "perspective",
       "variant": "standard"
