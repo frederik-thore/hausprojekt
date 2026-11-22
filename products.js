@@ -285,12 +285,17 @@ window.HOUSE_PRODUCTS = {
       "detail": "2 Schubladen, 35 × 35 × 35 cm, wandhängend"
     },
     {
+      "name": "IKEA PAX / VIKANES / ÅHEIM",
+      "detail": "149,8 × 37,4 × 236,4 cm, weiß mit Spiegeltür",
+      "url": "https://www.ikea.com/addon-app/storageone/pax/web/latest/de/de/?vpcSource=qr#/vpc/33MKPL6"
+    },
+    {
       "name": "IKEA PLATSA / FONNES",
-      "detail": "Schrank, 60 × 42 × 181 cm; FONNES-Tür 60 × 180 cm"
+      "detail": "Bisherige Variante · Schrank, 60 × 42 × 181 cm; FONNES-Tür 60 × 180 cm"
     },
     {
       "name": "IKEA STUVA",
-      "detail": "Roter Schrank und rote Aufbewahrungskiste, Bestand"
+      "detail": "Rote Aufbewahrungskiste. Roter Schrank in der bisherigen Variante."
     },
     {
       "name": "IKEA KALLAX / HOLMARED",

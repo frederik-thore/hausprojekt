@@ -1,6 +1,6 @@
 {
-  "version": 109,
-  "date": "2026-11-13",
+  "version": 110,
+  "date": "2026-11-22",
   "rooms": [
     {
       "id": "aussen",
@@ -115,12 +115,12 @@
       "id": "kind-freja",
       "title": "Frejas Zimmer",
       "floor": "OG",
-      "summary": "Frejas Zimmer mit schwebendem EKET, PLATSA und kompakter Arbeitsecke am Fenster.",
+      "summary": "Frejas Zimmer mit PAX an der Schrankwand und Arbeitsecke am Fenster.",
       "facts": [
         "MALM 140 × 200 cm mit fliederfarbenen Kissen",
         "EKET mit 2 Schubladen: 35 × 35 × 35 cm, 10 cm Bodenfreiheit",
-        "PLATSA mit FONNES: 60 × 42 × 181 cm",
-        "Roter STUVA und rote Kiste bleiben erhalten",
+        "PAX zwischen Tür und KALLAX, 149,8 × 37,4 × 236,4 cm, zwei weiße VIKANES-Türen und eine ÅHEIM-Spiegeltür",
+        "Vergleichsvariante mit PLATSA/FONNES und rotem STUVA",
         "KALLAX 4 × 2 mit HOLMARED-Holzarbeitsplatte",
         "TROTTEN elektrisch: Eschenachbildung/weiß, 120 × 70 cm, dargestellt auf 71 cm Höhe",
         "RÅSKOG weiß: 35 × 45 × 77 cm, rechts am Schreibtisch",
@@ -936,6 +936,62 @@
       "lens": 18,
       "projection": "perspective",
       "variant": "standard"
+    },
+    {
+      "id": "kind-freja-pax-01",
+      "room": "kind-freja",
+      "title": "Vom Eingang · neue Aufteilung",
+      "lens": 18.0,
+      "projection": "perspective",
+      "variant": "pax"
+    },
+    {
+      "id": "kind-freja-pax-02",
+      "room": "kind-freja",
+      "title": "Vom Fenster zum Bett",
+      "lens": 19.0,
+      "projection": "perspective",
+      "variant": "pax"
+    },
+    {
+      "id": "kind-freja-pax-03",
+      "room": "kind-freja",
+      "title": "KALLAX, PAX und GREJSIMOJS-Bodenkissen",
+      "lens": 18,
+      "projection": "perspective",
+      "variant": "pax"
+    },
+    {
+      "id": "kind-freja-pax-04",
+      "room": "kind-freja",
+      "title": "TROTTEN mit MacBook Neo und RÅSKOG",
+      "lens": 25.0,
+      "projection": "perspective",
+      "variant": "pax"
+    },
+    {
+      "id": "kind-freja-pax-05",
+      "room": "kind-freja",
+      "title": "Gesamter Raum",
+      "lens": 15.0,
+      "projection": "perspective",
+      "variant": "pax"
+    },
+    {
+      "id": "kind-freja-pax-06",
+      "room": "kind-freja",
+      "title": "Neue Anordnung im Hausgrundriss",
+      "lens": 50.0,
+      "projection": "orthographic",
+      "variant": "pax"
+    },
+    {
+      "id": "kind-freja-pax-07",
+      "room": "kind-freja",
+      "title": "Bett mit schwebendem EKET und Stauraum",
+      "lens": 22,
+      "projection": "perspective",
+      "variant": "pax"
     },
     {
       "id": "kind-freja-standard-01",
