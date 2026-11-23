@@ -1,6 +1,6 @@
 window.HOUSE_DATA = {
-  "version": 111,
-  "date": "2026-11-22",
+  "version": 112,
+  "date": "2026-11-23",
   "rooms": [
     {
       "id": "aussen",
@@ -108,7 +108,8 @@ window.HOUSE_DATA = {
         "Untere Dreierreihe: Unterkante ca. 6 cm über Boden, direkt über der Fußleiste",
         "Obere Zweierreihe: Unterkante ca. 122 cm; etwa 55 cm Platz zwischen den Reihen",
         "Rund 5 cm Abstand zur Dachschräge, senkrecht zur Schräge gemessen",
-        "Teppich LINUS Cream, rund, Ø 150 cm"
+        "Teppich LINUS Cream, rund, Ø 150 cm",
+        "Blaugrauer Musselinvorhang von Vertbaudet mit Tunnelzug, zwei Schals à 140 × 260 cm, auf Fensterhöhe bodennah gekürzt"
       ]
     },
     {

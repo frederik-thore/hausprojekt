@@ -274,6 +274,11 @@ window.HOUSE_PRODUCTS = {
       "name": "IKEA BARLAST",
       "detail": "Deckenleuchte",
       "url": "https://www.ikea.com/de/de/p/barlast-decken-wandleuchte-led-weiss-00525908/"
+    },
+    {
+      "name": "Vertbaudet Musselinvorhang",
+      "detail": "Blaugrau, Tunnelzug, zwei Schals à 140 × 260 cm",
+      "url": "https://www.vertbaudet.de/musselin-vorhang-mit-tunnelzug-lichtdurchlassig-halbtransparent-kinderzimmer-blaugrau.htm?ProductId=341010251&FiltreCouleur=0516&FiltreTaille=140x260"
     }
   ],
   "kind-freja": [
