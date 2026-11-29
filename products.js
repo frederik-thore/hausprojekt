@@ -287,12 +287,17 @@ window.HOUSE_PRODUCTS = {
       "detail": "Bett, 140 × 200 cm, Kissen in Flieder"
     },
     {
+      "name": "IKEA MALM · Kommode",
+      "detail": "Weiß, 4 Schubladen, 80 × 48 × 100 cm. In beiden neuen Anordnungen.",
+      "url": "https://www.ikea.com/de/de/p/malm-kommode-mit-4-schubladen-weiss-30403571/"
+    },
+    {
       "name": "IKEA EKET",
       "detail": "2 Schubladen, 35 × 35 × 35 cm, wandhängend"
     },
     {
       "name": "IKEA PAX / VIKANES / ÅHEIM",
-      "detail": "149,8 × 37,4 × 236,4 cm, weiß mit Spiegeltür",
+      "detail": "PAX-Variante · 149,8 × 37,4 × 236,4 cm, weiß mit Spiegeltür",
       "url": "https://www.ikea.com/addon-app/storageone/pax/web/latest/de/de/?vpcSource=qr#/vpc/33MKPL6"
     },
     {
@@ -301,7 +306,7 @@ window.HOUSE_PRODUCTS = {
     },
     {
       "name": "IKEA STUVA",
-      "detail": "Rote Aufbewahrungskiste. Roter Schrank in der bisherigen Variante."
+      "detail": "Roter Schrank in beiden neuen Anordnungen und in der PLATSA-Variante. Rote Aufbewahrungskiste."
     },
     {
       "name": "IKEA KALLAX / HOLMARED",

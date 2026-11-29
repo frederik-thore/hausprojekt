@@ -1,6 +1,6 @@
 {
-  "version": 112,
-  "date": "2026-11-23",
+  "version": 113,
+  "date": "2026-11-29",
   "rooms": [
     {
       "id": "aussen",
@@ -116,12 +116,14 @@
       "id": "kind-freja",
       "title": "Frejas Zimmer",
       "floor": "OG",
-      "summary": "Frejas Zimmer mit PAX an der Schrankwand und Arbeitsecke am Fenster.",
+      "summary": "Weiße MALM-Kommode, roter STUVA und KALLAX an der Schrankwand. Zwei Reihenfolgen zum Vergleichen.",
       "facts": [
         "MALM 140 × 200 cm mit fliederfarbenen Kissen",
         "EKET mit 2 Schubladen: 35 × 35 × 35 cm, 10 cm Bodenfreiheit",
-        "PAX zwischen Tür und KALLAX, 149,8 × 37,4 × 236,4 cm, zwei weiße VIKANES-Türen und eine ÅHEIM-Spiegeltür",
-        "Vergleichsvariante mit PLATSA/FONNES und rotem STUVA",
+        "Ab der Tür: MALM – STUVA – KALLAX. In der Alternative tauschen MALM und STUVA die Plätze.",
+        "IKEA MALM: weiße Kommode mit vier Schubladen, 80 × 48 × 100 cm",
+        "Abstände im Modell für beide neuen Anordnungen: ca. 6 cm zum geöffneten Türblatt, 5 cm zwischen MALM und STUVA und 11 cm zum KALLAX",
+        "Zwei frühere Planungen zum Vergleich: PAX und PLATSA/FONNES mit rotem STUVA",
         "KALLAX 4 × 2 mit HOLMARED-Holzarbeitsplatte",
         "TROTTEN elektrisch: Eschenachbildung/weiß, 120 × 70 cm, dargestellt auf 71 cm Höhe",
         "RÅSKOG weiß: 35 × 45 × 77 cm, rechts am Schreibtisch",
@@ -937,6 +939,118 @@
       "lens": 18,
       "projection": "perspective",
       "variant": "standard"
+    },
+    {
+      "id": "kind-freja-malm-stuva-01",
+      "room": "kind-freja",
+      "title": "Vom Eingang zur Schrankwand",
+      "lens": 18.0,
+      "projection": "perspective",
+      "variant": "malm-stuva"
+    },
+    {
+      "id": "kind-freja-malm-stuva-02",
+      "room": "kind-freja",
+      "title": "Vom Fenster zum Bett",
+      "lens": 19.0,
+      "projection": "perspective",
+      "variant": "malm-stuva"
+    },
+    {
+      "id": "kind-freja-malm-stuva-03",
+      "room": "kind-freja",
+      "title": "MALM, STUVA und KALLAX",
+      "lens": 18,
+      "projection": "perspective",
+      "variant": "malm-stuva"
+    },
+    {
+      "id": "kind-freja-malm-stuva-04",
+      "room": "kind-freja",
+      "title": "TROTTEN mit MacBook Neo und RÅSKOG",
+      "lens": 25.0,
+      "projection": "perspective",
+      "variant": "malm-stuva"
+    },
+    {
+      "id": "kind-freja-malm-stuva-05",
+      "room": "kind-freja",
+      "title": "Gesamter Raum",
+      "lens": 15.0,
+      "projection": "perspective",
+      "variant": "malm-stuva"
+    },
+    {
+      "id": "kind-freja-malm-stuva-06",
+      "room": "kind-freja",
+      "title": "Anordnung im Hausgrundriss",
+      "lens": 50.0,
+      "projection": "orthographic",
+      "variant": "malm-stuva"
+    },
+    {
+      "id": "kind-freja-malm-stuva-07",
+      "room": "kind-freja",
+      "title": "Bett mit schwebendem EKET und Stauraum",
+      "lens": 22,
+      "projection": "perspective",
+      "variant": "malm-stuva"
+    },
+    {
+      "id": "kind-freja-stuva-malm-01",
+      "room": "kind-freja",
+      "title": "Vom Eingang zur Schrankwand",
+      "lens": 18.0,
+      "projection": "perspective",
+      "variant": "stuva-malm"
+    },
+    {
+      "id": "kind-freja-stuva-malm-02",
+      "room": "kind-freja",
+      "title": "Vom Fenster zum Bett",
+      "lens": 19.0,
+      "projection": "perspective",
+      "variant": "stuva-malm"
+    },
+    {
+      "id": "kind-freja-stuva-malm-03",
+      "room": "kind-freja",
+      "title": "STUVA, MALM und KALLAX",
+      "lens": 18,
+      "projection": "perspective",
+      "variant": "stuva-malm"
+    },
+    {
+      "id": "kind-freja-stuva-malm-04",
+      "room": "kind-freja",
+      "title": "TROTTEN mit MacBook Neo und RÅSKOG",
+      "lens": 25.0,
+      "projection": "perspective",
+      "variant": "stuva-malm"
+    },
+    {
+      "id": "kind-freja-stuva-malm-05",
+      "room": "kind-freja",
+      "title": "Gesamter Raum",
+      "lens": 15.0,
+      "projection": "perspective",
+      "variant": "stuva-malm"
+    },
+    {
+      "id": "kind-freja-stuva-malm-06",
+      "room": "kind-freja",
+      "title": "Anordnung im Hausgrundriss",
+      "lens": 50.0,
+      "projection": "orthographic",
+      "variant": "stuva-malm"
+    },
+    {
+      "id": "kind-freja-stuva-malm-07",
+      "room": "kind-freja",
+      "title": "Bett mit schwebendem EKET und Stauraum",
+      "lens": 22,
+      "projection": "perspective",
+      "variant": "stuva-malm"
     },
     {
       "id": "kind-freja-pax-01",

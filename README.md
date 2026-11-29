@@ -2,7 +2,7 @@
 
 Öffentliche Übersicht: https://frederik-thore.github.io/hausprojekt/
 
-13 Bereiche, 156 Ansichten. Planungsstand 109 vom 13. November 2026. Das Arbeitszimmer enthält die Varianten Alltag mit Concept2 und Gäste mit 140 × 200 cm Bett, erhöhtem Tisch und eingeschobenem Stuhl.
+13 Bereiche, 159 Ansichten. Planungsstand 113 vom 29. November 2026. Das Arbeitszimmer enthält die Varianten Alltag mit Concept2 und Gäste mit 140 × 200 cm Bett, erhöhtem Tisch und eingeschobenem Stuhl.
 
 ## Nutzung
 
@@ -136,3 +136,7 @@ BRANÄS in die Nische zwischen Wanne und WC, VILTO auf die Fensterseite neben da
 ## Stand 109 · Handtuchhalter gedreht
 
 ENNS an derselben Position um 90 Grad gedreht. Badansichten und OG-Übersichten aktualisiert.
+
+## Stand 113 · Frejas Schrankwand
+
+Vier umschaltbare Anordnungen mit je sieben Perspektiven. Die beiden neuen Varianten verwenden eine weiße MALM-Kommode mit vier Schubladen (80 × 48 × 100 cm), den roten STUVA und das KALLAX-Regal. Ab der Tür lautet die Standardreihenfolge MALM – STUVA – KALLAX, in der Alternative STUVA – MALM – KALLAX. Die OG-Übersichten zeigen den neuen Standard.
