@@ -1,5 +1,5 @@
 window.HOUSE_DATA = {
-  "version": 113,
+  "version": 114,
   "date": "2026-11-29",
   "rooms": [
     {
@@ -120,7 +120,7 @@ window.HOUSE_DATA = {
       "facts": [
         "MALM 140 × 200 cm mit fliederfarbenen Kissen",
         "EKET mit 2 Schubladen: 35 × 35 × 35 cm, 10 cm Bodenfreiheit",
-        "Ab der Tür: MALM – STUVA – KALLAX. In der Alternative tauschen MALM und STUVA die Plätze.",
+        "Ab der Tür: STUVA – MALM – KALLAX. In der Alternative tauschen MALM und STUVA die Plätze.",
         "IKEA MALM: weiße Kommode mit vier Schubladen, 80 × 48 × 100 cm",
         "Abstände im Modell für beide neuen Anordnungen: ca. 6 cm zum geöffneten Türblatt, 5 cm zwischen MALM und STUVA und 11 cm zum KALLAX",
         "Zwei frühere Planungen zum Vergleich: PAX und PLATSA/FONNES mit rotem STUVA",
