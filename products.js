@@ -296,9 +296,22 @@ window.HOUSE_PRODUCTS = {
       "detail": "2 Schubladen, 35 × 35 × 35 cm, wandhängend"
     },
     {
-      "name": "IKEA PAX / VIKANES / ÅHEIM",
-      "detail": "PAX-Variante · 149,8 × 37,4 × 236,4 cm, weiß mit Spiegeltür",
-      "url": "https://www.ikea.com/addon-app/storageone/pax/web/latest/de/de/?vpcSource=qr#/vpc/33MKPL6"
+      "name": "IKEA PAX / ÅHEIM",
+      "detail": "Schrank · 149,8 × 37,4 × 236,4 cm, mit zwei Türblättern und einer Spiegeltür"
+    },
+    {
+      "name": "IKEA REINSVOLL",
+      "detail": "Glatte Front in hellem Graugrün mit runden Holzknöpfen",
+      "url": "https://www.ikea.com/de/de/p/reinsvoll-tuer-graugruen-90373793/"
+    },
+    {
+      "name": "IKEA GRIMO",
+      "detail": "Graugrüne Rahmenfront mit runden Holzknöpfen",
+      "url": "https://www.ikea.com/de/de/p/grimo-tuer-graugruen-70597119/"
+    },
+    {
+      "name": "IKEA VIKANES",
+      "detail": "Rotbraune Front mit integriertem Griff, Artikel 106.305.03"
     },
     {
       "name": "IKEA PLATSA / FONNES",

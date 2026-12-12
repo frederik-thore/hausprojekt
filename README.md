@@ -2,7 +2,7 @@
 
 Öffentliche Übersicht: https://frederik-thore.github.io/hausprojekt/
 
-13 Bereiche, 159 Ansichten. Planungsstand 114 vom 29. November 2026. Das Arbeitszimmer enthält die Varianten Alltag mit Concept2 und Gäste mit 140 × 200 cm Bett, erhöhtem Tisch und eingeschobenem Stuhl.
+13 Bereiche, 173 Ansichten. Planungsstand 115 vom 12. Dezember 2026. Frejas Zimmer bietet sechs Varianten mit je sieben Ansichten.
 
 ## Nutzung
 
@@ -144,3 +144,7 @@ Vier umschaltbare Anordnungen mit je sieben Perspektiven. Die beiden neuen Varia
 ## Stand 114 · Frejas Schrankwand
 
 Von der Tür aus folgen im Standard STUVA, MALM und KALLAX. Die Raumkarte und beide OG-Übersichten zeigen diese Reihenfolge.
+
+## Stand 115 · PAX-Fronten in Frejas Zimmer
+
+Drei PAX-Fronten mit je sieben Ansichten. REINSVOLL zeigt eine glatte Front in hellem Graugrün, GRIMO eine graugrüne Rahmenfront. Beide erhalten runde Holzknöpfe. VIKANES ist rotbraun mit integriertem Griff. Jede Variante kombiniert zwei Türblätter mit einer ÅHEIM-Spiegeltür. In der Bildansicht öffnet der Variantenwechsel jeweils dieselbe Perspektive. Links zur früheren PAX-Variante öffnen REINSVOLL. Beim Aufruf von Frejas Zimmer erscheint die Anordnung STUVA – MALM – KALLAX.
