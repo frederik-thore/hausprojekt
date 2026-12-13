@@ -1,5 +1,5 @@
 {
-  "version": 117,
+  "version": 118,
   "date": "2026-12-13",
   "rooms": [
     {
@@ -171,7 +171,7 @@
         "Nischenlösung: weißer Miele Guard M1 aufrecht mit angeschlossenem Schlauch und seitlich geparktem Rohr; offene Ansichten ohne Staubsauger",
         "Nischenlösung: Türen bei 90° etwa 11 cm vor der Nische; Beschlag- und Auszugsmontage vor Ort prüfen",
         "Nische: METOD 60 × 60 × 80 + 60 × 60 × 40 cm hinten; VOXTORP Eichenachbildung als festgelegte Ausführung. Beide Türen öffnen zur niedrigeren Wand",
-        "Spiegel: LINDBYN schwarz, 120 × 60 cm horizontal, mittig über dem Waschbecken",
+        "Panoramaspiegel nach AMR-Baubeschreibung: rechteckig, rahmenlos, mit geschliffenen Kanten, 200 × 100 cm. Mittig über dem Waschbecken, Unterkante ca. 125 cm über Fertigfußboden.",
         "Handtuchhalter: MyWIRE ENNS schwarz, freistehend schräg vor dem Fenster nahe der Badewanne",
         "Wäschekorb: BRANÄS Rattan 41 × 41 × 60 cm in der Nische zwischen Badewanne und WC",
         "Hocker: VILTO Birke, 40 × 32 × 25 cm auf der Fensterseite neben dem Waschbecken",
@@ -1248,7 +1248,7 @@
       "id": "bad-og-b4040-07",
       "room": "bad-og",
       "title": "Waschbecken und Fensterseite",
-      "lens": 24,
+      "lens": 21,
       "projection": "perspective",
       "variant": "standard"
     },
@@ -1327,7 +1327,7 @@
     {
       "id": "bad-og-nische-17",
       "room": "bad-og",
-      "title": "Waschplatz · LINDBYN und VILTO",
+      "title": "Waschplatz · Panoramaspiegel und VILTO",
       "lens": 25,
       "projection": "perspective",
       "variant": "standard"

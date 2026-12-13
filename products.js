@@ -489,9 +489,8 @@ window.HOUSE_PRODUCTS = {
       "detail": "Schwarz; genaue Serie nicht dokumentiert"
     },
     {
-      "name": "IKEA LINDBYN",
-      "detail": "Spiegel, schwarz, 120 × 60 cm",
-      "url": "https://www.ikea.com/de/de/p/lindbyn-spiegel-schwarz-30458610/"
+      "name": "Panoramaspiegel nach AMR-Baubeschreibung",
+      "detail": "200 × 100 cm, rechteckig und rahmenlos mit geschliffenen Kanten. Mittig über dem Waschbecken, Unterkante ca. 125 cm über Fertigfußboden."
     },
     {
       "name": "IKEA BRANÄS",

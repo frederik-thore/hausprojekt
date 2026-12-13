@@ -2,7 +2,7 @@
 
 Öffentliche Übersicht: https://frederik-thore.github.io/hausprojekt/
 
-13 Bereiche, 152 Ansichten. Planungsstand 117 vom 13. Dezember 2026. Frejas Zimmer zeigt REINSVOLL und STUVA – MALM – KALLAX mit je zehn Ansichten.
+13 Bereiche, 152 Ansichten. Planungsstand 118 vom 13. Dezember 2026. Frejas Zimmer zeigt REINSVOLL und STUVA – MALM – KALLAX mit je zehn Ansichten.
 
 ## Nutzung
 
@@ -156,3 +156,7 @@ Die ursprüngliche PAX-Planung mit weißen VIKANES-Fronten steht wieder mit alle
 ## Stand 117 · Frejas Zimmer mit REINSVOLL
 
 Frejas Zimmer öffnet mit REINSVOLL in hellem Graugrün und einer fliederfarbenen Truhe passend zum ALLY-Teppich. Als Alternative steht STUVA – MALM – KALLAX mit der roten Front zur Wahl. Die Wand hinter dem Bett ist in beiden Varianten weiß. Nach der ersten Ansicht der Schrankwand folgen drei neue Blickwinkel. Alte Links zu den früheren PAX-Fronten öffnen die entsprechende Ansicht mit REINSVOLL. Die Galerie im Obergeschoss beginnt mit einem neuen Blick vom Flur in Frejas Zimmer. Neu gerendert wurden auch beide OG-Übersichten, drei Ansichten von Henriks Zimmer, eine Schlafzimmeransicht und sechs Außenansichten.
+
+## Stand 118 · Panoramaspiegel im Familienbad
+
+Der rechteckige, rahmenlose Panoramaspiegel nach AMR-Baubeschreibung misst 200 × 100 cm und hat geschliffene Kanten. Er sitzt mittig über dem Waschbecken, mit der Unterkante ca. 125 cm über dem Fertigfußboden.
