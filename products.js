@@ -310,7 +310,12 @@ window.HOUSE_PRODUCTS = {
       "url": "https://www.ikea.com/de/de/p/grimo-tuer-graugruen-70597119/"
     },
     {
-      "name": "IKEA VIKANES",
+      "name": "IKEA VIKANES · Weiß",
+      "detail": "Weiße Front der ursprünglichen PAX-Planung",
+      "url": "https://www.ikea.com/addon-app/storageone/pax/web/latest/de/de/?vpcSource=qr#/vpc/33MKPL6"
+    },
+    {
+      "name": "IKEA VIKANES · Rotbraun",
       "detail": "Rotbraune Front mit integriertem Griff, Artikel 106.305.03"
     },
     {

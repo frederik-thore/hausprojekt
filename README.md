@@ -2,7 +2,7 @@
 
 Öffentliche Übersicht: https://frederik-thore.github.io/hausprojekt/
 
-13 Bereiche, 173 Ansichten. Planungsstand 115 vom 12. Dezember 2026. Frejas Zimmer bietet sechs Varianten mit je sieben Ansichten.
+13 Bereiche, 180 Ansichten. Planungsstand 116 vom 13. Dezember 2026. Frejas Zimmer bietet sieben Varianten mit je sieben Ansichten.
 
 ## Nutzung
 
@@ -147,4 +147,8 @@ Von der Tür aus folgen im Standard STUVA, MALM und KALLAX. Die Raumkarte und be
 
 ## Stand 115 · PAX-Fronten in Frejas Zimmer
 
-Drei PAX-Fronten mit je sieben Ansichten. REINSVOLL zeigt eine glatte Front in hellem Graugrün, GRIMO eine graugrüne Rahmenfront. Beide erhalten runde Holzknöpfe. VIKANES ist rotbraun mit integriertem Griff. Jede Variante kombiniert zwei Türblätter mit einer ÅHEIM-Spiegeltür. In der Bildansicht öffnet der Variantenwechsel jeweils dieselbe Perspektive. Links zur früheren PAX-Variante öffnen REINSVOLL. Beim Aufruf von Frejas Zimmer erscheint die Anordnung STUVA – MALM – KALLAX.
+Drei PAX-Fronten mit je sieben Ansichten. REINSVOLL zeigt eine glatte Front in hellem Graugrün, GRIMO eine graugrüne Rahmenfront. Beide erhalten runde Holzknöpfe. VIKANES ist rotbraun mit integriertem Griff. Jede Variante kombiniert zwei Türblätter mit einer ÅHEIM-Spiegeltür. In der Bildansicht öffnet der Variantenwechsel jeweils dieselbe Perspektive. Beim Aufruf von Frejas Zimmer erscheint die Anordnung STUVA – MALM – KALLAX.
+
+## Stand 116 · Weißer PAX im Vergleich
+
+Die ursprüngliche PAX-Planung mit weißen VIKANES-Fronten steht wieder mit allen sieben Ansichten zur Auswahl. Die Galerie beginnt mit dem Blick auf PAX und KALLAX. Bestehende Links öffnen die dazugehörigen Bilder der weißen Variante. REINSVOLL, GRIMO und VIKANES Rotbraun sind weiterhin im Bildvergleich verfügbar.
