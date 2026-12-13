@@ -1,5 +1,5 @@
 window.HOUSE_DATA = {
-  "version": 122,
+  "version": 123,
   "date": "2026-12-13",
   "rooms": [
     {
@@ -383,6 +383,358 @@ window.HOUSE_DATA = {
       "lens": 45.0,
       "projection": "orthographic",
       "variant": "aussen-greige"
+    },
+    {
+      "id": "aussen-creme-01",
+      "room": "aussen",
+      "title": "Gesamthaus · Nordost",
+      "lens": 24.0,
+      "projection": "orthographic",
+      "variant": "aussen-creme"
+    },
+    {
+      "id": "aussen-creme-02",
+      "room": "aussen",
+      "title": "Gesamthaus · Südwest",
+      "lens": 24.0,
+      "projection": "orthographic",
+      "variant": "aussen-creme"
+    },
+    {
+      "id": "aussen-creme-03",
+      "room": "aussen",
+      "title": "Südwest / Südost",
+      "lens": 50.0,
+      "projection": "orthographic",
+      "variant": "aussen-creme"
+    },
+    {
+      "id": "aussen-creme-04",
+      "room": "aussen",
+      "title": "Nordost / Nordwest",
+      "lens": 50.0,
+      "projection": "orthographic",
+      "variant": "aussen-creme"
+    },
+    {
+      "id": "aussen-creme-05",
+      "room": "aussen",
+      "title": "Carport · Zufahrt",
+      "lens": 35.0,
+      "projection": "perspective",
+      "variant": "aussen-creme"
+    },
+    {
+      "id": "aussen-creme-06",
+      "room": "aussen",
+      "title": "Carport · Dachbegrünung",
+      "lens": 50.0,
+      "projection": "orthographic",
+      "variant": "aussen-creme"
+    },
+    {
+      "id": "aussen-creme-07",
+      "room": "aussen",
+      "title": "Garten von der Straße",
+      "lens": 45.0,
+      "projection": "perspective",
+      "variant": "aussen-creme"
+    },
+    {
+      "id": "aussen-creme-08",
+      "room": "aussen",
+      "title": "Terrasse und Pergola",
+      "lens": 48.0,
+      "projection": "perspective",
+      "variant": "aussen-creme"
+    },
+    {
+      "id": "aussen-creme-09",
+      "room": "aussen",
+      "title": "Dach und Photovoltaik",
+      "lens": 50.0,
+      "projection": "orthographic",
+      "variant": "aussen-creme"
+    },
+    {
+      "id": "aussen-creme-10",
+      "room": "aussen",
+      "title": "Fassade · Materialdetails",
+      "lens": 50.0,
+      "projection": "orthographic",
+      "variant": "aussen-creme"
+    },
+    {
+      "id": "aussen-creme-11",
+      "room": "aussen",
+      "title": "Grundstück · Übersicht",
+      "lens": 45.0,
+      "projection": "orthographic",
+      "variant": "aussen-creme"
+    },
+    {
+      "id": "aussen-hellgrau-01",
+      "room": "aussen",
+      "title": "Gesamthaus · Nordost",
+      "lens": 24.0,
+      "projection": "orthographic",
+      "variant": "aussen-hellgrau"
+    },
+    {
+      "id": "aussen-hellgrau-02",
+      "room": "aussen",
+      "title": "Gesamthaus · Südwest",
+      "lens": 24.0,
+      "projection": "orthographic",
+      "variant": "aussen-hellgrau"
+    },
+    {
+      "id": "aussen-hellgrau-03",
+      "room": "aussen",
+      "title": "Südwest / Südost",
+      "lens": 50.0,
+      "projection": "orthographic",
+      "variant": "aussen-hellgrau"
+    },
+    {
+      "id": "aussen-hellgrau-04",
+      "room": "aussen",
+      "title": "Nordost / Nordwest",
+      "lens": 50.0,
+      "projection": "orthographic",
+      "variant": "aussen-hellgrau"
+    },
+    {
+      "id": "aussen-hellgrau-05",
+      "room": "aussen",
+      "title": "Carport · Zufahrt",
+      "lens": 35.0,
+      "projection": "perspective",
+      "variant": "aussen-hellgrau"
+    },
+    {
+      "id": "aussen-hellgrau-06",
+      "room": "aussen",
+      "title": "Carport · Dachbegrünung",
+      "lens": 50.0,
+      "projection": "orthographic",
+      "variant": "aussen-hellgrau"
+    },
+    {
+      "id": "aussen-hellgrau-07",
+      "room": "aussen",
+      "title": "Garten von der Straße",
+      "lens": 45.0,
+      "projection": "perspective",
+      "variant": "aussen-hellgrau"
+    },
+    {
+      "id": "aussen-hellgrau-08",
+      "room": "aussen",
+      "title": "Terrasse und Pergola",
+      "lens": 48.0,
+      "projection": "perspective",
+      "variant": "aussen-hellgrau"
+    },
+    {
+      "id": "aussen-hellgrau-09",
+      "room": "aussen",
+      "title": "Dach und Photovoltaik",
+      "lens": 50.0,
+      "projection": "orthographic",
+      "variant": "aussen-hellgrau"
+    },
+    {
+      "id": "aussen-hellgrau-10",
+      "room": "aussen",
+      "title": "Fassade · Materialdetails",
+      "lens": 50.0,
+      "projection": "orthographic",
+      "variant": "aussen-hellgrau"
+    },
+    {
+      "id": "aussen-hellgrau-11",
+      "room": "aussen",
+      "title": "Grundstück · Übersicht",
+      "lens": 45.0,
+      "projection": "orthographic",
+      "variant": "aussen-hellgrau"
+    },
+    {
+      "id": "aussen-sandgrau-01",
+      "room": "aussen",
+      "title": "Gesamthaus · Nordost",
+      "lens": 24.0,
+      "projection": "orthographic",
+      "variant": "aussen-sandgrau"
+    },
+    {
+      "id": "aussen-sandgrau-02",
+      "room": "aussen",
+      "title": "Gesamthaus · Südwest",
+      "lens": 24.0,
+      "projection": "orthographic",
+      "variant": "aussen-sandgrau"
+    },
+    {
+      "id": "aussen-sandgrau-03",
+      "room": "aussen",
+      "title": "Südwest / Südost",
+      "lens": 50.0,
+      "projection": "orthographic",
+      "variant": "aussen-sandgrau"
+    },
+    {
+      "id": "aussen-sandgrau-04",
+      "room": "aussen",
+      "title": "Nordost / Nordwest",
+      "lens": 50.0,
+      "projection": "orthographic",
+      "variant": "aussen-sandgrau"
+    },
+    {
+      "id": "aussen-sandgrau-05",
+      "room": "aussen",
+      "title": "Carport · Zufahrt",
+      "lens": 35.0,
+      "projection": "perspective",
+      "variant": "aussen-sandgrau"
+    },
+    {
+      "id": "aussen-sandgrau-06",
+      "room": "aussen",
+      "title": "Carport · Dachbegrünung",
+      "lens": 50.0,
+      "projection": "orthographic",
+      "variant": "aussen-sandgrau"
+    },
+    {
+      "id": "aussen-sandgrau-07",
+      "room": "aussen",
+      "title": "Garten von der Straße",
+      "lens": 45.0,
+      "projection": "perspective",
+      "variant": "aussen-sandgrau"
+    },
+    {
+      "id": "aussen-sandgrau-08",
+      "room": "aussen",
+      "title": "Terrasse und Pergola",
+      "lens": 48.0,
+      "projection": "perspective",
+      "variant": "aussen-sandgrau"
+    },
+    {
+      "id": "aussen-sandgrau-09",
+      "room": "aussen",
+      "title": "Dach und Photovoltaik",
+      "lens": 50.0,
+      "projection": "orthographic",
+      "variant": "aussen-sandgrau"
+    },
+    {
+      "id": "aussen-sandgrau-10",
+      "room": "aussen",
+      "title": "Fassade · Materialdetails",
+      "lens": 50.0,
+      "projection": "orthographic",
+      "variant": "aussen-sandgrau"
+    },
+    {
+      "id": "aussen-sandgrau-11",
+      "room": "aussen",
+      "title": "Grundstück · Übersicht",
+      "lens": 45.0,
+      "projection": "orthographic",
+      "variant": "aussen-sandgrau"
+    },
+    {
+      "id": "aussen-dunkelgrau-01",
+      "room": "aussen",
+      "title": "Gesamthaus · Nordost",
+      "lens": 24.0,
+      "projection": "orthographic",
+      "variant": "aussen-dunkelgrau"
+    },
+    {
+      "id": "aussen-dunkelgrau-02",
+      "room": "aussen",
+      "title": "Gesamthaus · Südwest",
+      "lens": 24.0,
+      "projection": "orthographic",
+      "variant": "aussen-dunkelgrau"
+    },
+    {
+      "id": "aussen-dunkelgrau-03",
+      "room": "aussen",
+      "title": "Südwest / Südost",
+      "lens": 50.0,
+      "projection": "orthographic",
+      "variant": "aussen-dunkelgrau"
+    },
+    {
+      "id": "aussen-dunkelgrau-04",
+      "room": "aussen",
+      "title": "Nordost / Nordwest",
+      "lens": 50.0,
+      "projection": "orthographic",
+      "variant": "aussen-dunkelgrau"
+    },
+    {
+      "id": "aussen-dunkelgrau-05",
+      "room": "aussen",
+      "title": "Carport · Zufahrt",
+      "lens": 35.0,
+      "projection": "perspective",
+      "variant": "aussen-dunkelgrau"
+    },
+    {
+      "id": "aussen-dunkelgrau-06",
+      "room": "aussen",
+      "title": "Carport · Dachbegrünung",
+      "lens": 50.0,
+      "projection": "orthographic",
+      "variant": "aussen-dunkelgrau"
+    },
+    {
+      "id": "aussen-dunkelgrau-07",
+      "room": "aussen",
+      "title": "Garten von der Straße",
+      "lens": 45.0,
+      "projection": "perspective",
+      "variant": "aussen-dunkelgrau"
+    },
+    {
+      "id": "aussen-dunkelgrau-08",
+      "room": "aussen",
+      "title": "Terrasse und Pergola",
+      "lens": 48.0,
+      "projection": "perspective",
+      "variant": "aussen-dunkelgrau"
+    },
+    {
+      "id": "aussen-dunkelgrau-09",
+      "room": "aussen",
+      "title": "Dach und Photovoltaik",
+      "lens": 50.0,
+      "projection": "orthographic",
+      "variant": "aussen-dunkelgrau"
+    },
+    {
+      "id": "aussen-dunkelgrau-10",
+      "room": "aussen",
+      "title": "Fassade · Materialdetails",
+      "lens": 50.0,
+      "projection": "orthographic",
+      "variant": "aussen-dunkelgrau"
+    },
+    {
+      "id": "aussen-dunkelgrau-11",
+      "room": "aussen",
+      "title": "Grundstück · Übersicht",
+      "lens": 45.0,
+      "projection": "orthographic",
+      "variant": "aussen-dunkelgrau"
     },
     {
       "id": "wohnen-standard-01",

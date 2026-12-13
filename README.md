@@ -2,7 +2,7 @@
 
 Öffentliche Übersicht: https://frederik-thore.github.io/hausprojekt/
 
-13 Bereiche, 172 Ansichten. Planungsstand 122 vom 13. Dezember 2026. Frejas Zimmer zeigt REINSVOLL und STUVA – MALM – KALLAX mit je zehn Ansichten.
+13 Bereiche, 216 Ansichten. Planungsstand 123 vom 13. Dezember 2026. Frejas Zimmer zeigt REINSVOLL und STUVA – MALM – KALLAX mit je zehn Ansichten.
 
 ## Nutzung
 
@@ -176,3 +176,8 @@ Beide Duschen zeigen VIGOUR V2 in Chrom mit Aufputzthermostat und Kopfbrause Ø 
 ## Stand 122 · Fugenfarben für Haus & Garten
 
 Für den Klinker Röben Moorbrand lehm-bunt stehen Mittelgrau (Standard) und helles Greige (#ADA498) zur Wahl. Beim Umschalten im geöffneten Bild bleibt die Perspektive in allen elf Ansichten erhalten. Der dunkle Sockel bleibt unverändert.
+
+
+## Stand 123 · Sechs Fugenfarben für Haus & Garten
+
+Greige (#ADA498) ist die Standardfarbe der Fugen bei Röben Moorbrand lehm-bunt. Zur Auswahl stehen außerdem Mittelgrau (#81888B), Beige / Creme (#DFD4C4), Hellgrau (#BAB9B5), Sandgrau (#A79D8E) und Dunkelgrau (#595959). Jede Farbe hat dieselben elf Ansichten. In der Großansicht führt der Farbwechsel zur passenden Perspektive.
