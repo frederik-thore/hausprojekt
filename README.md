@@ -2,7 +2,7 @@
 
 Öffentliche Übersicht: https://frederik-thore.github.io/hausprojekt/
 
-13 Bereiche, 152 Ansichten. Planungsstand 119 vom 13. Dezember 2026. Frejas Zimmer zeigt REINSVOLL und STUVA – MALM – KALLAX mit je zehn Ansichten.
+13 Bereiche, 152 Ansichten. Planungsstand 120 vom 13. Dezember 2026. Frejas Zimmer zeigt REINSVOLL und STUVA – MALM – KALLAX mit je zehn Ansichten.
 
 ## Nutzung
 
@@ -164,3 +164,7 @@ Der rechteckige, rahmenlose Panoramaspiegel nach AMR-Baubeschreibung misst 200 �
 ## Stand 119 · Spiegelposition im Familienbad
 
 Der rahmenlose Panoramaspiegel mit geschliffenen Kanten misst 180 × 100 cm. Auf der Heizkörperseite schließt die linke Spiegelkante bündig mit der Vormauerung ab. Rechts bleiben 20 cm frei. Die Unterkante liegt ca. 125 cm über Fertigfußboden.
+
+## Stand 120 · Duschbad im Erdgeschoss
+
+Der rahmenlose Flächenspiegel im Gäste-WC misst 50 × 100 cm, hat geschliffene Kanten und sitzt mittig über dem Waschtisch. Die Wandfliesen reichen bis ca. 1,50 m, in der Dusche bis zur Decke.

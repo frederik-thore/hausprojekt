@@ -1,5 +1,5 @@
 {
-  "version": 119,
+  "version": 120,
   "date": "2026-12-13",
   "rooms": [
     {
@@ -78,6 +78,8 @@
       "facts": [
         "VIGOUR derby V3",
         "Duschabtrennung an der 100-cm-Seite",
+        "Rahmenloser Flächenspiegel 50 × 100 cm mit geschliffenen Kanten, mittig über dem Waschtisch",
+        "Wandfliesen bis ca. 1,50 m, in der Dusche deckenhoch",
         "Fliesen und Beleuchtung nach aktuellem Modell",
         "Wandfliesen in hellem Greige, Bodenfliesen in dunklerem Greige"
       ]
@@ -727,8 +729,8 @@
     {
       "id": "bad-eg-standard-02",
       "room": "bad-eg",
-      "title": "Waschtisch",
-      "lens": 32.0,
+      "title": "Waschtisch mit Spiegel",
+      "lens": 17.0,
       "projection": "perspective",
       "variant": "standard"
     },

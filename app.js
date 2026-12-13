@@ -2,7 +2,15 @@
 const D=window.HOUSE_DATA, content=document.querySelector('#content'), viewer=document.querySelector('#viewer');
 const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let visibleViews=[],current=null,floor='Alle',lens='all',lastFocus=null;
-const asset=(v,thumb=false)=>`images/${v.id}${thumb?'-thumb':''}.webp?v=${(v.room==='bad-og'||['grundrisse-standard-02','grundrisse-standard-04'].includes(v.id))?'20261213d':'20261213b'}`;
+function asset(v,thumb=false){
+  let version='20261213b';
+  if(v.room==='bad-eg'||['grundrisse-standard-01','grundrisse-standard-03'].includes(v.id)){
+    version='20261213e';
+  }else if(v.room==='bad-og'||['grundrisse-standard-02','grundrisse-standard-04'].includes(v.id)){
+    version='20261213d';
+  }
+  return `images/${v.id}${thumb?'-thumb':''}.webp?v=${version}`;
+}
 const optics=v=>v.projection==='orthographic'?'Orthografisch':`${v.lens} mm`;
 const variantName=v=>({azurblau:'Azurblau',blassblau:'Blassblau',eukalyptusgrau:'Eukalyptusgrau',graphitschwarz:'Graphitschwarz',gaeste:'Gästebett',alltag:'Alltag · Rudergerät',standard:'Ursprüngliche Basis','zwei-sessel-nah':'Standard · Gesprächsrunde','zwei-sessel':'Bisher · 2 Sessel','ein-sessel':'Fensterseite · 1 Sessel'}[v]||'Festgelegter Stand');
 const frejaVariants = {

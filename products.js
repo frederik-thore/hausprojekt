@@ -417,7 +417,7 @@ window.HOUSE_PRODUCTS = {
     },
     {
       "name": "Wand- und Bodenfliesen",
-      "detail": "Wand helles Greige, Boden dunkleres Greige"
+      "detail": "Wand helles Greige bis ca. 1,50 m, in der Dusche deckenhoch. Boden dunkleres Greige."
     },
     {
       "name": "IKEA BARLAST",
@@ -427,6 +427,10 @@ window.HOUSE_PRODUCTS = {
     {
       "name": "VIGOUR derby V3",
       "detail": "Waschtisch mit Unterschrank"
+    },
+    {
+      "name": "Rahmenloser Flächenspiegel",
+      "detail": "50 × 100 cm mit geschliffenen Kanten, mittig über dem Waschtisch"
     },
     {
       "name": "Duschspot und Sanitärarmaturen",
