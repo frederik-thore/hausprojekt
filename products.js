@@ -489,8 +489,8 @@ window.HOUSE_PRODUCTS = {
       "detail": "Schwarz; genaue Serie nicht dokumentiert"
     },
     {
-      "name": "Panoramaspiegel nach AMR-Baubeschreibung",
-      "detail": "200 × 100 cm, rechteckig und rahmenlos mit geschliffenen Kanten. Mittig über dem Waschbecken, Unterkante ca. 125 cm über Fertigfußboden."
+      "name": "Panoramaspiegel",
+      "detail": "180 × 100 cm, rechteckig und rahmenlos mit geschliffenen Kanten. Auf der Heizkörperseite schließt die linke Spiegelkante bündig mit der Vormauerung ab. Rechts bleiben 20 cm frei. Die Unterkante liegt ca. 125 cm über Fertigfußboden."
     },
     {
       "name": "IKEA BRANÄS",
