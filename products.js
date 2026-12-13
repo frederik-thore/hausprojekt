@@ -288,7 +288,7 @@ window.HOUSE_PRODUCTS = {
     },
     {
       "name": "IKEA MALM · Kommode",
-      "detail": "Weiß, 4 Schubladen, 80 × 48 × 100 cm. In beiden neuen Anordnungen.",
+      "detail": "Weiß, 4 Schubladen, 80 × 48 × 100 cm. In der STUVA-Variante.",
       "url": "https://www.ikea.com/de/de/p/malm-kommode-mit-4-schubladen-weiss-30403571/"
     },
     {
@@ -305,26 +305,12 @@ window.HOUSE_PRODUCTS = {
       "url": "https://www.ikea.com/de/de/p/reinsvoll-tuer-graugruen-90373793/"
     },
     {
-      "name": "IKEA GRIMO",
-      "detail": "Graugrüne Rahmenfront mit runden Holzknöpfen",
-      "url": "https://www.ikea.com/de/de/p/grimo-tuer-graugruen-70597119/"
-    },
-    {
-      "name": "IKEA VIKANES · Weiß",
-      "detail": "Weiße Front der ursprünglichen PAX-Planung",
-      "url": "https://www.ikea.com/addon-app/storageone/pax/web/latest/de/de/?vpcSource=qr#/vpc/33MKPL6"
-    },
-    {
-      "name": "IKEA VIKANES · Rotbraun",
-      "detail": "Rotbraune Front mit integriertem Griff, Artikel 106.305.03"
-    },
-    {
-      "name": "IKEA PLATSA / FONNES",
-      "detail": "Bisherige Variante · Schrank, 60 × 42 × 181 cm; FONNES-Tür 60 × 180 cm"
+      "name": "Fliederfarbene Aufbewahrungstruhe",
+      "detail": "Im PAX-Standard, farblich auf den ALLY-Teppich abgestimmt"
     },
     {
       "name": "IKEA STUVA",
-      "detail": "Roter Schrank in beiden neuen Anordnungen und in der PLATSA-Variante. Rote Aufbewahrungskiste."
+      "detail": "Schrank und Aufbewahrungskiste mit roter Front in der STUVA-Variante."
     },
     {
       "name": "IKEA KALLAX / HOLMARED",
@@ -362,11 +348,6 @@ window.HOUSE_PRODUCTS = {
       "name": "IKEA GREJSIMOJS",
       "detail": "3 stapelbare Bodenkissen, bunt",
       "url": "https://www.ikea.com/de/de/p/grejsimojs-bodenkissen-3-teilig-stapelbar-bunt-90602011/"
-    },
-    {
-      "name": "MissPompadour Lila mit Lavendel",
-      "detail": "Bettwand, extramatt",
-      "url": "https://www.misspompadour.de/p/misspompadour-lila-mit-lavendel/die-wertvolle-1l/"
     },
     {
       "name": "IKEA BARLAST",
