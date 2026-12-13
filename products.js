@@ -433,8 +433,18 @@ window.HOUSE_PRODUCTS = {
       "detail": "50 × 100 cm mit geschliffenen Kanten, mittig über dem Waschtisch"
     },
     {
-      "name": "Duschspot und Sanitärarmaturen",
-      "detail": "Nach bestehendem Modell; genaue Produktzuordnung offen"
+      "name": "Duschspot",
+      "detail": "Nach bestehendem Modell"
+    },
+    {
+      "name": "VIGOUR V2",
+      "detail": "Duschsystem in Chrom mit Aufputzthermostat, schwenkbarem Arm, Kopfbrause Ø 260 mm und höhenverstellbarer Handbrause. Die runde Form und die helle Strahlfläche sind im Modell beispielhaft dargestellt.",
+      "url": "https://www.vigour.de/produkte/armaturen/duscharmaturen/duschsystem-v2-v2dso"
+    },
+    {
+      "name": "VIGOUR derby V3",
+      "detail": "Verchromter Einhandmischer, 160 mm hoch, 140 mm Ausladung, mit separatem Push-Down-Ventil.",
+      "url": "https://media.onlineplus.store/fe54953c29d526f3331ae0458e7e310d"
     }
   ],
   "bad-og": [
@@ -481,12 +491,23 @@ window.HOUSE_PRODUCTS = {
       "detail": "Waschbecken, 80 × 47 cm"
     },
     {
-      "name": "Globo FI024",
-      "detail": "Waschtischarmatur, weiß"
+      "name": "VIGOUR derby V3",
+      "detail": "Verchromter Einhandmischer, 160 mm hoch, 140 mm Ausladung, ohne Ablaufgarnitur.",
+      "url": "https://media.onlineplus.store/791d0af664da87184b2615dbfa2a840f"
+    },
+    {
+      "name": "VIGOUR V2",
+      "detail": "Duschsystem in Chrom mit Aufputzthermostat (150 mm Anschlussabstand), schwenkbarem Arm, Kopfbrause Ø 260 mm und höhenverstellbarer Handbrause. Die runde Form und die helle Strahlfläche sind im Modell beispielhaft dargestellt.",
+      "url": "https://www.vigour.de/produkte/armaturen/duscharmaturen/duschsystem-v2-v2dso"
     },
     {
       "name": "VIGOUR ONS170",
       "detail": "Badewanne"
+    },
+    {
+      "name": "VIGOUR derby V3",
+      "detail": "Verchromte Aufputz-Wannenarmatur mit seitlichem Hebel und mittigem Auslauf mit 175 mm Ausladung. Im Modell ist die Handbrause passend zur Dusche gestaltet.",
+      "url": "https://media.onlineplus.store/6278af4f901db092d59d2caf2606b50d"
     },
     {
       "name": "Handtuchheizkörper",

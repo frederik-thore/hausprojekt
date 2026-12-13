@@ -1,5 +1,5 @@
 {
-  "version": 120,
+  "version": 121,
   "date": "2026-12-13",
   "rooms": [
     {
@@ -77,6 +77,7 @@
       "summary": "Waschtisch, WC und Dusche im Erdgeschoss.",
       "facts": [
         "VIGOUR derby V3",
+        "Armaturen in Chrom: VIGOUR V2 in der Dusche und derby V3 am Waschtisch",
         "Duschabtrennung an der 100-cm-Seite",
         "Rahmenloser Flächenspiegel 50 × 100 cm mit geschliffenen Kanten, mittig über dem Waschtisch",
         "Wandfliesen bis ca. 1,50 m, in der Dusche deckenhoch",
@@ -162,6 +163,7 @@
       "summary": "Familienbad mit zwei ÄNGSJÖN-Hochschränken, Duschverglasung und METOD-Vorratsschrank in der Nische.",
       "facts": [
         "IKEA ÄNGSJÖN in Eichenachbildung: 35 cm tief, 195 cm hoch",
+        "Armaturen in Chrom: VIGOUR V2 in der Dusche und derby V3 an Waschbecken und Badewanne",
         "zwei 40-cm-Schränke; 10 cm Abstand zur Wand neben der Tür",
         "Wandhängend an der Eingangsseite der Duschrückwand; 20 cm Bodenfreiheit als Planungshöhe",
         "Zwischen den Schränken 4 mm Fuge; Türschwenkbereich frei",
@@ -767,6 +769,31 @@
       "variant": "standard"
     },
     {
+      "id": "bad-eg-detail-dusche",
+      "room": "bad-eg",
+      "title": "Dusche mit VIGOUR V2",
+      "lens": 17,
+      "projection": "perspective",
+      "variant": "standard",
+      "portrait": true
+    },
+    {
+      "id": "bad-eg-detail-waschtisch",
+      "room": "bad-eg",
+      "title": "Waschtischarmatur derby V3 mit Push-Down-Ventil",
+      "lens": 34,
+      "projection": "perspective",
+      "variant": "standard"
+    },
+    {
+      "id": "bad-eg-detail-brausen",
+      "room": "bad-eg",
+      "title": "Kopf- und Handbrause",
+      "lens": 19,
+      "projection": "perspective",
+      "variant": "standard"
+    },
+    {
       "id": "arbeiten-alltag-01",
       "room": "arbeiten",
       "title": "Gesamtansicht",
@@ -1339,6 +1366,55 @@
       "room": "bad-og",
       "title": "Fenster · DYTÅG rechts geparkt und Waschplatz",
       "lens": 23,
+      "projection": "perspective",
+      "variant": "standard"
+    },
+    {
+      "id": "bad-og-detail-dusche",
+      "room": "bad-og",
+      "title": "Dusche mit VIGOUR V2",
+      "lens": 19,
+      "projection": "perspective",
+      "variant": "standard",
+      "portrait": true
+    },
+    {
+      "id": "bad-og-detail-thermostat",
+      "room": "bad-og",
+      "title": "Duschthermostat und Anschlüsse",
+      "lens": 36,
+      "projection": "perspective",
+      "variant": "standard"
+    },
+    {
+      "id": "bad-og-detail-waschtisch",
+      "room": "bad-og",
+      "title": "Waschtischarmatur derby V3",
+      "lens": 39,
+      "projection": "perspective",
+      "variant": "standard"
+    },
+    {
+      "id": "bad-og-detail-wanne",
+      "room": "bad-og",
+      "title": "Wannenarmatur derby V3 im Detail",
+      "lens": 31,
+      "projection": "perspective",
+      "variant": "standard"
+    },
+    {
+      "id": "bad-og-detail-wannenset",
+      "room": "bad-og",
+      "title": "Wannenarmatur mit Handbrause",
+      "lens": 24,
+      "projection": "perspective",
+      "variant": "standard"
+    },
+    {
+      "id": "bad-og-detail-anschluesse",
+      "room": "bad-og",
+      "title": "Eckventile und Gewebeschläuche",
+      "lens": 37,
       "projection": "perspective",
       "variant": "standard"
     },

@@ -2,7 +2,7 @@
 
 Öffentliche Übersicht: https://frederik-thore.github.io/hausprojekt/
 
-13 Bereiche, 152 Ansichten. Planungsstand 120 vom 13. Dezember 2026. Frejas Zimmer zeigt REINSVOLL und STUVA – MALM – KALLAX mit je zehn Ansichten.
+13 Bereiche, 161 Ansichten. Planungsstand 121 vom 13. Dezember 2026. Frejas Zimmer zeigt REINSVOLL und STUVA – MALM – KALLAX mit je zehn Ansichten.
 
 ## Nutzung
 
@@ -11,7 +11,7 @@ Räume auswählen, Ansichten nach Bildausschnitt filtern und Bilder vergrößern
 ## Aktualisieren
 
 - `manifest.json` dokumentiert Räume, Fakten und Ansichten. `data.js` enthält dieselben Daten als Browser-Script.
-- Bilder liegen in `images/`: `<bild-id>.webp` (1800 × 1200) und `<bild-id>-thumb.webp` (720 × 480).
+- Bilder liegen in `images/` als `<bild-id>.webp` und `<bild-id>-thumb.webp`. Das Standardformat ist 1800 × 1200 mit einer Vorschau in 720 × 480. Die Armaturendetails haben 1440 × 960 mit einer Vorschau in 720 × 480. Für die beiden Duschansichten im Hochformat sind es 960 × 1600 und 432 × 720.
 - Für einzelne Räume nur die betroffenen Bilder und gegebenenfalls Fakten ersetzen. Bestehende Bild-IDs behalten; bei inhaltlich neuer Perspektive eine neue ID vergeben.
 - Versionsnummer und Datumsangaben bei neuen Modellständen gemeinsam aktualisieren. Frühere Stände bleiben in der Git-Historie erhalten.
 - GitHub Pages veröffentlicht aus dem Root-Verzeichnis des Branches `main`. Keine Zugangsdaten oder Build-Dienste nötig.
@@ -168,3 +168,7 @@ Der rahmenlose Panoramaspiegel mit geschliffenen Kanten misst 180 × 100 cm. Auf
 ## Stand 120 · Duschbad im Erdgeschoss
 
 Der rahmenlose Flächenspiegel im Gäste-WC misst 50 × 100 cm, hat geschliffene Kanten und sitzt mittig über dem Waschtisch. Die Wandfliesen reichen bis ca. 1,50 m, in der Dusche bis zur Decke.
+
+## Stand 121 · Armaturen im Duschbad und Familienbad
+
+Beide Duschen zeigen VIGOUR V2 in Chrom mit Aufputzthermostat und Kopfbrause Ø 260 mm. An den Waschplätzen und an der Badewanne sind verchromte Armaturen der Serie VIGOUR derby V3 vorgesehen. Am EG-Waschtisch ergänzt ein separates Push-Down-Ventil den Einhandmischer, am OG-Waschtisch ist die Armatur ohne Ablaufgarnitur vorgesehen. Neun Detailansichten ergänzen die Galerien beider Bäder, darunter zwei Duschansichten im Hochformat.
