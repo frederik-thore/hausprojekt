@@ -1,5 +1,5 @@
 {
-  "version": 121,
+  "version": 122,
   "date": "2026-12-13",
   "rooms": [
     {
@@ -295,6 +295,94 @@
       "lens": 45.0,
       "projection": "orthographic",
       "variant": "standard"
+    },
+    {
+      "id": "aussen-greige-01",
+      "room": "aussen",
+      "title": "Gesamthaus · Nordost",
+      "lens": 24.0,
+      "projection": "orthographic",
+      "variant": "aussen-greige"
+    },
+    {
+      "id": "aussen-greige-02",
+      "room": "aussen",
+      "title": "Gesamthaus · Südwest",
+      "lens": 24.0,
+      "projection": "orthographic",
+      "variant": "aussen-greige"
+    },
+    {
+      "id": "aussen-greige-03",
+      "room": "aussen",
+      "title": "Südwest / Südost",
+      "lens": 50.0,
+      "projection": "orthographic",
+      "variant": "aussen-greige"
+    },
+    {
+      "id": "aussen-greige-04",
+      "room": "aussen",
+      "title": "Nordost / Nordwest",
+      "lens": 50.0,
+      "projection": "orthographic",
+      "variant": "aussen-greige"
+    },
+    {
+      "id": "aussen-greige-05",
+      "room": "aussen",
+      "title": "Carport · Zufahrt",
+      "lens": 35.0,
+      "projection": "perspective",
+      "variant": "aussen-greige"
+    },
+    {
+      "id": "aussen-greige-06",
+      "room": "aussen",
+      "title": "Carport · Dachbegrünung",
+      "lens": 50.0,
+      "projection": "orthographic",
+      "variant": "aussen-greige"
+    },
+    {
+      "id": "aussen-greige-07",
+      "room": "aussen",
+      "title": "Garten von der Straße",
+      "lens": 45.0,
+      "projection": "perspective",
+      "variant": "aussen-greige"
+    },
+    {
+      "id": "aussen-greige-08",
+      "room": "aussen",
+      "title": "Terrasse und Pergola",
+      "lens": 48.0,
+      "projection": "perspective",
+      "variant": "aussen-greige"
+    },
+    {
+      "id": "aussen-greige-09",
+      "room": "aussen",
+      "title": "Dach und Photovoltaik",
+      "lens": 50.0,
+      "projection": "orthographic",
+      "variant": "aussen-greige"
+    },
+    {
+      "id": "aussen-greige-10",
+      "room": "aussen",
+      "title": "Fassade · Materialdetails",
+      "lens": 50.0,
+      "projection": "orthographic",
+      "variant": "aussen-greige"
+    },
+    {
+      "id": "aussen-greige-11",
+      "room": "aussen",
+      "title": "Grundstück · Übersicht",
+      "lens": 45.0,
+      "projection": "orthographic",
+      "variant": "aussen-greige"
     },
     {
       "id": "wohnen-standard-01",

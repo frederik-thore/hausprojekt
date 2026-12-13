@@ -2,7 +2,7 @@
 
 Öffentliche Übersicht: https://frederik-thore.github.io/hausprojekt/
 
-13 Bereiche, 161 Ansichten. Planungsstand 121 vom 13. Dezember 2026. Frejas Zimmer zeigt REINSVOLL und STUVA – MALM – KALLAX mit je zehn Ansichten.
+13 Bereiche, 172 Ansichten. Planungsstand 122 vom 13. Dezember 2026. Frejas Zimmer zeigt REINSVOLL und STUVA – MALM – KALLAX mit je zehn Ansichten.
 
 ## Nutzung
 
@@ -172,3 +172,7 @@ Der rahmenlose Flächenspiegel im Gäste-WC misst 50 × 100 cm, hat geschliffene
 ## Stand 121 · Armaturen im Duschbad und Familienbad
 
 Beide Duschen zeigen VIGOUR V2 in Chrom mit Aufputzthermostat und Kopfbrause Ø 260 mm. An den Waschplätzen und an der Badewanne sind verchromte Armaturen der Serie VIGOUR derby V3 vorgesehen. Am EG-Waschtisch ergänzt ein separates Push-Down-Ventil den Einhandmischer, am OG-Waschtisch ist die Armatur ohne Ablaufgarnitur vorgesehen. Neun Detailansichten ergänzen die Galerien beider Bäder, darunter zwei Duschansichten im Hochformat.
+
+## Stand 122 · Fugenfarben für Haus & Garten
+
+Für den Klinker Röben Moorbrand lehm-bunt stehen Mittelgrau (Standard) und helles Greige (#ADA498) zur Wahl. Beim Umschalten im geöffneten Bild bleibt die Perspektive in allen elf Ansichten erhalten. Der dunkle Sockel bleibt unverändert.
