@@ -1,0 +1,17 @@
+{
+  "name": "Unser Zuhause",
+  "short_name": "Hausspiel",
+  "lang": "de",
+  "start_url": "./spiel.html",
+  "display": "standalone",
+  "orientation": "landscape",
+  "theme_color": "#184843",
+  "background_color": "#184843",
+  "icons": [
+    {
+      "src": "hausspiel.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
