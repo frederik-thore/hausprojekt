@@ -305,8 +305,13 @@ window.HOUSE_PRODUCTS = {
       "url": "https://www.ikea.com/de/de/p/reinsvoll-tuer-graugruen-90373793/"
     },
     {
+      "name": "Gänseblümchenknöpfe · Design 2",
+      "detail": "4 × 4 cm, acht weiße Blütenblätter, gelbe Mitte. In der Variante PAX mit Blümchengriffen.",
+      "url": "https://www.etsy.com/de/listing/1853571484/ganseblumchen-knaufe-fur-schublade-oder"
+    },
+    {
       "name": "Fliederfarbene Aufbewahrungstruhe",
-      "detail": "Im PAX-Standard, farblich auf den ALLY-Teppich abgestimmt"
+      "detail": "In beiden PAX-Ausführungen, farblich auf den ALLY-Teppich abgestimmt"
     },
     {
       "name": "IKEA STUVA",

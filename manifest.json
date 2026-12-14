@@ -1,6 +1,6 @@
 {
-  "version": 123,
-  "date": "2026-12-13",
+  "version": 124,
+  "date": "2026-12-14",
   "rooms": [
     {
       "id": "aussen",
@@ -119,12 +119,13 @@
       "id": "kind-freja",
       "title": "Frejas Zimmer",
       "floor": "OG",
-      "summary": "Hellgraugrüner PAX mit REINSVOLL und fliederfarbener Truhe. Die Alternative zeigt STUVA, MALM und KALLAX.",
+      "summary": "Zwei PAX-Ausführungen mit REINSVOLL oder Blümchengriffen sowie STUVA – MALM – KALLAX im Vergleich.",
       "facts": [
         "MALM 140 × 200 cm mit fliederfarbenen Kissen",
         "EKET mit 2 Schubladen: 35 × 35 × 35 cm, 10 cm Bodenfreiheit",
         "Standard mit glatten REINSVOLL-Türen in hellem Graugrün, runden Holzknöpfen und einer ÅHEIM-Spiegeltür",
-        "Fliederfarbene Aufbewahrungstruhe im PAX-Standard, abgestimmt auf den ALLY-Teppich",
+        "Auf beiden PAX-Holztüren sitzen 4 × 4 cm große Blümchengriffe mit acht weißen Blütenblättern und gelber Mitte. Dazu kommt eine ÅHEIM-Spiegeltür.",
+        "Fliederfarbene Aufbewahrungstruhe in beiden PAX-Ausführungen, abgestimmt auf den ALLY-Teppich",
         "Alternative ab der Tür: roter STUVA, weiße MALM-Kommode mit vier Schubladen (80 × 48 × 100 cm) und KALLAX",
         "KALLAX 4 × 2 mit HOLMARED-Holzarbeitsplatte",
         "TROTTEN elektrisch: Eschenachbildung/weiß, 120 × 70 cm, dargestellt auf 71 cm Höhe",
@@ -134,7 +135,7 @@
         "LENDA elfenbeinweiß, bodenlang an weißer Gardinenstange",
         "MacBook Neo in Rosa, mittig auf dem TROTTEN",
         "GREJSIMOJS: drei gestapelte Bodenkissen vor dem KALLAX, Ø 58 / 45 / 32 cm",
-        "Wand hinter dem Bett in beiden Varianten weiß"
+        "Weiße Wand hinter dem Bett in allen drei Varianten"
       ]
     },
     {
@@ -1488,6 +1489,94 @@
       "lens": 22,
       "projection": "perspective",
       "variant": "pax-reinsvoll"
+    },
+    {
+      "id": "kind-freja-pax-blumen-03",
+      "room": "kind-freja",
+      "title": "PAX mit Blümchengriffen und ÅHEIM neben dem KALLAX",
+      "lens": 18,
+      "projection": "perspective",
+      "variant": "pax-blumen"
+    },
+    {
+      "id": "kind-freja-pax-blumen-08",
+      "room": "kind-freja",
+      "title": "Vom Bett zur Schrankwand und zum Fenster",
+      "lens": 19,
+      "projection": "perspective",
+      "variant": "pax-blumen"
+    },
+    {
+      "id": "kind-freja-pax-blumen-09",
+      "room": "kind-freja",
+      "title": "Vom Schreibtisch zu Bett und Schrank",
+      "lens": 18,
+      "projection": "perspective",
+      "variant": "pax-blumen"
+    },
+    {
+      "id": "kind-freja-pax-blumen-10",
+      "room": "kind-freja",
+      "title": "Schrankwand und Eingang von der Truhe aus",
+      "lens": 22,
+      "projection": "perspective",
+      "variant": "pax-blumen"
+    },
+    {
+      "id": "kind-freja-pax-blumen-01",
+      "room": "kind-freja",
+      "title": "Vom Eingang · neue Aufteilung",
+      "lens": 18.0,
+      "projection": "perspective",
+      "variant": "pax-blumen"
+    },
+    {
+      "id": "kind-freja-pax-blumen-02",
+      "room": "kind-freja",
+      "title": "Vom Fenster zum Bett",
+      "lens": 19.0,
+      "projection": "perspective",
+      "variant": "pax-blumen"
+    },
+    {
+      "id": "kind-freja-pax-blumen-04",
+      "room": "kind-freja",
+      "title": "TROTTEN mit MacBook Neo und RÅSKOG",
+      "lens": 25.0,
+      "projection": "perspective",
+      "variant": "pax-blumen"
+    },
+    {
+      "id": "kind-freja-pax-blumen-05",
+      "room": "kind-freja",
+      "title": "Gesamter Raum",
+      "lens": 15.0,
+      "projection": "perspective",
+      "variant": "pax-blumen"
+    },
+    {
+      "id": "kind-freja-pax-blumen-06",
+      "room": "kind-freja",
+      "title": "Neue Anordnung im Hausgrundriss",
+      "lens": 50.0,
+      "projection": "orthographic",
+      "variant": "pax-blumen"
+    },
+    {
+      "id": "kind-freja-pax-blumen-07",
+      "room": "kind-freja",
+      "title": "Bett mit schwebendem EKET und Stauraum",
+      "lens": 22,
+      "projection": "perspective",
+      "variant": "pax-blumen"
+    },
+    {
+      "id": "kind-freja-pax-blumen-11",
+      "room": "kind-freja",
+      "title": "Blümchengriffe im Detail",
+      "lens": 65,
+      "projection": "perspective",
+      "variant": "pax-blumen"
     },
     {
       "id": "kind-freja-stuva-malm-03",

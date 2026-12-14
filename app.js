@@ -12,11 +12,13 @@ const optics=v=>v.projection==='orthographic'?'Orthografisch':`${v.lens} mm`;
 const variantName=v=>({azurblau:'Azurblau',blassblau:'Blassblau',eukalyptusgrau:'Eukalyptusgrau',graphitschwarz:'Graphitschwarz',gaeste:'Gästebett',alltag:'Alltag · Rudergerät',standard:'Ursprüngliche Basis','zwei-sessel-nah':'Standard · Gesprächsrunde','zwei-sessel':'Bisher · 2 Sessel','ein-sessel':'Fensterseite · 1 Sessel'}[v]||'Festgelegter Stand');
 const frejaVariants = {
   'pax-reinsvoll': 'PAX · REINSVOLL',
+  'pax-blumen': 'PAX mit Blümchengriffen',
   'stuva-malm': 'STUVA – MALM – KALLAX',
 };
 const formerFrejaPaxVariants = ['pax', 'pax-grimo', 'pax-vikanes'];
 const frejaVariantNotes = {
   'pax-reinsvoll': 'Helles Graugrün mit glatter Front und runden Holzknöpfen. Die fliederfarbene Truhe greift den Farbton des ALLY-Teppichs auf.',
+  'pax-blumen': 'Auf den beiden Holztüren sitzen 4 × 4 cm große Gänseblümchenknöpfe mit acht weißen Blütenblättern und gelber Mitte. <a href="#/raum/kind-freja?variante=pax-blumen&amp;bild=kind-freja-pax-blumen-11">Griffe im Detail ansehen&nbsp;↗</a>',
   'stuva-malm': 'Ab der Tür folgen der rote STUVA, die weiße MALM-Kommode und das KALLAX-Regal.',
 };
 const exteriorVariants = {
@@ -88,7 +90,11 @@ function openView(id){
   const compare=$('#view-variants');
   compare.hidden=!['aussen','wohnen','kind-freja'].includes(r.id);
   compare.classList.toggle('exterior-variants',r.id==='aussen');
-  compare.setAttribute('aria-label',r.id==='aussen'?'Fugenfarben vergleichen':'Anordnung vergleichen');
+  const compareLabel = {
+    aussen: 'Fugenfarben vergleichen',
+    'kind-freja': 'Schrankvarianten vergleichen',
+  };
+  compare.setAttribute('aria-label',compareLabel[r.id]||'Anordnung vergleichen');
   const perspective=current.id.split('-').pop();
   compare.innerHTML=compare.hidden?'':variants.map(variant=>{
     const candidates=D.views.filter(view=>view.room===r.id&&view.variant===variant);

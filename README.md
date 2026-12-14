@@ -2,7 +2,7 @@
 
 Öffentliche Übersicht: https://frederik-thore.github.io/hausprojekt/
 
-13 Bereiche, 216 Ansichten. Planungsstand 123 vom 13. Dezember 2026. Frejas Zimmer zeigt REINSVOLL und STUVA – MALM – KALLAX mit je zehn Ansichten.
+13 Bereiche, 227 Ansichten. Planungsstand 124 vom 14. Dezember 2026. Frejas Zimmer zeigt PAX mit REINSVOLL, PAX mit Blümchengriffen und STUVA – MALM – KALLAX.
 
 ## Nutzung
 
@@ -181,3 +181,7 @@ Für den Klinker Röben Moorbrand lehm-bunt stehen Mittelgrau (Standard) und hel
 ## Stand 123 · Sechs Fugenfarben für Haus & Garten
 
 Greige (#ADA498) ist die Standardfarbe der Fugen bei Röben Moorbrand lehm-bunt. Zur Auswahl stehen außerdem Mittelgrau (#81888B), Beige / Creme (#DFD4C4), Hellgrau (#BAB9B5), Sandgrau (#A79D8E) und Dunkelgrau (#595959). Jede Farbe hat dieselben elf Ansichten. In der Großansicht führt der Farbwechsel zur passenden Perspektive.
+
+## Stand 124 · Blümchengriffe für Frejas PAX
+
+Auf den beiden Holztüren der neuen PAX-Variante sitzen 4 × 4 cm große Gänseblümchenknöpfe mit acht weißen Blütenblättern und gelber Mitte. Zehn Perspektiven dienen dem direkten Vergleich mit REINSVOLL und STUVA – MALM – KALLAX. Eine zusätzliche Nahaufnahme zeigt die Griffe. [Gänseblümchenknöpfe · Design 2](https://www.etsy.com/de/listing/1853571484/ganseblumchen-knaufe-fur-schublade-oder)
