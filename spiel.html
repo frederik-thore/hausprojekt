@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="de"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<link rel="icon" href="data:,"><title>Unser Zuhause</title>  <script type="module" crossorigin src="/hausprojekt/index-C2VwprJe.js"></script>
+  <link rel="stylesheet" crossorigin href="/hausprojekt/index-DBA7PtRk.css">
+</head>
+<body>
+<canvas id="view"></canvas>
+<main id="menu">
+<section>
+<svg class="logo" viewBox="0 0 64 54" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 27 32 5l28 22M12 23v25h40V23"/><path fill="#ffc956" stroke="none" d="M32 40C8 23 31 18 32 28 33 18 56 23 32 40"/></svg>
+<h1>Unser<br>Zuhause</h1>
+<label for="spawn">Wo geht’s los?</label>
+<select id="spawn"><option>Garten</option><option>Wohnzimmer</option><option>Kinderzimmer 1</option><option>Kinderzimmer 2</option><option>Flur</option></select>
+<button id="play" disabled>Wird geladen …</button>
+</section>
+<div id="choices"><button data-kind="girl">Mädchen</button><button data-kind="boy">Junge</button></div>
+</main>
+<div id="pause" hidden><section><h2>Pause</h2><button id="resume">Weiterspielen</button><button id="reset">Zum Startpunkt</button><button id="home">Figur wechseln</button>
+<label>Empfindlichkeit <input id="sense" type="range" min="0.3" max="2" step="0.1" value="1"></label>
+<label>Grafik <select id="quality"><option value="1.6">Hoch</option><option value="1">Sparsam</option></select></label><small>WASD · Shift zum Rennen · Ziehen zum Umsehen<br>Leertaste zum Springen · E für Türen</small></section></div>
+<aside id="hint"></aside><div id="rotate">Bitte dreh dein iPhone ins Querformat.</div></body></html>

@@ -47,3 +47,10 @@
   #view-variants.exterior-variants ~ .viewer-body #image-stage { min-height: 0 }
   #view-variants.exterior-variants ~ .viewer-body #large-image { height: 100%; max-height: none }
 }
+
+header nav{align-items:center}
+header nav .spiel-link{display:inline-flex;align-items:center;gap:6px;padding:10px 14px;border-radius:20px;background:#1a544a;color:white;font-weight:700;white-space:nowrap}
+header nav .spiel-link span{font-size:.85em;color:#ffcf56}
+header nav .spiel-link:hover{background:#123d36;color:white}
+@media(max-width:700px){header nav{justify-content:space-between;gap:6px}header nav .spiel-link{padding:10px}}
+@media(max-width:385px){header nav a{font-size:11px}}
