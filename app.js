@@ -5,7 +5,7 @@ let visibleViews=[],current=null,floor='Alle',lens='all',lastFocus=null;
 function asset(v,thumb=false){
   const updatedBathView=v.room==='bad-eg'||v.room==='bad-og';
   const updatedFloorPlan=['grundrisse-standard-01','grundrisse-standard-02','grundrisse-standard-03','grundrisse-standard-04'].includes(v.id);
-  const version=updatedBathView||updatedFloorPlan?'20261213f':'20261213b';
+  const version=v.room==='bad-eg'||['flur-eg-standard-07','grundrisse-standard-01','grundrisse-standard-03'].includes(v.id)?'20261230':updatedBathView||updatedFloorPlan?'20261213f':'20261213b';
   return `images/${v.id}${thumb?'-thumb':''}.webp?v=${version}`;
 }
 const optics=v=>v.projection==='orthographic'?'Orthografisch':`${v.lens} mm`;
@@ -31,6 +31,7 @@ const exteriorVariants = {
 };
 const exteriorHero = D.views.find(v=>v.id==='aussen-greige-02');
 function variantLabel(v,r){
+  if(r.id==='bad-eg')return v==='offen'?'Tür geöffnet':'Tür geschlossen';
   if(r.id==='aussen')return exteriorVariants[v].label;
   if(r.id==='kind-freja')return frejaVariants[v];
   return variantName(v);
@@ -46,6 +47,7 @@ function exteriorNote(variant){
   return `<p class="variant-note exterior-note">Röben Moorbrand lehm-bunt · ${label} (${color}). <a href="#/raum/aussen?variante=${variant}&amp;bild=${detailId}">Fugenfarben in der Nahaufnahme vergleichen&nbsp;↗</a></p>`;
 }
 function variantsFor(r){
+  if(r.id==='bad-eg')return ['standard','offen'];
   if(r.id==='aussen')return Object.keys(exteriorVariants);
   if(r.id==='kind-freja')return Object.keys(frejaVariants);
   if(r.id==='arbeiten')return ['alltag','gaeste'];
@@ -71,7 +73,7 @@ function renderRoom(r,params){
     if(picture)params.set('bild',`kind-freja-pax-reinsvoll-${picture[1]}`);
     if(formerFrejaPaxVariants.includes(variant))variant='pax-reinsvoll';
   }
-  if(['aussen','kind-freja'].includes(r.id)&&!params.has('variante')){
+  if(['aussen','kind-freja','bad-eg'].includes(r.id)&&!params.has('variante')){
     variant=D.views.find(v=>v.room===r.id&&v.id===params.get('bild'))?.variant||variant;
   }
   if(r.id==='wohnen'&&variant==='zwei-sessel'){variant='zwei-sessel-nah';if(params.has('bild'))params.set('bild',params.get('bild').replace('zwei-sessel-','zwei-sessel-nah-'));}if(options.length&&!options.includes(variant))variant=options[0];const all=D.views.filter(v=>v.room===r.id&&(!options.length||v.variant===variant));visibleViews=all.filter(v=>lens==='all'||(lens==='plan'?v.projection==='orthographic':v.projection==='perspective'&&(lens==='wide'?v.lens<=24:lens==='normal'?v.lens>24&&v.lens<40:v.lens>=40)));
@@ -88,10 +90,11 @@ function openView(id){
   $('#view-title').textContent=current.title;
 
   const compare=$('#view-variants');
-  compare.hidden=!['aussen','wohnen','kind-freja'].includes(r.id);
+  compare.hidden=!['aussen','wohnen','kind-freja','bad-eg'].includes(r.id);
   compare.classList.toggle('exterior-variants',r.id==='aussen');
   const compareLabel = {
     aussen: 'Fugenfarben vergleichen',
+    'bad-eg': 'Duschtür öffnen oder schließen',
     'kind-freja': 'Schrankvarianten vergleichen',
   };
   compare.setAttribute('aria-label',compareLabel[r.id]||'Anordnung vergleichen');

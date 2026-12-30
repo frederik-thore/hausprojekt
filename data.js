@@ -1,6 +1,6 @@
 window.HOUSE_DATA = {
-  "version": 124,
-  "date": "2026-12-14",
+  "version": 125,
+  "date": "2026-12-30",
   "rooms": [
     {
       "id": "aussen",
@@ -78,7 +78,8 @@ window.HOUSE_DATA = {
       "facts": [
         "VIGOUR derby V3",
         "Armaturen in Chrom: VIGOUR V2 in der Dusche und derby V3 am Waschtisch",
-        "Duschabtrennung an der 100-cm-Seite",
+        "Dusche mit schräger Glastür, ca. 70 cm breit an der Waschtischkante und 90 cm am Festglas",
+        "Bei rund 75° Öffnung bleiben im Modell ca. 3 cm zwischen Glastür und WC.",
         "Rahmenloser Flächenspiegel 50 × 100 cm mit geschliffenen Kanten, mittig über dem Waschtisch",
         "Wandfliesen bis ca. 1,50 m, in der Dusche deckenhoch",
         "Fliesen und Beleuchtung nach aktuellem Modell",
@@ -1233,6 +1234,79 @@ window.HOUSE_DATA = {
       "lens": 19,
       "projection": "perspective",
       "variant": "standard"
+    },
+    {
+      "id": "bad-eg-offen-standard-01",
+      "room": "bad-eg",
+      "title": "Duschbad · Übersicht",
+      "lens": 22.0,
+      "projection": "perspective",
+      "variant": "offen"
+    },
+    {
+      "id": "bad-eg-offen-standard-02",
+      "room": "bad-eg",
+      "title": "Waschtisch mit Spiegel",
+      "lens": 17.0,
+      "projection": "perspective",
+      "variant": "offen"
+    },
+    {
+      "id": "bad-eg-offen-standard-03",
+      "room": "bad-eg",
+      "title": "Dusche",
+      "lens": 20.0,
+      "projection": "perspective",
+      "variant": "offen"
+    },
+    {
+      "id": "bad-eg-offen-standard-04",
+      "room": "bad-eg",
+      "title": "Boden und Wand",
+      "lens": 19.0,
+      "projection": "perspective",
+      "variant": "offen"
+    },
+    {
+      "id": "bad-eg-offen-standard-05",
+      "room": "bad-eg",
+      "title": "Duschbad · Draufsicht",
+      "lens": 50.0,
+      "projection": "orthographic",
+      "variant": "offen"
+    },
+    {
+      "id": "bad-eg-offen-standard-06",
+      "room": "bad-eg",
+      "title": "Duschbad · gesamte Raumaufteilung",
+      "lens": 18,
+      "projection": "perspective",
+      "variant": "offen"
+    },
+    {
+      "id": "bad-eg-offen-detail-dusche",
+      "room": "bad-eg",
+      "title": "Dusche mit VIGOUR V2",
+      "lens": 17,
+      "projection": "perspective",
+      "variant": "offen",
+      "portrait": true
+    },
+    {
+      "id": "bad-eg-offen-detail-waschtisch",
+      "room": "bad-eg",
+      "title": "Waschtischarmatur derby V3 mit Push-Down-Ventil",
+      "lens": 34,
+      "projection": "perspective",
+      "variant": "offen"
+    },
+    {
+      "id": "bad-eg-offen-detail-brausen",
+      "room": "bad-eg",
+      "title": "Kopf- und Handbrause",
+      "lens": 19,
+      "projection": "perspective",
+      "variant": "offen"
     },
     {
       "id": "arbeiten-alltag-01",

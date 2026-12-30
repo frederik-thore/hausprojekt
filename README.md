@@ -2,7 +2,7 @@
 
 Öffentliche Übersicht: https://frederik-thore.github.io/hausprojekt/
 
-13 Bereiche, 227 Ansichten. Planungsstand 124 vom 14. Dezember 2026. Frejas Zimmer zeigt PAX mit REINSVOLL, PAX mit Blümchengriffen und STUVA – MALM – KALLAX.
+13 Bereiche, 236 Ansichten. Planungsstand 125 vom 30. Dezember 2026. Frejas Zimmer zeigt PAX mit REINSVOLL, PAX mit Blümchengriffen und STUVA – MALM – KALLAX.
 
 ## Nutzung
 
@@ -185,3 +185,5 @@ Greige (#ADA498) ist die Standardfarbe der Fugen bei Röben Moorbrand lehm-bunt.
 ## Stand 124 · Blümchengriffe für Frejas PAX
 
 Auf den beiden Holztüren der neuen PAX-Variante sitzen 4 × 4 cm große Gänseblümchenknöpfe mit acht weißen Blütenblättern und gelber Mitte. Zehn Perspektiven dienen dem direkten Vergleich mit REINSVOLL und STUVA – MALM – KALLAX. Eine zusätzliche Nahaufnahme zeigt die Griffe. [Gänseblümchenknöpfe · Design 2](https://www.etsy.com/de/listing/1853571484/ganseblumchen-knaufe-fur-schublade-oder)
+
+Stand 125: Duschbad EG mit schräger Glastür zwischen Waschtischkante und Festglas. Die Duschbreite beträgt dort ca. 70 bzw. 90 cm. Über den Variantenwechsel lassen sich alle neun Blickwinkel mit geschlossener und geöffneter Tür vergleichen.
