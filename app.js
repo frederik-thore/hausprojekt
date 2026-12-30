@@ -1,63 +1,29 @@
 'use strict';
 const D=window.HOUSE_DATA, content=document.querySelector('#content'), viewer=document.querySelector('#viewer');
-// Ergänzung für den online gespeicherten Stand 125 des Duschbads.
+const bath=D.rooms.find(room=>room.id==='bad-eg');
 if(D.version===125){
-  const bath=D.rooms.find(room=>room.id==='bad-eg');
-  bath.facts.splice(3,1,'Waschtischkante 10 cm von der Wand neben der Tür entfernt','WC-Mittelachse 46 cm von der rechten Wand entfernt','Bei maximaler Öffnung bleiben in allen drei Varianten ca. 3 cm zwischen Glastür und WC.');
-  D.version=126;
+  bath.facts.splice(3,1,'Waschtischkante 10 cm von der Wand neben der Tür entfernt','WC-Mittelachse 46 cm von der rechten Wand entfernt','35 cm Festglas und 64,7 cm breite Glastür. Bei maximaler Öffnung bleiben 3 cm zum WC und 60,9 cm Durchgang am Waschtisch.');
+  D.version=129;
 }
-const showerSizes = [
-  {width:'39,2', closed:'standard', open:'offen', entry:'59,0', basin:'61,5', clear:'59,0', leaf:'60,7', angle:'76,7'},
-  {width:'35', closed:'fest-35', open:'fest-35-offen', entry:'61,3', basin:'60,9', clear:'60,9', leaf:'64,7', angle:'71,8'},
-  {width:'30', closed:'fest-30', open:'fest-30-offen', entry:'63,4', basin:'60,0', clear:'60,0', leaf:'69,4', angle:'66,5'}
-];
-const sizeFor = v=>showerSizes.find(s=>s.closed===v||s.open===v);
-const bath = D.rooms.find(room=>room.id==='bad-eg');
-if(D.version<=126){
-  const templates=D.views.filter(v=>v.room==='bad-eg'&&v.variant==='standard');
-  for(const size of showerSizes.slice(1)){
-    for(const variant of [size.closed,size.open]){
-      for(const v of templates)D.views.push({...v,variant,id:v.id.replace('bad-eg-','bad-eg-'+variant+'-')});
-    }
-  }
-  bath.facts[5]='Bei maximaler Öffnung bleiben in allen drei Varianten ca. 3 cm zwischen Glastür und WC.';
-  D.version=127;
-}
-if(D.version===127){
-  bath.facts[3]='Waschtischkante 10 cm von der Wand neben der Tür entfernt';
-  D.version=128;
-}
-function showerControls(variant,view){
-  const size=sizeFor(variant);
-  const isOpen=variant===size.open;
-  const chip=(target,label)=>{
-    const image=view?D.views.find(v=>v.room==='bad-eg'&&v.variant===target&&v.id.split('-').pop()===view.id.split('-').pop()):null;
-    const active=target===variant;
-    return '<a class="chip '+(active?'active':'')+'" href="#/raum/bad-eg?variante='+target+(image?'&amp;bild='+image.id:'')+'"'+(active?' aria-current="true"':'')+'>'+label+'</a>';
-  };
-  return '<div class="bath-controls"><div role="group" aria-label="Festglas"><strong>Festglas</strong>'+
-    showerSizes.map(s=>chip(isOpen?s.open:s.closed,s.width+' cm')).join('')+
-    '</div><div role="group" aria-label="Türstellung">'+chip(size.closed,'Tür geschlossen')+chip(size.open,'Tür geöffnet')+'</div></div>';
-}
-function showerNote(v){
-  const s=sizeFor(v);
-  const rows=[
-    ['Türblatt', 'leaf'],['Öffnungswinkel', 'angle'],['Am Wandprofil','entry'],
-    ['Am Waschbecken','basin'],['Nutzbarer Einstieg','clear']
-  ];
-  return `<section class="bath-study" aria-label="Vergleich der Durchgänge">
-  <div><h3>Durchgänge bei offener Tür</h3>
-  <table><thead><tr><th scope="col">Festglas</th>${showerSizes.map(c=>`<th scope="col" class="${s===c?'chosen':''}">${c.width} cm</th>`).join('')}</tr></thead>
-  <tbody>${rows.map(([label,key])=>`<tr><th scope="row">${label}</th>${showerSizes.map(c=>`<td class="${s===c?'chosen':''}">${c[key]}${key==='angle'?'°':''}</td>`).join('')}</tr>`).join('')}</tbody></table>
-  <p>Maße in cm. Bei 3 cm Abstand zum WC ist der Durchgang ${s===showerSizes[0]?'am Wandprofil':'am Waschbecken'} am engsten. Dort bleiben <strong>${s.clear} cm</strong> frei.</p></div>
-  <a href="duschbad-vergleich.png" target="_blank" rel="noopener"><img src="duschbad-vergleich.png" width="2400" height="1490" alt="Drei maßstäbliche Draufsichten mit den Abständen zwischen offener Tür, Wandprofil und Waschtisch.">Übersichtsskizze vergrößern ↗</a></section>`;
+function showerNote(){
+  return `<section class="bath-study" aria-label="Durchgänge im Duschbad">
+    <div><h3>Dusche mit 35 cm Festglas</h3>
+    <table><tbody>
+    <tr><th scope="row">Türblatt</th><td>64,7 cm</td></tr>
+    <tr><th scope="row">Öffnungswinkel</th><td>71,8°</td></tr>
+    <tr><th scope="row">Abstand zum WC</th><td>3,0 cm</td></tr>
+    <tr><th scope="row">Durchgang am Wandprofil</th><td>61,3 cm</td></tr>
+    <tr><th scope="row">Durchgang am Waschbecken</th><td>60,9 cm</td></tr>
+    </tbody></table>
+    <p>Bei maximal geöffneter Tür ist der Einstieg am Waschbecken am schmalsten.</p></div>
+    <a href="duschbad-35.png" target="_blank" rel="noopener"><img src="duschbad-35.png" width="1680" height="2284" alt="Draufsicht mit 35 cm Festglas und den Abständen am Wandprofil und am Waschtisch">Skizze vergrößern ↗</a></section>`;
 }
 const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let visibleViews=[],current=null,floor='Alle',lens='all',lastFocus=null;
 function asset(v,thumb=false){
   const updatedBathView=v.room==='bad-eg'||v.room==='bad-og';
   const updatedFloorPlan=['grundrisse-standard-01','grundrisse-standard-02','grundrisse-standard-03','grundrisse-standard-04'].includes(v.id);
-  const version=v.room==='bad-eg'?'20261230d':updatedBathView||updatedFloorPlan?'20261213f':'20261213b';
+  const version=v.room==='bad-eg'?'20261230e':updatedBathView||updatedFloorPlan?'20261213f':'20261213b';
   return `images/${v.id}${thumb?'-thumb':''}.webp?v=${version}`;
 }
 const optics=v=>v.projection==='orthographic'?'Orthografisch':`${v.lens} mm`;
@@ -83,7 +49,7 @@ const exteriorVariants = {
 };
 const exteriorHero = D.views.find(v=>v.id==='aussen-greige-02');
 function variantLabel(v,r){
-  if(r.id==='bad-eg')return sizeFor(v).width+' cm Festglas · '+(v===sizeFor(v).open?'Tür geöffnet':'Tür geschlossen');
+  if(r.id==='bad-eg')return v==='offen'?'Tür geöffnet':'Tür geschlossen';
   if(r.id==='aussen')return exteriorVariants[v].label;
   if(r.id==='kind-freja')return frejaVariants[v];
   return variantName(v);
@@ -99,7 +65,7 @@ function exteriorNote(variant){
   return `<p class="variant-note exterior-note">Röben Moorbrand lehm-bunt · ${label} (${color}). <a href="#/raum/aussen?variante=${variant}&amp;bild=${detailId}">Fugenfarben in der Nahaufnahme vergleichen&nbsp;↗</a></p>`;
 }
 function variantsFor(r){
-  if(r.id==='bad-eg')return showerSizes.flatMap(s=>[s.closed,s.open]);
+  if(r.id==='bad-eg')return ['standard','offen'];
   if(r.id==='aussen')return Object.keys(exteriorVariants);
   if(r.id==='kind-freja')return Object.keys(frejaVariants);
   if(r.id==='arbeiten')return ['alltag','gaeste'];
@@ -118,6 +84,10 @@ function galleryCard(v){
   return `<figure class="view-card"><button data-view="${v.id}" aria-label="${esc(v.title)} vergrößern"><img src="${asset(v,true)}" alt="${esc(v.title)}" loading="lazy" ${shape}><span class="expand">Vergrößern ↗︎</span></button><figcaption><span>${esc(v.title)}</span><span class="lens">${optics(v)}</span></figcaption></figure>`;
 }
 function renderRoom(r,params){
+  if(r.id==='bad-eg'){
+    if(params.has('bild'))params.set('bild',params.get('bild').replace(/^bad-eg-fest-\d+-/,'bad-eg-'));
+    if(params.get('variante')?.startsWith('fest-'))params.set('variante',params.get('variante').endsWith('-offen')?'offen':'standard');
+  }
   const options=variantsFor(r);
   let variant=params.get('variante')||options[0]||'standard';
   if(r.id==='kind-freja'){
@@ -129,7 +99,7 @@ function renderRoom(r,params){
     variant=D.views.find(v=>v.room===r.id&&v.id===params.get('bild'))?.variant||variant;
   }
   if(r.id==='wohnen'&&variant==='zwei-sessel'){variant='zwei-sessel-nah';if(params.has('bild'))params.set('bild',params.get('bild').replace('zwei-sessel-','zwei-sessel-nah-'));}if(options.length&&!options.includes(variant))variant=options[0];const all=D.views.filter(v=>v.room===r.id&&(!options.length||v.variant===variant));visibleViews=all.filter(v=>lens==='all'||(lens==='plan'?v.projection==='orthographic':v.projection==='perspective'&&(lens==='wide'?v.lens<=24:lens==='normal'?v.lens>24&&v.lens<40:v.lens>=40)));
-content.innerHTML=`<div class="breadcrumb"><a href="#/">← Alle Räume</a> &nbsp; / &nbsp; ${esc(r.floor)}</div><section class="room-head"><div><span class="eyebrow">${esc(r.floor)} · PLANUNGSSTAND ${D.version}</span><h1>${esc(r.title)}</h1><p>${esc(r.summary)}</p></div><div class="facts"><span class="eyebrow">IM AKTUELLEN MODELL</span><ul>${r.facts.map(f=>`<li>${esc(f)}</li>`).join('')}</ul></div></section>${productsFor(r).length?`<details class="room-products"><summary>Möbel & Produkte · ${productsFor(r).length} Einträge</summary>${productList(r)}</details>`:''}<section class="section"><div class="gallery-toolbar"><div>${r.id==='bad-eg'?showerControls(variant):options.length?`<div class="filters${r.id==='aussen'?' exterior-variants':''}" role="group" aria-label="${r.id==='aussen'?'Fugenfarbe':'Raumvariante'}">${options.map(v=>variantChip(r,v,variant===v)).join('')}</div>`:`<span class="eyebrow">${all.length} ANSICHTEN · RAUMPERSPEKTIVEN</span>`}</div><label>Bildausschnitt<select id="lens"><option value="all">Alle Ansichten</option><option value="wide">Weitwinkel · bis 24 mm</option><option value="normal">Perspektive · 25–39 mm</option><option value="detail">Fernansichten · ab 40 mm</option><option value="plan">Orthografisch / Draufsicht</option></select></label></div>${r.id==='bad-eg'?showerNote(variant):''}${r.id==='aussen'?exteriorNote(variant):''}${r.id==='kind-freja'?`<p class="variant-note">${frejaVariantNotes[variant]}</p>`:''}${r.id==='wohnen'?`<p class="variant-note">${variant==='standard'?'Bisheriger Stand als Referenz.':'Récamiere zur Fensterseite; '+(['zwei-sessel','zwei-sessel-nah'].includes(variant)?'zwei zum Sofa und zueinander ausgerichtete Sessel mit mittigem Couchtisch und freiem Parkett':'ein Sessel')+' am Übergang zum Essbereich. Sofa, KALLAX und Fernseher bleiben an denselben Wänden.'} ${variant==='zwei-sessel-nah'?'Der rechte Sessel ist für bessere Erreichbarkeit des Couchtischs 20 cm herangerückt. ':''}Beim Umschalten entsprechen sich die Ansichten in Reihenfolge, Kameraposition und Brennweite.</p>`:''}${r.id==='arbeiten'?`<p class="variant-note">${variant==='gaeste'?'Für Besuch: Bett 140 × 200 cm, Tisch auf 82 cm und Stuhl darunter eingeschoben. Die Alltagsvariante bleibt die Grundlage für weitere Planung.':'Alltag mit Concept2-Rudergerät. Für die Nutzung als Gästezimmer wird der Raum vorübergehend umgebaut.'}</p>`:''}<div class="gallery">${visibleViews.map(galleryCard).join('')||'<p class="empty">Für diesen Filter gibt es hier keine Ansicht.</p>'}</div><p class="small">Brennweiten beziehen sich auf die virtuelle Kamera. Weitwinkel zeigen mehr Raum, lassen Abstände aber größer wirken. Orthografische Ansichten helfen beim Vergleich der Anordnung.</p><nav class="room-nav" aria-label="Weitere Räume">${D.rooms.filter(o=>o.id!==r.id).map(o=>`<a href="#/raum/${o.id}">${esc(o.title)}</a>`).join('')}</nav></section>`;
+content.innerHTML=`<div class="breadcrumb"><a href="#/">← Alle Räume</a> &nbsp; / &nbsp; ${esc(r.floor)}</div><section class="room-head"><div><span class="eyebrow">${esc(r.floor)} · PLANUNGSSTAND ${D.version}</span><h1>${esc(r.title)}</h1><p>${esc(r.summary)}</p></div><div class="facts"><span class="eyebrow">IM AKTUELLEN MODELL</span><ul>${r.facts.map(f=>`<li>${esc(f)}</li>`).join('')}</ul></div></section>${productsFor(r).length?`<details class="room-products"><summary>Möbel & Produkte · ${productsFor(r).length} Einträge</summary>${productList(r)}</details>`:''}<section class="section"><div class="gallery-toolbar"><div>${options.length?`<div class="filters${r.id==='aussen'?' exterior-variants':''}" role="group" aria-label="${r.id==='aussen'?'Fugenfarbe':'Raumvariante'}">${options.map(v=>variantChip(r,v,variant===v)).join('')}</div>`:`<span class="eyebrow">${all.length} ANSICHTEN · RAUMPERSPEKTIVEN</span>`}</div><label>Bildausschnitt<select id="lens"><option value="all">Alle Ansichten</option><option value="wide">Weitwinkel · bis 24 mm</option><option value="normal">Perspektive · 25–39 mm</option><option value="detail">Fernansichten · ab 40 mm</option><option value="plan">Orthografisch / Draufsicht</option></select></label></div>${r.id==='bad-eg'?showerNote():''}${r.id==='aussen'?exteriorNote(variant):''}${r.id==='kind-freja'?`<p class="variant-note">${frejaVariantNotes[variant]}</p>`:''}${r.id==='wohnen'?`<p class="variant-note">${variant==='standard'?'Bisheriger Stand als Referenz.':'Récamiere zur Fensterseite; '+(['zwei-sessel','zwei-sessel-nah'].includes(variant)?'zwei zum Sofa und zueinander ausgerichtete Sessel mit mittigem Couchtisch und freiem Parkett':'ein Sessel')+' am Übergang zum Essbereich. Sofa, KALLAX und Fernseher bleiben an denselben Wänden.'} ${variant==='zwei-sessel-nah'?'Der rechte Sessel ist für bessere Erreichbarkeit des Couchtischs 20 cm herangerückt. ':''}Beim Umschalten entsprechen sich die Ansichten in Reihenfolge, Kameraposition und Brennweite.</p>`:''}${r.id==='arbeiten'?`<p class="variant-note">${variant==='gaeste'?'Für Besuch: Bett 140 × 200 cm, Tisch auf 82 cm und Stuhl darunter eingeschoben. Die Alltagsvariante bleibt die Grundlage für weitere Planung.':'Alltag mit Concept2-Rudergerät. Für die Nutzung als Gästezimmer wird der Raum vorübergehend umgebaut.'}</p>`:''}<div class="gallery">${visibleViews.map(galleryCard).join('')||'<p class="empty">Für diesen Filter gibt es hier keine Ansicht.</p>'}</div><p class="small">Brennweiten beziehen sich auf die virtuelle Kamera. Weitwinkel zeigen mehr Raum, lassen Abstände aber größer wirken. Orthografische Ansichten helfen beim Vergleich der Anordnung.</p><nav class="room-nav" aria-label="Weitere Räume">${D.rooms.filter(o=>o.id!==r.id).map(o=>`<a href="#/raum/${o.id}">${esc(o.title)}</a>`).join('')}</nav></section>`;
 $('#lens').value=lens;$('#lens').onchange=e=>{lens=e.target.value;renderRoom(r,params)};content.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>openView(b.dataset.view));const id=params.get('bild');if(id&&all.some(v=>v.id===id)){visibleViews=all;openView(id)}}
 function render(){if(viewer.open)viewer.close();const {room,params}=route();if(room)renderRoom(room,params);else renderHome()}
 function openView(id){
@@ -146,12 +116,12 @@ function openView(id){
   compare.classList.toggle('exterior-variants',r.id==='aussen');
   const compareLabel = {
     aussen: 'Fugenfarben vergleichen',
-    'bad-eg': 'Festglas und Türstellung vergleichen',
+    'bad-eg': 'Türstellung vergleichen',
     'kind-freja': 'Schrankvarianten vergleichen',
   };
   compare.setAttribute('aria-label',compareLabel[r.id]||'Anordnung vergleichen');
   const perspective=current.id.split('-').pop();
-  compare.innerHTML=compare.hidden?'':r.id==='bad-eg'?showerControls(current.variant,current):variants.map(variant=>{
+  compare.innerHTML=compare.hidden?'':variants.map(variant=>{
     const candidates=D.views.filter(view=>view.room===r.id&&view.variant===variant);
     const match=candidates.find(view=>view.id.split('-').pop()===perspective)||candidates[0];
     return variantChip(r,variant,current.variant===variant,match.id);
