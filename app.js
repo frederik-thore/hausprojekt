@@ -5,6 +5,45 @@ if(D.version===125){
   bath.facts.splice(3,1,'Waschtischkante 10 cm von der Wand neben der Tür entfernt','WC-Mittelachse 46 cm von der rechten Wand entfernt','35 cm Festglas und 64,7 cm breite Glastür. Bei maximaler Öffnung bleiben 3 cm zum WC und 60,9 cm Durchgang am Waschtisch.');
   D.version=129;
 }
+if(D.version===129){
+  const first=D.views.findIndex(v=>v.room==='flur-og');
+  const existing=D.views.filter(v=>v.room==='flur-og');
+  const additions=[
+  {
+    "id": "flur-og-standard-07",
+    "room": "flur-og",
+    "title": "Nische zwischen den Kinderzimmern",
+    "lens": 22,
+    "projection": "perspective",
+    "variant": "standard"
+  },
+  {
+    "id": "flur-og-standard-08",
+    "room": "flur-og",
+    "title": "Blick vom Treppenabsatz",
+    "lens": 18,
+    "projection": "perspective",
+    "variant": "standard"
+  },
+  {
+    "id": "flur-og-standard-09",
+    "room": "flur-og",
+    "title": "Nische und Türbereiche · Draufsicht",
+    "lens": 50,
+    "projection": "orthographic",
+    "variant": "standard"
+  }
+];
+  const withBilly=[...additions,...existing].map(v=>({...v,id:v.id.replace('standard','billy'),variant:'billy'}));
+  D.views.splice(first,existing.length,...additions,...existing,...withBilly);
+  D.rooms.find(r=>r.id==='flur-og').facts.unshift('Option mit vier weißen BILLY-Regalen (je 40 × 28 × 202 cm). Die 160 cm breite Reihe steht mittig in der 226 cm breiten Nische.');
+  D.version=130;
+  D.date='2026-12-31';
+}
+function hallNote(variant){
+  const info=variant==='billy'?'Links und rechts bleiben jeweils 33 cm bis zur Wand.':'Die Nische zwischen den Kinderzimmern bleibt frei.';
+  return `<p class="variant-note">${info} <a href="https://www.ikea.com/de/de/p/billy-buecherregal-weiss-50263838/" target="_blank" rel="noopener">BILLY bei IKEA ↗</a></p>`;
+}
 function showerNote(){
   return `<section class="bath-study" aria-label="Durchgänge im Duschbad">
     <div><h3>Dusche mit 35 cm Festglas</h3>
@@ -23,7 +62,7 @@ let visibleViews=[],current=null,floor='Alle',lens='all',lastFocus=null;
 function asset(v,thumb=false){
   const egOverview=['flur-eg-standard-07','grundrisse-standard-01','grundrisse-standard-03'].includes(v.id);
   const updatedFloorPlan=['grundrisse-standard-02','grundrisse-standard-04'].includes(v.id);
-  const version=egOverview?'20261230f':v.room==='bad-eg'?'20261230e':v.room==='bad-og'||updatedFloorPlan?'20261213f':'20261213b';
+  const version=v.room==='flur-og'?'20261231a':egOverview?'20261230f':v.room==='bad-eg'?'20261230e':v.room==='bad-og'||updatedFloorPlan?'20261213f':'20261213b';
   return `images/${v.id}${thumb?'-thumb':''}.webp?v=${version}`;
 }
 const optics=v=>v.projection==='orthographic'?'Orthografisch':`${v.lens} mm`;
@@ -49,6 +88,7 @@ const exteriorVariants = {
 };
 const exteriorHero = D.views.find(v=>v.id==='aussen-greige-02');
 function variantLabel(v,r){
+  if(r.id==='flur-og')return v==='billy'?'Mit 4 × BILLY':'Ohne Regale';
   if(r.id==='bad-eg')return v==='offen'?'Tür geöffnet':'Tür geschlossen';
   if(r.id==='aussen')return exteriorVariants[v].label;
   if(r.id==='kind-freja')return frejaVariants[v];
@@ -65,6 +105,7 @@ function exteriorNote(variant){
   return `<p class="variant-note exterior-note">Röben Moorbrand lehm-bunt · ${label} (${color}). <a href="#/raum/aussen?variante=${variant}&amp;bild=${detailId}">Fugenfarben in der Nahaufnahme vergleichen&nbsp;↗</a></p>`;
 }
 function variantsFor(r){
+  if(r.id==='flur-og')return ['standard','billy'];
   if(r.id==='bad-eg')return ['standard','offen'];
   if(r.id==='aussen')return Object.keys(exteriorVariants);
   if(r.id==='kind-freja')return Object.keys(frejaVariants);
@@ -95,11 +136,11 @@ function renderRoom(r,params){
     if(picture)params.set('bild',`kind-freja-pax-reinsvoll-${picture[1]}`);
     if(formerFrejaPaxVariants.includes(variant))variant='pax-reinsvoll';
   }
-  if(['aussen','kind-freja','bad-eg'].includes(r.id)&&!params.has('variante')){
+  if(['aussen','kind-freja','bad-eg','flur-og'].includes(r.id)&&!params.has('variante')){
     variant=D.views.find(v=>v.room===r.id&&v.id===params.get('bild'))?.variant||variant;
   }
   if(r.id==='wohnen'&&variant==='zwei-sessel'){variant='zwei-sessel-nah';if(params.has('bild'))params.set('bild',params.get('bild').replace('zwei-sessel-','zwei-sessel-nah-'));}if(options.length&&!options.includes(variant))variant=options[0];const all=D.views.filter(v=>v.room===r.id&&(!options.length||v.variant===variant));visibleViews=all.filter(v=>lens==='all'||(lens==='plan'?v.projection==='orthographic':v.projection==='perspective'&&(lens==='wide'?v.lens<=24:lens==='normal'?v.lens>24&&v.lens<40:v.lens>=40)));
-content.innerHTML=`<div class="breadcrumb"><a href="#/">← Alle Räume</a> &nbsp; / &nbsp; ${esc(r.floor)}</div><section class="room-head"><div><span class="eyebrow">${esc(r.floor)} · PLANUNGSSTAND ${D.version}</span><h1>${esc(r.title)}</h1><p>${esc(r.summary)}</p></div><div class="facts"><span class="eyebrow">IM AKTUELLEN MODELL</span><ul>${r.facts.map(f=>`<li>${esc(f)}</li>`).join('')}</ul></div></section>${productsFor(r).length?`<details class="room-products"><summary>Möbel & Produkte · ${productsFor(r).length} Einträge</summary>${productList(r)}</details>`:''}<section class="section"><div class="gallery-toolbar"><div>${options.length?`<div class="filters${r.id==='aussen'?' exterior-variants':''}" role="group" aria-label="${r.id==='aussen'?'Fugenfarbe':'Raumvariante'}">${options.map(v=>variantChip(r,v,variant===v)).join('')}</div>`:`<span class="eyebrow">${all.length} ANSICHTEN · RAUMPERSPEKTIVEN</span>`}</div><label>Bildausschnitt<select id="lens"><option value="all">Alle Ansichten</option><option value="wide">Weitwinkel · bis 24 mm</option><option value="normal">Perspektive · 25–39 mm</option><option value="detail">Fernansichten · ab 40 mm</option><option value="plan">Orthografisch / Draufsicht</option></select></label></div>${r.id==='bad-eg'?showerNote():''}${r.id==='aussen'?exteriorNote(variant):''}${r.id==='kind-freja'?`<p class="variant-note">${frejaVariantNotes[variant]}</p>`:''}${r.id==='wohnen'?`<p class="variant-note">${variant==='standard'?'Bisheriger Stand als Referenz.':'Récamiere zur Fensterseite; '+(['zwei-sessel','zwei-sessel-nah'].includes(variant)?'zwei zum Sofa und zueinander ausgerichtete Sessel mit mittigem Couchtisch und freiem Parkett':'ein Sessel')+' am Übergang zum Essbereich. Sofa, KALLAX und Fernseher bleiben an denselben Wänden.'} ${variant==='zwei-sessel-nah'?'Der rechte Sessel ist für bessere Erreichbarkeit des Couchtischs 20 cm herangerückt. ':''}Beim Umschalten entsprechen sich die Ansichten in Reihenfolge, Kameraposition und Brennweite.</p>`:''}${r.id==='arbeiten'?`<p class="variant-note">${variant==='gaeste'?'Für Besuch: Bett 140 × 200 cm, Tisch auf 82 cm und Stuhl darunter eingeschoben. Die Alltagsvariante bleibt die Grundlage für weitere Planung.':'Alltag mit Concept2-Rudergerät. Für die Nutzung als Gästezimmer wird der Raum vorübergehend umgebaut.'}</p>`:''}<div class="gallery">${visibleViews.map(galleryCard).join('')||'<p class="empty">Für diesen Filter gibt es hier keine Ansicht.</p>'}</div><p class="small">Brennweiten beziehen sich auf die virtuelle Kamera. Weitwinkel zeigen mehr Raum, lassen Abstände aber größer wirken. Orthografische Ansichten helfen beim Vergleich der Anordnung.</p><nav class="room-nav" aria-label="Weitere Räume">${D.rooms.filter(o=>o.id!==r.id).map(o=>`<a href="#/raum/${o.id}">${esc(o.title)}</a>`).join('')}</nav></section>`;
+content.innerHTML=`<div class="breadcrumb"><a href="#/">← Alle Räume</a> &nbsp; / &nbsp; ${esc(r.floor)}</div><section class="room-head"><div><span class="eyebrow">${esc(r.floor)} · PLANUNGSSTAND ${D.version}</span><h1>${esc(r.title)}</h1><p>${esc(r.summary)}</p></div><div class="facts"><span class="eyebrow">IM AKTUELLEN MODELL</span><ul>${r.facts.map(f=>`<li>${esc(f)}</li>`).join('')}</ul></div></section>${productsFor(r).length?`<details class="room-products"><summary>Möbel & Produkte · ${productsFor(r).length} Einträge</summary>${productList(r)}</details>`:''}<section class="section"><div class="gallery-toolbar"><div>${options.length?`<div class="filters${r.id==='aussen'?' exterior-variants':''}" role="group" aria-label="${r.id==='aussen'?'Fugenfarbe':'Raumvariante'}">${options.map(v=>variantChip(r,v,variant===v)).join('')}</div>`:`<span class="eyebrow">${all.length} ANSICHTEN · RAUMPERSPEKTIVEN</span>`}</div><label>Bildausschnitt<select id="lens"><option value="all">Alle Ansichten</option><option value="wide">Weitwinkel · bis 24 mm</option><option value="normal">Perspektive · 25–39 mm</option><option value="detail">Fernansichten · ab 40 mm</option><option value="plan">Orthografisch / Draufsicht</option></select></label></div>${r.id==='flur-og'?hallNote(variant):''}${r.id==='bad-eg'?showerNote():''}${r.id==='aussen'?exteriorNote(variant):''}${r.id==='kind-freja'?`<p class="variant-note">${frejaVariantNotes[variant]}</p>`:''}${r.id==='wohnen'?`<p class="variant-note">${variant==='standard'?'Bisheriger Stand als Referenz.':'Récamiere zur Fensterseite; '+(['zwei-sessel','zwei-sessel-nah'].includes(variant)?'zwei zum Sofa und zueinander ausgerichtete Sessel mit mittigem Couchtisch und freiem Parkett':'ein Sessel')+' am Übergang zum Essbereich. Sofa, KALLAX und Fernseher bleiben an denselben Wänden.'} ${variant==='zwei-sessel-nah'?'Der rechte Sessel ist für bessere Erreichbarkeit des Couchtischs 20 cm herangerückt. ':''}Beim Umschalten entsprechen sich die Ansichten in Reihenfolge, Kameraposition und Brennweite.</p>`:''}${r.id==='arbeiten'?`<p class="variant-note">${variant==='gaeste'?'Für Besuch: Bett 140 × 200 cm, Tisch auf 82 cm und Stuhl darunter eingeschoben. Die Alltagsvariante bleibt die Grundlage für weitere Planung.':'Alltag mit Concept2-Rudergerät. Für die Nutzung als Gästezimmer wird der Raum vorübergehend umgebaut.'}</p>`:''}<div class="gallery">${visibleViews.map(galleryCard).join('')||'<p class="empty">Für diesen Filter gibt es hier keine Ansicht.</p>'}</div><p class="small">Brennweiten beziehen sich auf die virtuelle Kamera. Weitwinkel zeigen mehr Raum, lassen Abstände aber größer wirken. Orthografische Ansichten helfen beim Vergleich der Anordnung.</p><nav class="room-nav" aria-label="Weitere Räume">${D.rooms.filter(o=>o.id!==r.id).map(o=>`<a href="#/raum/${o.id}">${esc(o.title)}</a>`).join('')}</nav></section>`;
 $('#lens').value=lens;$('#lens').onchange=e=>{lens=e.target.value;renderRoom(r,params)};content.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>openView(b.dataset.view));const id=params.get('bild');if(id&&all.some(v=>v.id===id)){visibleViews=all;openView(id)}}
 function render(){if(viewer.open)viewer.close();const {room,params}=route();if(room)renderRoom(room,params);else renderHome()}
 function openView(id){
@@ -112,11 +153,12 @@ function openView(id){
   $('#view-title').textContent=current.title;
 
   const compare=$('#view-variants');
-  compare.hidden=!['aussen','wohnen','kind-freja','bad-eg'].includes(r.id);
+  compare.hidden=!['aussen','wohnen','kind-freja','bad-eg','flur-og'].includes(r.id);
   compare.classList.toggle('exterior-variants',r.id==='aussen');
   const compareLabel = {
     aussen: 'Fugenfarben vergleichen',
     'bad-eg': 'Türstellung vergleichen',
+    'flur-og': 'Flur mit und ohne BILLY vergleichen',
     'kind-freja': 'Schrankvarianten vergleichen',
   };
   compare.setAttribute('aria-label',compareLabel[r.id]||'Anordnung vergleichen');
