@@ -32,16 +32,56 @@ if(D.version===129){
     "lens": 50,
     "projection": "orthographic",
     "variant": "standard"
+  },
+  {
+    "id": "flur-og-standard-10",
+    "room": "flur-og",
+    "title": "Aus Henriks Zimmer in den Flur",
+    "lens": 18,
+    "projection": "perspective",
+    "variant": "standard"
+  },
+  {
+    "id": "flur-og-standard-11",
+    "room": "flur-og",
+    "title": "Aus Frejas Zimmer in den Flur",
+    "lens": 18,
+    "projection": "perspective",
+    "variant": "standard"
+  },
+  {
+    "id": "flur-og-standard-12",
+    "room": "flur-og",
+    "title": "Vom Schlafzimmer zur Nische",
+    "lens": 21,
+    "projection": "perspective",
+    "variant": "standard"
+  },
+  {
+    "id": "flur-og-standard-13",
+    "room": "flur-og",
+    "title": "Vom Familienbad zur Nische",
+    "lens": 21,
+    "projection": "perspective",
+    "variant": "standard"
+  },
+  {
+    "id": "flur-og-standard-14",
+    "room": "flur-og",
+    "title": "Regalfächer auf Augenhöhe",
+    "lens": 40,
+    "projection": "perspective",
+    "variant": "standard"
   }
 ];
   const withBilly=[...additions,...existing].map(v=>({...v,id:v.id.replace('standard','billy'),variant:'billy'}));
   D.views.splice(first,existing.length,...additions,...existing,...withBilly);
-  D.rooms.find(r=>r.id==='flur-og').facts.unshift('Option mit vier weißen BILLY-Regalen (je 40 × 28 × 202 cm). Die 160 cm breite Reihe steht mittig in der 226 cm breiten Nische.');
-  D.version=130;
+  D.rooms.find(r=>r.id==='flur-og').facts.unshift('Vier weiße BILLY-Regale mit Büchern, Keramik und Pflanzen als Option. Die 160 cm breite Reihe steht mittig in der 226 cm breiten Nische.');
+  D.version=131;
   D.date='2026-12-31';
 }
 function hallNote(variant){
-  const info=variant==='billy'?'Links und rechts bleiben jeweils 33 cm bis zur Wand.':'Die Nische zwischen den Kinderzimmern bleibt frei.';
+  const info=variant==='billy'?'Die vier Regale messen je 40 × 28 × 202 cm. Links und rechts bleiben jeweils 33 cm bis zur Wand.':'Die Nische zwischen den Kinderzimmern bleibt frei.';
   return `<p class="variant-note">${info} <a href="https://www.ikea.com/de/de/p/billy-buecherregal-weiss-50263838/" target="_blank" rel="noopener">BILLY bei IKEA ↗</a></p>`;
 }
 function showerNote(){
@@ -62,7 +102,7 @@ let visibleViews=[],current=null,floor='Alle',lens='all',lastFocus=null;
 function asset(v,thumb=false){
   const egOverview=['flur-eg-standard-07','grundrisse-standard-01','grundrisse-standard-03'].includes(v.id);
   const updatedFloorPlan=['grundrisse-standard-02','grundrisse-standard-04'].includes(v.id);
-  const version=v.room==='flur-og'?'20261231a':egOverview?'20261230f':v.room==='bad-eg'?'20261230e':v.room==='bad-og'||updatedFloorPlan?'20261213f':'20261213b';
+  const version=v.room==='flur-og'?'20261231b':egOverview?'20261230f':v.room==='bad-eg'?'20261230e':v.room==='bad-og'||updatedFloorPlan?'20261213f':'20261213b';
   return `images/${v.id}${thumb?'-thumb':''}.webp?v=${version}`;
 }
 const optics=v=>v.projection==='orthographic'?'Orthografisch':`${v.lens} mm`;
