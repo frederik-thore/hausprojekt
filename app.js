@@ -1,11 +1,17 @@
 'use strict';
 const D=window.HOUSE_DATA, content=document.querySelector('#content'), viewer=document.querySelector('#viewer');
+// Ergänzung für den online gespeicherten Stand 125 des Duschbads.
+if(D.version===125){
+  const bath=D.rooms.find(room=>room.id==='bad-eg');
+  bath.facts.splice(3,1,'Waschtischkante 5 cm von der Wand neben der Tür entfernt','WC-Mittelachse 46 cm von der rechten Wand entfernt','Bei 76,7° Öffnung bleiben im Modell ca. 3 cm zum WC. Der Einstieg zwischen Abschlussprofil und Glas ist dann ca. 59 cm breit.');
+  D.version=126;
+}
 const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let visibleViews=[],current=null,floor='Alle',lens='all',lastFocus=null;
 function asset(v,thumb=false){
   const updatedBathView=v.room==='bad-eg'||v.room==='bad-og';
   const updatedFloorPlan=['grundrisse-standard-01','grundrisse-standard-02','grundrisse-standard-03','grundrisse-standard-04'].includes(v.id);
-  const version=v.room==='bad-eg'||['flur-eg-standard-07','grundrisse-standard-01','grundrisse-standard-03'].includes(v.id)?'20261230':updatedBathView||updatedFloorPlan?'20261213f':'20261213b';
+  const version=v.room==='bad-eg'?'20261230b':updatedBathView||updatedFloorPlan?'20261213f':'20261213b';
   return `images/${v.id}${thumb?'-thumb':''}.webp?v=${version}`;
 }
 const optics=v=>v.projection==='orthographic'?'Orthografisch':`${v.lens} mm`;
