@@ -21,9 +21,9 @@ function showerNote(){
 const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let visibleViews=[],current=null,floor='Alle',lens='all',lastFocus=null;
 function asset(v,thumb=false){
-  const updatedBathView=v.room==='bad-eg'||v.room==='bad-og';
-  const updatedFloorPlan=['grundrisse-standard-01','grundrisse-standard-02','grundrisse-standard-03','grundrisse-standard-04'].includes(v.id);
-  const version=v.room==='bad-eg'?'20261230e':updatedBathView||updatedFloorPlan?'20261213f':'20261213b';
+  const egOverview=['flur-eg-standard-07','grundrisse-standard-01','grundrisse-standard-03'].includes(v.id);
+  const updatedFloorPlan=['grundrisse-standard-02','grundrisse-standard-04'].includes(v.id);
+  const version=egOverview?'20261230f':v.room==='bad-eg'?'20261230e':v.room==='bad-og'||updatedFloorPlan?'20261213f':'20261213b';
   return `images/${v.id}${thumb?'-thumb':''}.webp?v=${version}`;
 }
 const optics=v=>v.projection==='orthographic'?'Orthografisch':`${v.lens} mm`;
