@@ -3,13 +3,13 @@ const D=window.HOUSE_DATA, content=document.querySelector('#content'), viewer=do
 // Ergänzung für den online gespeicherten Stand 125 des Duschbads.
 if(D.version===125){
   const bath=D.rooms.find(room=>room.id==='bad-eg');
-  bath.facts.splice(3,1,'Waschtischkante 5 cm von der Wand neben der Tür entfernt','WC-Mittelachse 46 cm von der rechten Wand entfernt','Bei 76,7° Öffnung bleiben im Modell ca. 3 cm zum WC. Der Einstieg zwischen Abschlussprofil und Glas ist dann ca. 59 cm breit.');
+  bath.facts.splice(3,1,'Waschtischkante 10 cm von der Wand neben der Tür entfernt','WC-Mittelachse 46 cm von der rechten Wand entfernt','Bei maximaler Öffnung bleiben in allen drei Varianten ca. 3 cm zwischen Glastür und WC.');
   D.version=126;
 }
 const showerSizes = [
-  {width:'39,2', closed:'standard', open:'offen', entry:'59,0', basin:'65,6', angle:'76,7'},
-  {width:'35', closed:'fest-35', open:'fest-35-offen', entry:'61,3', basin:'65,0', angle:'71,8'},
-  {width:'30', closed:'fest-30', open:'fest-30-offen', entry:'63,4', basin:'64,0', angle:'66,5'}
+  {width:'39,2', closed:'standard', open:'offen', entry:'59,0', basin:'61,5', clear:'59,0', leaf:'60,7', angle:'76,7'},
+  {width:'35', closed:'fest-35', open:'fest-35-offen', entry:'61,3', basin:'60,9', clear:'60,9', leaf:'64,7', angle:'71,8'},
+  {width:'30', closed:'fest-30', open:'fest-30-offen', entry:'63,4', basin:'60,0', clear:'60,0', leaf:'69,4', angle:'66,5'}
 ];
 const sizeFor = v=>showerSizes.find(s=>s.closed===v||s.open===v);
 const bath = D.rooms.find(room=>room.id==='bad-eg');
@@ -22,6 +22,10 @@ if(D.version<=126){
   }
   bath.facts[5]='Bei maximaler Öffnung bleiben in allen drei Varianten ca. 3 cm zwischen Glastür und WC.';
   D.version=127;
+}
+if(D.version===127){
+  bath.facts[3]='Waschtischkante 10 cm von der Wand neben der Tür entfernt';
+  D.version=128;
 }
 function showerControls(variant,view){
   const size=sizeFor(variant);
@@ -37,14 +41,23 @@ function showerControls(variant,view){
 }
 function showerNote(v){
   const s=sizeFor(v);
-  return '<p class="variant-note">Bei maximaler Öffnung ('+s.angle+'°) beträgt die lichte Einstiegsbreite <strong>'+s.entry+' cm</strong>. Am Waschbecken bleiben '+s.basin+' cm frei.</p>';
+  const rows=[
+    ['Türblatt', 'leaf'],['Öffnungswinkel', 'angle'],['Am Wandprofil','entry'],
+    ['Am Waschbecken','basin'],['Nutzbarer Einstieg','clear']
+  ];
+  return `<section class="bath-study" aria-label="Vergleich der Durchgänge">
+  <div><h3>Durchgänge bei offener Tür</h3>
+  <table><thead><tr><th scope="col">Festglas</th>${showerSizes.map(c=>`<th scope="col" class="${s===c?'chosen':''}">${c.width} cm</th>`).join('')}</tr></thead>
+  <tbody>${rows.map(([label,key])=>`<tr><th scope="row">${label}</th>${showerSizes.map(c=>`<td class="${s===c?'chosen':''}">${c[key]}${key==='angle'?'°':''}</td>`).join('')}</tr>`).join('')}</tbody></table>
+  <p>Maße in cm. Bei 3 cm Abstand zum WC ist der Durchgang ${s===showerSizes[0]?'am Wandprofil':'am Waschbecken'} am engsten. Dort bleiben <strong>${s.clear} cm</strong> frei.</p></div>
+  <a href="duschbad-vergleich.png" target="_blank" rel="noopener"><img src="duschbad-vergleich.png" width="2400" height="1490" alt="Drei maßstäbliche Draufsichten mit den Abständen zwischen offener Tür, Wandprofil und Waschtisch.">Übersichtsskizze vergrößern ↗</a></section>`;
 }
 const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let visibleViews=[],current=null,floor='Alle',lens='all',lastFocus=null;
 function asset(v,thumb=false){
   const updatedBathView=v.room==='bad-eg'||v.room==='bad-og';
   const updatedFloorPlan=['grundrisse-standard-01','grundrisse-standard-02','grundrisse-standard-03','grundrisse-standard-04'].includes(v.id);
-  const version=v.room==='bad-eg'?'20261230b':updatedBathView||updatedFloorPlan?'20261213f':'20261213b';
+  const version=v.room==='bad-eg'?'20261230d':updatedBathView||updatedFloorPlan?'20261213f':'20261213b';
   return `images/${v.id}${thumb?'-thumb':''}.webp?v=${version}`;
 }
 const optics=v=>v.projection==='orthographic'?'Orthografisch':`${v.lens} mm`;
