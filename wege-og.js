@@ -2,7 +2,7 @@
 (()=>{
 let p='1',watch;
 const previous=renderRoom;
-renderRoom=function(room,params){
+renderRoom=function(room,params,keepPosition=false){
  watch?.disconnect();
  previous(room,params);
  if(room.id!=='flur-og')return;
@@ -15,6 +15,7 @@ renderRoom=function(room,params){
 <label class="form-label">Regalreihe<select class="form-select"></select></label>
 <label class="form-label">Putz je Wand<select class="form-select"><option value="1.5">1,5 cm</option><option value="0">Kein Zusatz</option><option value="1">1 cm</option><option value="2">2 cm</option></select></label>
 </div>
+<div class="wege-fotos" aria-label="Ansichten der ausgewählten Regalreihe"></div>
 <svg role="img" aria-label="Draufsicht mit Wegen zur Treppe und Abständen zu den Regalecken" style="width:100%;display:block"></svg>
 <div class="viz-row text-small"><span>↱ Weg zur Treppe</span><span>┄ Türflucht</span><span style="color:var(--viz-series-2)">╱ Kürzeste Eckdiagonale</span></div>
 <hr>
@@ -35,6 +36,15 @@ const keys=['standard','billy','trio','kombi','vier','breit','sechs','oxberg','o
 const name=([g,b,ox])=>g?g+'G – '+(ox?'B80':b+'B')+' – '+g+'G':b?'4 BILLY':'Leer';
 rows.forEach((v,i)=>sel.add(new Option(name(v)+(i?' · '+40*(v[0]+v[1])+' cm':''),i)));
 const fmt=x=>x.toFixed(1).replace('.',',');
+function photos(){
+ const variant=keys[+sel.value];
+ const strip=el.querySelector('.wege-fotos');
+ strip.innerHTML=['Front','Draufsicht','Von Henrik','Von Freja'].map((title,i)=>{
+   const id='flur-og-'+variant+'-'+['07','09','10','11'][i];
+   const photo=D.views.find(v=>v.id===id);
+   return '<a href="#/raum/flur-og?variante='+variant+'&amp;bild='+id+'" data-wege-photo="'+id+'"><img width="720" height="480" src="'+asset(photo,true)+'" alt="'+esc(photo.title)+'"><span>'+title+'</span></a>';
+ }).join('');
+}
 function draw(){
  const p=+putz.value,i=+sel.value,z=111.2-p;
  const data=rows.map(([g,b,ox])=>{
@@ -78,15 +88,45 @@ function draw(){
  svg.innerHTML=s+'</g>';
  el.querySelector('[aria-live]').textContent=(i?'Seitlich zur Wand '+fmt(a+1.8)+' cm · '+near+' bestimmt die Diagonale':'Freie Nische')+' · Bis zum Handlauf '+fmt(246.5-p-(ox?33.05:b?28.1:0))+' cm';
  el.querySelector('[data-photo]').href='#/raum/flur-og?variante='+keys[i]+'&bild=flur-og-'+keys[i]+'-07';
- el.querySelector('tbody').innerHTML=data.map((r,j)=>'<tr'+(i===j?' style="background:var(--accent);color:var(--accent-foreground)"':'')+'><td>'+(i===j?'✓ ':'')+name(rows[j])+'</td>'+[r.a,r.t,r.diag].map(x=>'<td class="text-end">'+(j?fmt(x):'–')+'</td>').join('')+'</tr>').join('');
+ el.querySelector('tbody').innerHTML=data.map((r,j)=>'<tr'+(i===j?' style="background:var(--accent);color:var(--accent-foreground)"':'')+'><td><button type="button" data-row="'+j+'" aria-pressed="'+(i===j)+'">'+(i===j?'✓ ':'')+name(rows[j])+'</button></td>'+[r.a,r.t,r.diag].map(x=>'<td class="text-end">'+(j?fmt(x):'–')+'</td>').join('')+'</tr>').join('');
 }
 
  const start=keys.indexOf(active);
  sel.value=String(start<0?2:start);putz.value=p;
- el.onchange=()=>{p=putz.value;draw()};
- draw();watch=new ResizeObserver(draw);watch.observe(el);
+ function changeRow(index,fromTable){
+   const variant=keys[index];
+   if(!variant)return;
+   const top=el.getBoundingClientRect().top;
+   const next=new URLSearchParams({variante:variant,vergleich:'wege'});
+   history.replaceState(history.state,'','#/raum/flur-og?'+next);
+   renderRoom(room,next,true);
+   const comparison=document.getElementById('wege-og');
+   const control=comparison.querySelector(fromTable?'[data-row="'+index+'"]':'select');
+   control.focus({preventScroll:true});
+   window.scrollBy({top:comparison.getBoundingClientRect().top-top,behavior:'instant'});
+ }
+ el.onchange=e=>{
+   p=putz.value;
+   if(e.target===sel)changeRow(+sel.value,false);
+   else draw();
+ };
+ el.onclick=e=>{
+   const row=e.target.closest('tbody tr')?.querySelector('[data-row]');
+   if(row){changeRow(+row.dataset.row,true);return}
+   const link=e.target.closest('[data-wege-photo],[data-photo]');
+   if(!link||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||e.button>0)return;
+   e.preventDefault();
+   const variant=keys[+sel.value];
+   const before=visibleViews;
+   visibleViews=D.views.filter(v=>v.room==='flur-og'&&v.variant===variant);
+   const group=visibleViews;
+   viewer.addEventListener('close',()=>{if(visibleViews===group)visibleViews=before},{once:true});
+   openView(link.dataset.wegePhoto||'flur-og-'+variant+'-07');
+ };
+ photos();
+ draw();let width=el.clientWidth;watch=new ResizeObserver(()=>{if(width!==el.clientWidth){width=el.clientWidth;draw()}});watch.observe(el);
  function scroll(){requestAnimationFrame(()=>el.scrollIntoView({block:'start'}))}
- if(params.get('vergleich')==='wege')scroll();
+ if(!keepPosition&&params.get('vergleich')==='wege')scroll();
  jump.onclick=e=>{if(location.hash===target){e.preventDefault();scroll()}};
 };
 render();
