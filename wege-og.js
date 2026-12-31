@@ -8,7 +8,7 @@ renderRoom=function(room,params,keepPosition=false){
  if(room.id!=='flur-og')return;
  const nav=content.querySelector('.room-nav');
  nav.insertAdjacentHTML('beforebegin',`<div id="wege-og">
-<span class="eyebrow">OG · MODELL 143</span>
+<span class="eyebrow">OG · MODELL 144</span>
 <h2>Vergleich der Durchgangswege</h2>
 <p>Abbiegen aus den Kinderzimmern · Alle Regalreihen mit geschlossenen Schranktüren, sofern vorhanden.</p>
 <div class="viz-controls">
@@ -31,9 +31,9 @@ renderRoom=function(room,params,keepPosition=false){
  jump.className='chip';jump.href=target;jump.textContent='Durchgangswege vergleichen ↓';
  content.querySelector('.gallery-toolbar').after(jump);
 const el=document.getElementById('wege-og'),[sel,putz]=el.querySelectorAll('select'),svg=el.querySelector('svg');
-const rows=[0,2,3,3];
-const keys=['standard','duo40','trio40','wolke'];
-const labels=['Freier Flur','2 × Weiß','3 × Weiß','Wolke – Nebel – Wolke'];
+const rows=[0,2,3,3,3];
+const keys=['standard','duo40','trio40','wolke','blau'];
+const labels=['Freier Flur','2 × Weiß','3 × Weiß','Wolke – Nebel – Wolke','3 × Blau / Weiß'];
 rows.forEach((v,i)=>sel.add(new Option(labels[i]+(i?' · '+40*v+' cm':''),i)));
 const fmt=x=>x.toFixed(1).replace('.',',');
 function photos(){
@@ -76,7 +76,7 @@ function draw(){
   const tone=keys[i]==='wolke'?(j===1?'#889DAA':'#B3CBD8'):'#f2f2ef';
   rect(x+.25,base+28.1,39.5,2.2,tone);
   rect(x+(j===b-1?3.15:36.85)-1.25,base+30.3,2.5,2.75,fg);
-  rect(x+.4,base+.1,39.2,28,'color-mix(in srgb, '+tone+' 26%, var(--background))');
+  rect(x+.4,base+.1,39.2,28,keys[i]==='blau'?'#3568B0':'color-mix(in srgb, '+tone+' 26%, var(--background))');
   label(x+20,base+8.5,'B40');
  }
  for(let y of [28.5,112])path('M-111 '+y+' H111',wall,1,'4 4');
