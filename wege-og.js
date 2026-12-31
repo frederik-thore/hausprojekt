@@ -8,7 +8,7 @@ renderRoom=function(room,params,keepPosition=false){
  if(room.id!=='flur-og')return;
  const nav=content.querySelector('.room-nav');
  nav.insertAdjacentHTML('beforebegin',`<div id="wege-og">
-<span class="eyebrow">OG · MODELL 141</span>
+<span class="eyebrow">OG · MODELL 142</span>
 <h2>Vergleich der Durchgangswege</h2>
 <p>Abbiegen aus den Kinderzimmern · Alle Regalreihen mit geschlossenen Schranktüren, sofern vorhanden.</p>
 <div class="viz-controls">
@@ -31,9 +31,9 @@ renderRoom=function(room,params,keepPosition=false){
  jump.className='chip';jump.href=target;jump.textContent='Durchgangswege vergleichen ↓';
  content.querySelector('.gallery-toolbar').after(jump);
 const el=document.getElementById('wege-og'),[sel,putz]=el.querySelectorAll('select'),svg=el.querySelector('svg');
-const rows=[[0,0],[0,4],[1,3],[2,2],[1,4],[2,3],[3,2],[1,2,true],[2,2,true],[0,2,true],[0,2,true,true]];
-const keys=['standard','billy','trio','kombi','vier','breit','sechs','oxberg','oxberg160','solo80','duo40'];
-const name=([g,b,ox,split])=>ox&&!g?(split?'2 × B40':'1 × B80'):g?g+'G – '+(ox?'B80':b+'B')+' – '+g+'G':b?'4 BILLY':'Leer';
+const rows=[[0,0],[0,4],[1,3],[2,2],[1,4],[2,3],[3,2],[1,2,true],[2,2,true],[0,2,true],[0,2,true,true],[0,3,true,true]];
+const keys=['standard','billy','trio','kombi','vier','breit','sechs','oxberg','oxberg160','solo80','duo40','trio40'];
+const name=([g,b,ox,split])=>ox&&!g?(split?b+' × B40':'1 × B80'):g?g+'G – '+(ox?'B80':b+'B')+' – '+g+'G':b?'4 BILLY':'Leer';
 rows.forEach((v,i)=>sel.add(new Option(name(v)+(i?' · '+40*(v[0]+v[1])+' cm':''),i)));
 const fmt=x=>x.toFixed(1).replace('.',',');
 function photos(){
@@ -49,7 +49,7 @@ function draw(){
  const p=+putz.value,i=+sel.value,z=111.2-p;
  const data=rows.map(([g,b,ox])=>{
  const a=z-20*(g+b),t=z-20*b,db=Math.hypot(t,73.9-p),dg=g?Math.hypot(a,84.9-p):Infinity;
- const door=ox?Math.hypot(z-39.75,71.7-p):Infinity;
+ const door=ox?Math.hypot(z-(20*b-.25),71.7-p):Infinity;
  const diag=Math.min(db,dg,door);
  return {a,t,diag,near:diag===door?'OXBERG':diag===dg?'GNEDBY':'BILLY'}
  });
@@ -69,16 +69,17 @@ function draw(){
  for(let y of [22,112])rect(z,y,1.8,6.5,fg);
  rect(118.75,109.5,57,4,wall);
  path('M170 69 H85 Q38 69 38 114 V151 M31 142 L38 151 L45 142',c,2.4);
- if(i)path('M'+z+' 112 L'+(near==='OXBERG'?39.75:z-(near==='BILLY'?t:a))+' '+(base+(near==='OXBERG'?30.3:near==='BILLY'?28.1:17.1)),d,2);
+ if(i)path('M'+z+' 112 L'+(near==='OXBERG'?20*b-.25:z-(near==='BILLY'?t:a))+' '+(base+(near==='OXBERG'?30.3:near==='BILLY'?28.1:17.1)),d,2);
  s+='</g>';
  }
  for(let j=0;j<b+g*2;j++){
  const isB=j>=g&&j<g+b,x= -20*(b+g)+20*j+20*Math.max(0,Math.min(j-g,b));
  if(ox&&!split&&isB&&j!==g)continue;
  const w=isB?(ox&&!split?80:40):20,h=isB?28:17;
- if(ox&&isB&&j===g)for(let side of [-1,1]){
-  rect(side>0 ? .25:-39.75,base+28.1,39.5,2.2,c);
-  rect(side*3.15-1.25,base+30.3,2.5,2.75,c);
+ if(ox&&isB&&j===g)for(let door=0;door<b;door++){
+  const start=-20*b+40*door;
+  rect(start+.25,base+28.1,39.5,2.2,c);
+  rect(start+(door===b-1?3.15:36.85)-1.25,base+30.3,2.5,2.75,c);
  }
  rect(x+.4,base+.1,w-.8,h,'color-mix(in srgb, '+c+' '+(isB?32:16)+'%, var(--background))');
  label(x+w/2,base+8.5,isB?(ox?(split?'B40':'B80'):'B'):'G');
