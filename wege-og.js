@@ -8,7 +8,8 @@ renderRoom=function(room,params,keepPosition=false){
  if(room.id!=='flur-og')return;
  const nav=content.querySelector('.room-nav');
  nav.insertAdjacentHTML('beforebegin',`<div id="wege-og">
-<span class="eyebrow">OG · MODELL 144</span>
+<span class="eyebrow">OG · MODELL 145</span>
+<p><a href="./flur-vergleich.html">Zwei Varianten aus derselben Perspektive vergleichen →</a></p>
 <h2>Vergleich der Durchgangswege</h2>
 <p>Abbiegen aus den Kinderzimmern · Alle Regalreihen mit geschlossenen Schranktüren, sofern vorhanden.</p>
 <div class="viz-controls">
@@ -31,16 +32,16 @@ renderRoom=function(room,params,keepPosition=false){
  jump.className='chip';jump.href=target;jump.textContent='Durchgangswege vergleichen ↓';
  content.querySelector('.gallery-toolbar').after(jump);
 const el=document.getElementById('wege-og'),[sel,putz]=el.querySelectorAll('select'),svg=el.querySelector('svg');
-const rows=[0,2,3,3,3];
-const keys=['standard','duo40','trio40','wolke','blau'];
-const labels=['Freier Flur','2 × Weiß','3 × Weiß','Wolke – Nebel – Wolke','3 × Blau / Weiß'];
+const rows=[0,2,3,3,3,3];
+const keys=['standard','duo40','trio40','wolke','blau','nebel'];
+const labels=['Freier Flur','2 × Weiß','3 × Weiß','Wolke – Nebel – Wolke','3 × Blau / Weiß','Nebel – Nebel – Nebel'];
 rows.forEach((v,i)=>sel.add(new Option(labels[i]+(i?' · '+40*v+' cm':''),i)));
 const fmt=x=>x.toFixed(1).replace('.',',');
 function photos(){
  const variant=keys[+sel.value];
  const strip=el.querySelector('.wege-fotos');
- strip.innerHTML=['Front','Draufsicht','Von Henrik','Von Freja'].map((title,i)=>{
-   const id='flur-og-'+variant+'-'+['07','09','10','11'][i];
+ strip.innerHTML=['Front','Draufsicht','Von Henrik','Von Freja','Stufe 7','Stufe 9','Stufe 13','Treppenabsatz'].map((title,i)=>{
+   const id='flur-og-'+variant+'-'+['07','09','10','11','15','16','17','08'][i];
    const photo=D.views.find(v=>v.id===id);
    return '<a href="#/raum/flur-og?variante='+variant+'&amp;bild='+id+'" data-wege-photo="'+id+'"><img width="720" height="480" src="'+asset(photo,true)+'" alt="'+esc(photo.title)+'"><span>'+title+'</span></a>';
  }).join('');
@@ -73,7 +74,7 @@ function draw(){
  }
  for(let j=0;j<b;j++){
   const x=-20*b+40*j;
-  const tone=keys[i]==='wolke'?(j===1?'#889DAA':'#B3CBD8'):'#f2f2ef';
+  const tone=keys[i]==='nebel'?'#889DAA':keys[i]==='wolke'?(j===1?'#889DAA':'#B3CBD8'):'#f2f2ef';
   rect(x+.25,base+28.1,39.5,2.2,tone);
   rect(x+(j===b-1?3.15:36.85)-1.25,base+30.3,2.5,2.75,fg);
   rect(x+.4,base+.1,39.2,28,keys[i]==='blau'?'#3568B0':'color-mix(in srgb, '+tone+' 26%, var(--background))');
