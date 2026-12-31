@@ -5,85 +5,7 @@ if(D.version===125){
   bath.facts.splice(3,1,'Waschtischkante 10 cm von der Wand neben der Tür entfernt','WC-Mittelachse 46 cm von der rechten Wand entfernt','35 cm Festglas und 64,7 cm breite Glastür. Bei maximaler Öffnung bleiben 3 cm zum WC und 60,9 cm Durchgang am Waschtisch.');
   D.version=129;
 }
-if(D.version===129){
-  const first=D.views.findIndex(v=>v.room==='flur-og');
-  const existing=D.views.filter(v=>v.room==='flur-og');
-  const additions=[
-  {
-    "id": "flur-og-standard-07",
-    "room": "flur-og",
-    "title": "Nische zwischen den Kinderzimmern",
-    "lens": 22,
-    "projection": "perspective",
-    "variant": "standard"
-  },
-  {
-    "id": "flur-og-standard-08",
-    "room": "flur-og",
-    "title": "Blick vom Treppenabsatz",
-    "lens": 18,
-    "projection": "perspective",
-    "variant": "standard"
-  },
-  {
-    "id": "flur-og-standard-09",
-    "room": "flur-og",
-    "title": "Nische und Türbereiche · Draufsicht",
-    "lens": 50,
-    "projection": "orthographic",
-    "variant": "standard"
-  },
-  {
-    "id": "flur-og-standard-10",
-    "room": "flur-og",
-    "title": "Aus Henriks Zimmer in den Flur",
-    "lens": 18,
-    "projection": "perspective",
-    "variant": "standard"
-  },
-  {
-    "id": "flur-og-standard-11",
-    "room": "flur-og",
-    "title": "Aus Frejas Zimmer in den Flur",
-    "lens": 18,
-    "projection": "perspective",
-    "variant": "standard"
-  },
-  {
-    "id": "flur-og-standard-12",
-    "room": "flur-og",
-    "title": "Vom Schlafzimmer zur Nische",
-    "lens": 21,
-    "projection": "perspective",
-    "variant": "standard"
-  },
-  {
-    "id": "flur-og-standard-13",
-    "room": "flur-og",
-    "title": "Vom Familienbad zur Nische",
-    "lens": 21,
-    "projection": "perspective",
-    "variant": "standard"
-  },
-  {
-    "id": "flur-og-standard-14",
-    "room": "flur-og",
-    "title": "Regalfächer auf Augenhöhe",
-    "lens": 40,
-    "projection": "perspective",
-    "variant": "standard"
-  }
-];
-  const withBilly=[...additions,...existing].map(v=>({...v,id:v.id.replace('standard','billy'),variant:'billy'}));
-  D.views.splice(first,existing.length,...additions,...existing,...withBilly);
-  D.rooms.find(r=>r.id==='flur-og').facts.unshift('Vier weiße BILLY-Regale mit Büchern, Keramik und Pflanzen als Option. Die 160 cm breite Reihe steht mittig in der 226 cm breiten Nische.');
-  D.version=131;
-  D.date='2026-12-31';
-}
-function hallNote(variant){
-  const info=variant==='billy'?'Die vier Regale messen je 40 × 28 × 202 cm. Links und rechts bleiben jeweils 33 cm bis zur Wand.':'Die Nische zwischen den Kinderzimmern bleibt frei.';
-  return `<p class="variant-note">${info} <a href="https://www.ikea.com/de/de/p/billy-buecherregal-weiss-50263838/" target="_blank" rel="noopener">BILLY bei IKEA ↗</a></p>`;
-}
+configureHall(D);
 function showerNote(){
   return `<section class="bath-study" aria-label="Durchgänge im Duschbad">
     <div><h3>Dusche mit 35 cm Festglas</h3>
@@ -128,7 +50,6 @@ const exteriorVariants = {
 };
 const exteriorHero = D.views.find(v=>v.id==='aussen-greige-02');
 function variantLabel(v,r){
-  if(r.id==='flur-og')return v==='billy'?'Mit 4 × BILLY':'Ohne Regale';
   if(r.id==='bad-eg')return v==='offen'?'Tür geöffnet':'Tür geschlossen';
   if(r.id==='aussen')return exteriorVariants[v].label;
   if(r.id==='kind-freja')return frejaVariants[v];
@@ -145,7 +66,6 @@ function exteriorNote(variant){
   return `<p class="variant-note exterior-note">Röben Moorbrand lehm-bunt · ${label} (${color}). <a href="#/raum/aussen?variante=${variant}&amp;bild=${detailId}">Fugenfarben in der Nahaufnahme vergleichen&nbsp;↗</a></p>`;
 }
 function variantsFor(r){
-  if(r.id==='flur-og')return ['standard','billy'];
   if(r.id==='bad-eg')return ['standard','offen'];
   if(r.id==='aussen')return Object.keys(exteriorVariants);
   if(r.id==='kind-freja')return Object.keys(frejaVariants);
@@ -168,6 +88,10 @@ function renderRoom(r,params){
   if(r.id==='bad-eg'){
     if(params.has('bild'))params.set('bild',params.get('bild').replace(/^bad-eg-fest-\d+-/,'bad-eg-'));
     if(params.get('variante')?.startsWith('fest-'))params.set('variante',params.get('variante').endsWith('-offen')?'offen':'standard');
+  }
+  if(r.id==='flur-og'){
+    const id=params.get('bild')?.match(/^flur-og-.+-(0[1-9]|1[0-7])$/);
+    if(id)params.set('bild','flur-og-nebel-'+id[1]);
   }
   const options=variantsFor(r);
   let variant=params.get('variante')||options[0]||'standard';
@@ -193,12 +117,11 @@ function openView(id){
   $('#view-title').textContent=current.title;
 
   const compare=$('#view-variants');
-  compare.hidden=!['aussen','wohnen','kind-freja','bad-eg','flur-og'].includes(r.id);
+  compare.hidden=variants.length<2||!['aussen','wohnen','kind-freja','bad-eg'].includes(r.id);
   compare.classList.toggle('exterior-variants',r.id==='aussen');
   const compareLabel = {
     aussen: 'Fugenfarben vergleichen',
     'bad-eg': 'Türstellung vergleichen',
-    'flur-og': 'Flur mit und ohne BILLY vergleichen',
     'kind-freja': 'Schrankvarianten vergleichen',
   };
   compare.setAttribute('aria-label',compareLabel[r.id]||'Anordnung vergleichen');
