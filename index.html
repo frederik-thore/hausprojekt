@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#233b51"><meta name="description" content="Unser Hausprojekt: aktuelle Außen- und Innenansichten, Einrichtung und Raumvarianten."><title>Hausprojekt · Planungsatlas</title><link rel="stylesheet" href="style.css?v=20261214-game"><script defer src="data.js?v=20261230b"></script><script defer src="products.js?v=20261214"></script><script defer src="app.js?v=20261231b"></script><script defer src="flur-og.js?v=137"></script><style>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#233b51"><meta name="description" content="Unser Hausprojekt: aktuelle Außen- und Innenansichten, Einrichtung und Raumvarianten."><title>Hausprojekt · Planungsatlas</title><link rel="stylesheet" href="style.css?v=20261214-game"><script defer src="data.js?v=20261230b"></script><script defer src="products.js?v=20261214"></script><script defer src="app.js?v=20261231b"></script><script defer src="flur-og.js?v=139"></script><script defer src="wege-og.js?v=139"></script><style>
 .bath-study{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(16px,3vw,44px);align-items:center;margin:18px 0 32px;padding:20px;border:1px solid var(--line);border-radius:16px;background:#fff}
 .bath-study h3{margin:0 0 10px;font-size:19px}
 .bath-study table{border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums;width:100%}
@@ -17,10 +17,29 @@
 @media(max-width:720px){
 :is(.filters,#view-variants):has(a[href*="flur-og?variante=sechs"]):not([hidden]){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;width:100%}
 :is(.filters,#view-variants) a.chip[href*="flur-og?variante="]{font-size:clamp(10px,2.9vw,12px);padding:8px 2px;text-align:center}
-:is(.filters,#view-variants) a.chip[href*="flur-og?variante=standard"]{grid-column:auto}
+:is(.filters,#view-variants) a.chip[href*="flur-og?variante=standard"]{grid-column:1/-1}
 }
+
+#wege-og{--foreground:#f4f6fb;--background:#191b20;--muted-foreground:#9499a2;--viz-series-1:#659ef3;--viz-series-2:#ffa861;--accent:#1c3e69;--accent-foreground:#f2f7ff;background:var(--background);color:var(--foreground);margin:38px auto;padding:clamp(14px,3vw,34px);max-width:970px;border-radius:20px;scroll-margin-top:94px;font-size:15px;line-height:1.55;font-variant-numeric:tabular-nums}
+#wege-og h2{color:inherit;font-size:clamp(21px,3vw,29px);margin:4px 0}
+#wege-og p{color:inherit;margin:0 0 16px}
+#wege-og .eyebrow,#wege-og a{color:#9ac6ff}
+#wege-og a{text-decoration:underline}
+#wege-og .viz-controls{display:flex;flex-wrap:wrap;gap:12px}
+#wege-og label{flex:1 1 238px;min-width:0}
+#wege-og select{display:block;width:100%;margin-top:5px;border:1px solid #747a84;color:inherit;background:#262930;font-size:16px;min-height:44px;padding:8px 12px;border-radius:16px}
+#wege-og svg{margin-top:12px}
+#wege-og .viz-row{display:flex;gap:5px 16px;flex-wrap:wrap}
+#wege-og .text-small{font-size:13px;margin-top:10px}
+#wege-og hr{border:0;border-top:1px solid #474c54;margin:12px 0}
+#wege-og table{width:100%;border-collapse:collapse;font-size:clamp(11px,2.5vw,14px);margin-top:10px;color:inherit}
+#wege-og td,#wege-og th{padding:9px 3px;text-align:left;border-bottom:1px solid #3c4248}
+#wege-og .text-end{text-align:right}
+#wege-og tr[style]{font-weight:600}
+#wege-og svg text{font-family:inherit}
+#content a.chip[href*="vergleich=wege"]{display:inline-block;margin-bottom:12px}
 </style></head><body>
-<a class="skip" href="#content">Zum Inhalt</a><header><a class="brand" href="#/">H<span class="brand-dot">.</span><span>HAUSPROJEKT<small>PLANUNGSATLAS</small></span></a><nav aria-label="Hauptnavigation"><a href="#/">Übersicht</a><a href="#/raum/grundrisse">Grundrisse</a><a href="#/produkte">Möbel & Produkte</a><a class="spiel-link" href="./spiel.html"><span aria-hidden="true">▶</span> Hausspiel</a></nav><span class="edition">STAND 137 · DEZ 2026</span></header>
-<main id="content" tabindex="-1"></main><footer><span>Hausprojekt · Planungsstand 137</span><span>Visualisierung, kein Ausführungsplan · Maße vor Ort prüfen.</span><a href="https://github.com/frederik-thore/hausprojekt" target="_blank" rel="noopener">Projekt auf GitHub ↗</a></footer>
+<a class="skip" href="#content">Zum Inhalt</a><header><a class="brand" href="#/">H<span class="brand-dot">.</span><span>HAUSPROJEKT<small>PLANUNGSATLAS</small></span></a><nav aria-label="Hauptnavigation"><a href="#/">Übersicht</a><a href="#/raum/grundrisse">Grundrisse</a><a href="#/produkte">Möbel & Produkte</a><a class="spiel-link" href="./spiel.html"><span aria-hidden="true">▶</span> Hausspiel</a></nav><span class="edition">STAND 139 · DEZ 2026</span></header>
+<main id="content" tabindex="-1"></main><footer><span>Hausprojekt · Planungsstand 139</span><span>Visualisierung, kein Ausführungsplan · Maße vor Ort prüfen.</span><a href="https://github.com/frederik-thore/hausprojekt" target="_blank" rel="noopener">Projekt auf GitHub ↗</a></footer>
 <dialog id="viewer" aria-labelledby="view-title"><div class="viewer-bar"><div><span id="view-room" class="eyebrow"></span><h2 id="view-title"></h2></div><button id="close" class="light" aria-label="Bildansicht schließen">Schließen ×</button></div><nav id="view-variants" class="filters" aria-label="Anordnung vergleichen" hidden></nav><div class="viewer-body"><div class="image-column"><div id="image-stage"><img id="large-image" alt=""></div><div class="viewer-controls"><button id="prev" class="light" aria-label="Vorheriges Bild">←</button><span id="view-count"></span><a id="original" target="_blank" rel="noopener">Original öffnen ↗</a><button id="next" class="light" aria-label="Nächstes Bild">→</button></div></div></div></dialog>
 <noscript>Bitte aktiviere JavaScript, um Räume und Ansichten zu öffnen.</noscript></body></html>
