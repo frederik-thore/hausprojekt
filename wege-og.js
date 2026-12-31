@@ -8,7 +8,7 @@ renderRoom=function(room,params,keepPosition=false){
  if(room.id!=='flur-og')return;
  const nav=content.querySelector('.room-nav');
  nav.insertAdjacentHTML('beforebegin',`<div id="wege-og">
-<span class="eyebrow">OG · MODELL 142</span>
+<span class="eyebrow">OG · MODELL 143</span>
 <h2>Vergleich der Durchgangswege</h2>
 <p>Abbiegen aus den Kinderzimmern · Alle Regalreihen mit geschlossenen Schranktüren, sofern vorhanden.</p>
 <div class="viz-controls">
@@ -21,8 +21,8 @@ renderRoom=function(room,params,keepPosition=false){
 <hr>
 <div aria-live="polite" class="tabular-nums"></div>
 <div class="table-responsive"><table class="table table-sm tabular-nums">
-<thead><tr><th>Reihe</th><th class="text-end">Bis außen</th><th class="text-end">Bis BILLY</th><th class="text-end">Diagonal</th></tr></thead><tbody></tbody></table></div>
-<div class="text-small">G = GNEDBY · B = BILLY 40 · B40 und B80 = BILLY mit geschlossenen OXBERG-Türen.<br>Alle Angaben in cm ab der Zargenbekleidung, links und rechts gleich. „Bis außen“ und „Bis BILLY“ sind seitliche Abstände. Die Diagonale verbindet die gegenüberliegende Zargenecke mit der nächsten Möbelkante. Sie ist kein Maß der lichten Türbreite.<br>Zusätzlicher Putz an Rück- und Seitenwänden, Türöffnung unverändert. Beim Abstand zum Handlauf sind die Knöpfe berücksichtigt. <a data-photo>Ansicht öffnen ↗</a></div>
+<thead><tr><th>Reihe</th><th class="text-end">Zur Wand</th><th class="text-end">Bis BILLY</th><th class="text-end">Diagonal</th></tr></thead><tbody></tbody></table></div>
+<div class="text-small">B40 = BILLY mit 40 cm Breite und geschlossener OXBERG-Tür.<br>Alle Angaben in cm, links und rechts gleich. „Zur Wand“ misst seitlich vom Regal zur Wand, „Bis BILLY“ von der Zargenbekleidung zum Regal. Die Diagonale verbindet die gegenüberliegende Zargenecke mit der nächsten Möbelkante. Sie ist kein Maß der lichten Türbreite.<br>Zusätzlicher Putz an Rück- und Seitenwänden, Türöffnung unverändert. Beim Abstand zum Handlauf sind die Knöpfe berücksichtigt. <a data-photo>Ansicht öffnen ↗</a></div>
 </div>
 `);
  const active=(params.get('variante')||visibleViews[0]?.variant||'standard').replace(/-offen$/,'');
@@ -31,10 +31,10 @@ renderRoom=function(room,params,keepPosition=false){
  jump.className='chip';jump.href=target;jump.textContent='Durchgangswege vergleichen ↓';
  content.querySelector('.gallery-toolbar').after(jump);
 const el=document.getElementById('wege-og'),[sel,putz]=el.querySelectorAll('select'),svg=el.querySelector('svg');
-const rows=[[0,0],[0,4],[1,3],[2,2],[1,4],[2,3],[3,2],[1,2,true],[2,2,true],[0,2,true],[0,2,true,true],[0,3,true,true]];
-const keys=['standard','billy','trio','kombi','vier','breit','sechs','oxberg','oxberg160','solo80','duo40','trio40'];
-const name=([g,b,ox,split])=>ox&&!g?(split?b+' × B40':'1 × B80'):g?g+'G – '+(ox?'B80':b+'B')+' – '+g+'G':b?'4 BILLY':'Leer';
-rows.forEach((v,i)=>sel.add(new Option(name(v)+(i?' · '+40*(v[0]+v[1])+' cm':''),i)));
+const rows=[0,2,3,3];
+const keys=['standard','duo40','trio40','wolke'];
+const labels=['Freier Flur','2 × Weiß','3 × Weiß','Wolke – Nebel – Wolke'];
+rows.forEach((v,i)=>sel.add(new Option(labels[i]+(i?' · '+40*v+' cm':''),i)));
 const fmt=x=>x.toFixed(1).replace('.',',');
 function photos(){
  const variant=keys[+sel.value];
@@ -47,13 +47,12 @@ function photos(){
 }
 function draw(){
  const p=+putz.value,i=+sel.value,z=111.2-p;
- const data=rows.map(([g,b,ox])=>{
- const a=z-20*(g+b),t=z-20*b,db=Math.hypot(t,73.9-p),dg=g?Math.hypot(a,84.9-p):Infinity;
- const door=ox?Math.hypot(z-(20*b-.25),71.7-p):Infinity;
- const diag=Math.min(db,dg,door);
- return {a,t,diag,near:diag===door?'OXBERG':diag===dg?'GNEDBY':'BILLY'}
+ const data=rows.map(b=>{
+ const a=z-20*b;
+ const diag=Math.hypot(a+.25,71.7-p);
+ return {a,t:a,diag,near:'OXBERG'}
  });
- const {a,t,diag,near}=data[i],[g,b,ox,split]=rows[i];
+ const {a,diag,near}=data[i],b=rows[i];
  const W=el.clientWidth||640,k=W/354,H=175*k,fs=Math.min(14,Math.max(11,k*7));
  svg.setAttribute('viewBox','0 0 '+W+' '+H);svg.setAttribute('height',H);
  const fg='var(--foreground)',c='var(--viz-series-1)',d='var(--viz-series-2)',wall='var(--muted-foreground)';
@@ -69,31 +68,27 @@ function draw(){
  for(let y of [22,112])rect(z,y,1.8,6.5,fg);
  rect(118.75,109.5,57,4,wall);
  path('M170 69 H85 Q38 69 38 114 V151 M31 142 L38 151 L45 142',c,2.4);
- if(i)path('M'+z+' 112 L'+(near==='OXBERG'?20*b-.25:z-(near==='BILLY'?t:a))+' '+(base+(near==='OXBERG'?30.3:near==='BILLY'?28.1:17.1)),d,2);
+ if(i)path('M'+z+' 112 L'+(20*b-.25)+' '+(base+30.3),d,2);
  s+='</g>';
  }
- for(let j=0;j<b+g*2;j++){
- const isB=j>=g&&j<g+b,x= -20*(b+g)+20*j+20*Math.max(0,Math.min(j-g,b));
- if(ox&&!split&&isB&&j!==g)continue;
- const w=isB?(ox&&!split?80:40):20,h=isB?28:17;
- if(ox&&isB&&j===g)for(let door=0;door<b;door++){
-  const start=-20*b+40*door;
-  rect(start+.25,base+28.1,39.5,2.2,c);
-  rect(start+(door===b-1?3.15:36.85)-1.25,base+30.3,2.5,2.75,c);
- }
- rect(x+.4,base+.1,w-.8,h,'color-mix(in srgb, '+c+' '+(isB?32:16)+'%, var(--background))');
- label(x+w/2,base+8.5,isB?(ox?(split?'B40':'B80'):'B'):'G');
+ for(let j=0;j<b;j++){
+  const x=-20*b+40*j;
+  const tone=keys[i]==='wolke'?(j===1?'#889DAA':'#B3CBD8'):'#f2f2ef';
+  rect(x+.25,base+28.1,39.5,2.2,tone);
+  rect(x+(j===b-1?3.15:36.85)-1.25,base+30.3,2.5,2.75,fg);
+  rect(x+.4,base+.1,39.2,28,'color-mix(in srgb, '+tone+' 26%, var(--background))');
+  label(x+20,base+8.5,'B40');
  }
  for(let y of [28.5,112])path('M-111 '+y+' H111',wall,1,'4 4');
  label(-149,87,'Henrik');label(149,87,'Freja');label(0,164,'Zur Treppe');label(0,85,i?fmt(diag)+' cm':'Frei');
  svg.innerHTML=s+'</g>';
- el.querySelector('[aria-live]').textContent=(i?'Seitlich zur Wand '+fmt(a+1.8)+' cm · '+near+' bestimmt die Diagonale':'Freie Nische')+' · Bis zum Handlauf '+fmt(246.5-p-(ox?33.05:b?28.1:0))+' cm';
+ el.querySelector('[aria-live]').textContent=(i?'Seitlich zur Wand '+fmt(a+1.8)+' cm · '+near+' bestimmt die Diagonale':'Freie Nische')+' · Bis zum Handlauf '+fmt(246.5-p-(b?33.05:0))+' cm';
  el.querySelector('[data-photo]').href='#/raum/flur-og?variante='+keys[i]+'&bild=flur-og-'+keys[i]+'-07';
- el.querySelector('tbody').innerHTML=data.map((r,j)=>'<tr'+(i===j?' style="background:var(--accent);color:var(--accent-foreground)"':'')+'><td><button type="button" data-row="'+j+'" aria-pressed="'+(i===j)+'">'+(i===j?'✓ ':'')+name(rows[j])+'</button></td>'+[r.a,r.t,r.diag].map(x=>'<td class="text-end">'+(j?fmt(x):'–')+'</td>').join('')+'</tr>').join('');
+ el.querySelector('tbody').innerHTML=data.map((r,j)=>'<tr'+(i===j?' style="background:var(--accent);color:var(--accent-foreground)"':'')+'><td><button type="button" data-row="'+j+'" aria-pressed="'+(i===j)+'">'+(i===j?'✓ ':'')+labels[j]+'</button></td>'+[r.a+1.8,r.t,r.diag].map(x=>'<td class="text-end">'+(j?fmt(x):'–')+'</td>').join('')+'</tr>').join('');
 }
 
  const start=keys.indexOf(active);
- sel.value=String(start<0?2:start);putz.value=p;
+ sel.value=String(start<0?3:start);putz.value=p;
  function changeRow(index,fromTable){
    const variant=keys[index];
    if(!variant)return;
