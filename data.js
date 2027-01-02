@@ -1,5 +1,5 @@
 window.HOUSE_DATA = {
-  "version": 149,
+  "version": 150,
   "date": "2027-01-02",
   "rooms": [
     {
