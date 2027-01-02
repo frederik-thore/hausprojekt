@@ -287,11 +287,6 @@ window.HOUSE_PRODUCTS = {
       "detail": "Bett, 140 × 200 cm, Kissen in Flieder"
     },
     {
-      "name": "IKEA MALM · Kommode",
-      "detail": "Weiß, 4 Schubladen, 80 × 48 × 100 cm. In der STUVA-Variante.",
-      "url": "https://www.ikea.com/de/de/p/malm-kommode-mit-4-schubladen-weiss-30403571/"
-    },
-    {
       "name": "IKEA EKET",
       "detail": "2 Schubladen, 35 × 35 × 35 cm, wandhängend"
     },
@@ -301,21 +296,17 @@ window.HOUSE_PRODUCTS = {
     },
     {
       "name": "IKEA REINSVOLL",
-      "detail": "Glatte Front in hellem Graugrün mit runden Holzknöpfen",
+      "detail": "Glatte Front in hellem Graugrün mit Blümchengriffen",
       "url": "https://www.ikea.com/de/de/p/reinsvoll-tuer-graugruen-90373793/"
     },
     {
       "name": "Gänseblümchenknöpfe · Design 2",
-      "detail": "4 × 4 cm, acht weiße Blütenblätter, gelbe Mitte. In der Variante PAX mit Blümchengriffen.",
+      "detail": "4 × 4 cm, acht weiße Blütenblätter, gelbe Mitte.",
       "url": "https://www.etsy.com/de/listing/1853571484/ganseblumchen-knaufe-fur-schublade-oder"
     },
     {
       "name": "Fliederfarbene Aufbewahrungstruhe",
-      "detail": "In beiden PAX-Ausführungen, farblich auf den ALLY-Teppich abgestimmt"
-    },
-    {
-      "name": "IKEA STUVA",
-      "detail": "Schrank und Aufbewahrungskiste mit roter Front in der STUVA-Variante."
+      "detail": "Farblich auf den ALLY-Teppich abgestimmt"
     },
     {
       "name": "IKEA KALLAX / HOLMARED",

@@ -1,6 +1,6 @@
 {
-  "version": 125,
-  "date": "2026-12-30",
+  "version": 149,
+  "date": "2027-01-02",
   "rooms": [
     {
       "id": "aussen",
@@ -79,7 +79,9 @@
         "VIGOUR derby V3",
         "Armaturen in Chrom: VIGOUR V2 in der Dusche und derby V3 am Waschtisch",
         "Dusche mit schräger Glastür, ca. 70 cm breit an der Waschtischkante und 90 cm am Festglas",
-        "Bei rund 75° Öffnung bleiben im Modell ca. 3 cm zwischen Glastür und WC.",
+        "Waschtischkante 10 cm von der Wand neben der Tür entfernt",
+        "WC-Mittelachse 46 cm von der rechten Wand entfernt",
+        "35 cm Festglas und 64,7 cm breite Glastür. Bei maximaler Öffnung bleiben 3 cm zum WC und 60,9 cm Durchgang am Waschtisch.",
         "Rahmenloser Flächenspiegel 50 × 100 cm mit geschliffenen Kanten, mittig über dem Waschtisch",
         "Wandfliesen bis ca. 1,50 m, in der Dusche deckenhoch",
         "Fliesen und Beleuchtung nach aktuellem Modell",
@@ -108,6 +110,7 @@
         "PÅHL: vorhandene Breite 128 cm",
         "BRIMNES-Tagesbett",
         "Fünf SMÅSTAD-Hängeschränke: graue und weiße Türen, links bündig",
+        "Zehn aufgeklebte DUPLO-Steine (2 × 2) als Griffe. Oben Grün und Hellblau, unten Blau, Orange und Rot. Die Griffmitten liegen jeweils 5 cm von beiden Türkanten entfernt.",
         "Grüner DYVLINGE mit Kordbezug; TROFAST und KALLAX",
         "Untere Dreierreihe: Unterkante ca. 6 cm über Boden, direkt über der Fußleiste",
         "Obere Zweierreihe: Unterkante ca. 122 cm; etwa 55 cm Platz zwischen den Reihen",
@@ -120,14 +123,12 @@
       "id": "kind-freja",
       "title": "Frejas Zimmer",
       "floor": "OG",
-      "summary": "Zwei PAX-Ausführungen mit REINSVOLL oder Blümchengriffen sowie STUVA – MALM – KALLAX im Vergleich.",
+      "summary": "PAX mit Blümchengriffen an den hellgraugrünen REINSVOLL-Türen, einer ÅHEIM-Spiegeltür und KALLAX daneben.",
       "facts": [
         "MALM 140 × 200 cm mit fliederfarbenen Kissen",
         "EKET mit 2 Schubladen: 35 × 35 × 35 cm, 10 cm Bodenfreiheit",
-        "Standard mit glatten REINSVOLL-Türen in hellem Graugrün, runden Holzknöpfen und einer ÅHEIM-Spiegeltür",
-        "Auf beiden PAX-Holztüren sitzen 4 × 4 cm große Blümchengriffe mit acht weißen Blütenblättern und gelber Mitte. Dazu kommt eine ÅHEIM-Spiegeltür.",
-        "Fliederfarbene Aufbewahrungstruhe in beiden PAX-Ausführungen, abgestimmt auf den ALLY-Teppich",
-        "Alternative ab der Tür: roter STUVA, weiße MALM-Kommode mit vier Schubladen (80 × 48 × 100 cm) und KALLAX",
+        "Auf beiden PAX-Holztüren sitzen 4 × 4 cm große Blümchengriffe mit acht weißen Blütenblättern und gelber Mitte.",
+        "Fliederfarbene Aufbewahrungstruhe, abgestimmt auf den ALLY-Teppich",
         "KALLAX 4 × 2 mit HOLMARED-Holzarbeitsplatte",
         "TROTTEN elektrisch: Eschenachbildung/weiß, 120 × 70 cm, dargestellt auf 71 cm Höhe",
         "RÅSKOG weiß: 35 × 45 × 77 cm, rechts am Schreibtisch",
@@ -136,7 +137,7 @@
         "LENDA elfenbeinweiß, bodenlang an weißer Gardinenstange",
         "MacBook Neo in Rosa, mittig auf dem TROTTEN",
         "GREJSIMOJS: drei gestapelte Bodenkissen vor dem KALLAX, Ø 58 / 45 / 32 cm",
-        "Weiße Wand hinter dem Bett in allen drei Varianten"
+        "Weiße Wand hinter dem Bett"
       ]
     },
     {
@@ -191,6 +192,7 @@
       "floor": "OG",
       "summary": "Treppenankunft und Verbindung der Räume.",
       "facts": [
+        "Drei weiße BILLY à 40 cm mittig in der 226 cm breiten Nische. Alle drei OXBERG-Türen und die Festböden darüber in „Blau mit Nebel“.",
         "Glasgeländer im aktuellen Modellstand",
         "BARLAST-Beleuchtung",
         "Dachschräge und Bodentreppenzugang"
@@ -205,7 +207,7 @@
         "Orthografische Darstellungen ohne perspektivische Verzerrung",
         "Das 3D-Modell dient der Planung und Visualisierung; kein Ausführungsplan",
         "Erdgeschoss mit aktueller Standard-Gesprächsrunde: zwei Sessel, Récamiere zur Fensterseite, ohne Teppich und Stehleuchte",
-        "Obergeschoss mit Frejas PAX-Standard: REINSVOLL, fliederfarbene Truhe und weiße Bettwand"
+        "Obergeschoss mit drei BILLY-Regalen in der Flurnische, Frejas PAX mit Blümchengriffen und Henriks SMÅSTAD mit DUPLO-Griffen"
       ]
     }
   ],
@@ -1341,84 +1343,20 @@
       "variant": "standard"
     },
     {
-      "id": "kind-freja-pax-reinsvoll-03",
-      "room": "kind-freja",
-      "title": "PAX mit REINSVOLL und ÅHEIM neben dem KALLAX",
-      "lens": 18,
+      "id": "kind-henrik-standard-09",
+      "room": "kind-henrik",
+      "title": "Alle fünf Griffpaare von vorn",
+      "lens": 32,
       "projection": "perspective",
-      "variant": "pax-reinsvoll"
+      "variant": "standard"
     },
     {
-      "id": "kind-freja-pax-reinsvoll-08",
-      "room": "kind-freja",
-      "title": "Vom Bett zur Schrankwand und zum Fenster",
-      "lens": 19,
+      "id": "kind-henrik-standard-10",
+      "room": "kind-henrik",
+      "title": "Hellblaue DUPLO-Griffe im Detail",
+      "lens": 57,
       "projection": "perspective",
-      "variant": "pax-reinsvoll"
-    },
-    {
-      "id": "kind-freja-pax-reinsvoll-09",
-      "room": "kind-freja",
-      "title": "Vom Schreibtisch zu Bett und Schrank",
-      "lens": 18,
-      "projection": "perspective",
-      "variant": "pax-reinsvoll"
-    },
-    {
-      "id": "kind-freja-pax-reinsvoll-10",
-      "room": "kind-freja",
-      "title": "Schrankwand und Eingang von der Truhe aus",
-      "lens": 22,
-      "projection": "perspective",
-      "variant": "pax-reinsvoll"
-    },
-    {
-      "id": "kind-freja-pax-reinsvoll-01",
-      "room": "kind-freja",
-      "title": "Vom Eingang · neue Aufteilung",
-      "lens": 18,
-      "projection": "perspective",
-      "variant": "pax-reinsvoll"
-    },
-    {
-      "id": "kind-freja-pax-reinsvoll-02",
-      "room": "kind-freja",
-      "title": "Vom Fenster zum Bett",
-      "lens": 19,
-      "projection": "perspective",
-      "variant": "pax-reinsvoll"
-    },
-    {
-      "id": "kind-freja-pax-reinsvoll-04",
-      "room": "kind-freja",
-      "title": "TROTTEN mit MacBook Neo und RÅSKOG",
-      "lens": 25,
-      "projection": "perspective",
-      "variant": "pax-reinsvoll"
-    },
-    {
-      "id": "kind-freja-pax-reinsvoll-05",
-      "room": "kind-freja",
-      "title": "Gesamter Raum",
-      "lens": 15,
-      "projection": "perspective",
-      "variant": "pax-reinsvoll"
-    },
-    {
-      "id": "kind-freja-pax-reinsvoll-06",
-      "room": "kind-freja",
-      "title": "Neue Anordnung im Hausgrundriss",
-      "lens": 50,
-      "projection": "orthographic",
-      "variant": "pax-reinsvoll"
-    },
-    {
-      "id": "kind-freja-pax-reinsvoll-07",
-      "room": "kind-freja",
-      "title": "Bett mit schwebendem EKET und Stauraum",
-      "lens": 22,
-      "projection": "perspective",
-      "variant": "pax-reinsvoll"
+      "variant": "standard"
     },
     {
       "id": "kind-freja-pax-blumen-03",
@@ -1507,86 +1445,6 @@
       "lens": 65,
       "projection": "perspective",
       "variant": "pax-blumen"
-    },
-    {
-      "id": "kind-freja-stuva-malm-03",
-      "room": "kind-freja",
-      "title": "STUVA, MALM und KALLAX",
-      "lens": 18,
-      "projection": "perspective",
-      "variant": "stuva-malm"
-    },
-    {
-      "id": "kind-freja-stuva-malm-08",
-      "room": "kind-freja",
-      "title": "Vom Bett zur Schrankwand und zum Fenster",
-      "lens": 19,
-      "projection": "perspective",
-      "variant": "stuva-malm"
-    },
-    {
-      "id": "kind-freja-stuva-malm-09",
-      "room": "kind-freja",
-      "title": "Vom Schreibtisch zu Bett und Schrank",
-      "lens": 18,
-      "projection": "perspective",
-      "variant": "stuva-malm"
-    },
-    {
-      "id": "kind-freja-stuva-malm-10",
-      "room": "kind-freja",
-      "title": "Schrankwand und Eingang von der Truhe aus",
-      "lens": 22,
-      "projection": "perspective",
-      "variant": "stuva-malm"
-    },
-    {
-      "id": "kind-freja-stuva-malm-01",
-      "room": "kind-freja",
-      "title": "Vom Eingang zur Schrankwand",
-      "lens": 18,
-      "projection": "perspective",
-      "variant": "stuva-malm"
-    },
-    {
-      "id": "kind-freja-stuva-malm-02",
-      "room": "kind-freja",
-      "title": "Vom Fenster zum Bett",
-      "lens": 19,
-      "projection": "perspective",
-      "variant": "stuva-malm"
-    },
-    {
-      "id": "kind-freja-stuva-malm-04",
-      "room": "kind-freja",
-      "title": "TROTTEN mit MacBook Neo und RÅSKOG",
-      "lens": 25,
-      "projection": "perspective",
-      "variant": "stuva-malm"
-    },
-    {
-      "id": "kind-freja-stuva-malm-05",
-      "room": "kind-freja",
-      "title": "Gesamter Raum",
-      "lens": 15,
-      "projection": "perspective",
-      "variant": "stuva-malm"
-    },
-    {
-      "id": "kind-freja-stuva-malm-06",
-      "room": "kind-freja",
-      "title": "Anordnung im Hausgrundriss",
-      "lens": 50,
-      "projection": "orthographic",
-      "variant": "stuva-malm"
-    },
-    {
-      "id": "kind-freja-stuva-malm-07",
-      "room": "kind-freja",
-      "title": "Bett mit schwebendem EKET und Stauraum",
-      "lens": 22,
-      "projection": "perspective",
-      "variant": "stuva-malm"
     },
     {
       "id": "schlafen-v4-01",
@@ -1878,52 +1736,140 @@
       "variant": "standard"
     },
     {
-      "id": "flur-og-standard-06",
+      "id": "flur-og-nebel-07",
+      "room": "flur-og",
+      "title": "Nische zwischen den Kinderzimmern",
+      "lens": 22,
+      "projection": "perspective",
+      "variant": "nebel"
+    },
+    {
+      "id": "flur-og-nebel-08",
+      "room": "flur-og",
+      "title": "Blick vom Treppenabsatz",
+      "lens": 18,
+      "projection": "perspective",
+      "variant": "nebel"
+    },
+    {
+      "id": "flur-og-nebel-09",
+      "room": "flur-og",
+      "title": "Nische und Türbereiche · Draufsicht",
+      "lens": 50,
+      "projection": "orthographic",
+      "variant": "nebel"
+    },
+    {
+      "id": "flur-og-nebel-10",
+      "room": "flur-og",
+      "title": "Aus Henriks Zimmer in den Flur",
+      "lens": 18,
+      "projection": "perspective",
+      "variant": "nebel"
+    },
+    {
+      "id": "flur-og-nebel-11",
+      "room": "flur-og",
+      "title": "Aus Frejas Zimmer in den Flur",
+      "lens": 18,
+      "projection": "perspective",
+      "variant": "nebel"
+    },
+    {
+      "id": "flur-og-nebel-12",
+      "room": "flur-og",
+      "title": "Vom Schlafzimmer zur Nische",
+      "lens": 21,
+      "projection": "perspective",
+      "variant": "nebel"
+    },
+    {
+      "id": "flur-og-nebel-13",
+      "room": "flur-og",
+      "title": "Vom Familienbad zur Nische",
+      "lens": 21,
+      "projection": "perspective",
+      "variant": "nebel"
+    },
+    {
+      "id": "flur-og-nebel-14",
+      "room": "flur-og",
+      "title": "Regalfächer auf Augenhöhe",
+      "lens": 40,
+      "projection": "perspective",
+      "variant": "nebel"
+    },
+    {
+      "id": "flur-og-nebel-06",
       "room": "flur-og",
       "title": "Vom Flur in Frejas Zimmer",
       "lens": 24,
       "projection": "perspective",
-      "variant": "standard"
+      "variant": "nebel"
     },
     {
-      "id": "flur-og-standard-01",
+      "id": "flur-og-nebel-01",
       "room": "flur-og",
       "title": "Flur · Übersicht",
       "lens": 22,
       "projection": "perspective",
-      "variant": "standard"
+      "variant": "nebel"
     },
     {
-      "id": "flur-og-standard-02",
+      "id": "flur-og-nebel-02",
       "room": "flur-og",
       "title": "Flur · Weitwinkel",
       "lens": 18,
       "projection": "perspective",
-      "variant": "standard"
+      "variant": "nebel"
     },
     {
-      "id": "flur-og-standard-03",
+      "id": "flur-og-nebel-03",
       "room": "flur-og",
       "title": "Treppenankunft",
       "lens": 25,
       "projection": "perspective",
-      "variant": "standard"
+      "variant": "nebel"
     },
     {
-      "id": "flur-og-standard-04",
+      "id": "flur-og-nebel-04",
       "room": "flur-og",
       "title": "Blick die Treppe hinunter",
       "lens": 18,
       "projection": "perspective",
-      "variant": "standard"
+      "variant": "nebel"
     },
     {
-      "id": "flur-og-standard-05",
+      "id": "flur-og-nebel-05",
       "room": "flur-og",
       "title": "Galerie und Übergang zu den Zimmern",
       "lens": 18,
       "projection": "perspective",
-      "variant": "standard"
+      "variant": "nebel"
+    },
+    {
+      "id": "flur-og-nebel-15",
+      "room": "flur-og",
+      "title": "Treppenaufgang · Stufe 7",
+      "lens": 26,
+      "projection": "perspective",
+      "variant": "nebel"
+    },
+    {
+      "id": "flur-og-nebel-16",
+      "room": "flur-og",
+      "title": "Treppenaufgang · Stufe 9",
+      "lens": 26,
+      "projection": "perspective",
+      "variant": "nebel"
+    },
+    {
+      "id": "flur-og-nebel-17",
+      "room": "flur-og",
+      "title": "Treppenaufgang · Stufe 13",
+      "lens": 26,
+      "projection": "perspective",
+      "variant": "nebel"
     },
     {
       "id": "grundrisse-standard-01",
