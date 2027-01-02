@@ -17,12 +17,12 @@ window.HOUSE_DATA = {
       "id": "wohnen",
       "title": "Wohnen & Essen",
       "floor": "EG",
-      "summary": "Aktueller Favorit: zwei Sessel als Gesprächsrunde mit näher herangerücktem Sessel. Die ursprüngliche Basisanordnung und die Ein-Sessel-Alternative bleiben zum Vergleich verfügbar.",
+      "summary": "Zwei Sessel und das Sofa bilden eine Gesprächsrunde um den Couchtisch. Die Récamiere liegt an der Fensterseite.",
       "facts": [
         "ÄPPLARYD und EKENÄSET bleiben die Grundlage; KALLAX und Fernseher behalten ihre Positionen",
-        "Standard: zwei Sessel; der bisher weiter zurückstehende Sessel ist 20 cm zum Couchtisch gerückt",
-        "Freies Parkett ohne Teppich und ohne Stehleuchte; ursprüngliche Basisanordnung und Ein-Sessel-Alternative bleiben umschaltbar",
-        "Neun identische Kameraperspektiven je Anordnung, einschließlich zwei Draufsichten",
+        "Der rechte Sessel ist 20 cm näher an den Couchtisch gerückt",
+        "Freies Parkett ohne Teppich und ohne Stehleuchte",
+        "Neun Ansichten, darunter zwei Draufsichten",
         "Die Récamiere ragt vor einen Teil der Verglasung. Öffnungsrichtung und nutzbarer Durchgang der Terrassentür sind noch am Türplan zu bestätigen."
       ]
     },
@@ -214,7 +214,7 @@ window.HOUSE_DATA = {
       "id": "aussen-standard-01",
       "room": "aussen",
       "title": "Gesamthaus · Nordost",
-      "lens": 24.0,
+      "lens": 24,
       "projection": "orthographic",
       "variant": "standard"
     },
@@ -222,7 +222,7 @@ window.HOUSE_DATA = {
       "id": "aussen-standard-02",
       "room": "aussen",
       "title": "Gesamthaus · Südwest",
-      "lens": 24.0,
+      "lens": 24,
       "projection": "orthographic",
       "variant": "standard"
     },
@@ -230,7 +230,7 @@ window.HOUSE_DATA = {
       "id": "aussen-standard-03",
       "room": "aussen",
       "title": "Südwest / Südost",
-      "lens": 50.0,
+      "lens": 50,
       "projection": "orthographic",
       "variant": "standard"
     },
@@ -238,7 +238,7 @@ window.HOUSE_DATA = {
       "id": "aussen-standard-04",
       "room": "aussen",
       "title": "Nordost / Nordwest",
-      "lens": 50.0,
+      "lens": 50,
       "projection": "orthographic",
       "variant": "standard"
     },
@@ -246,7 +246,7 @@ window.HOUSE_DATA = {
       "id": "aussen-standard-05",
       "room": "aussen",
       "title": "Carport · Zufahrt",
-      "lens": 35.0,
+      "lens": 35,
       "projection": "perspective",
       "variant": "standard"
     },
@@ -254,7 +254,7 @@ window.HOUSE_DATA = {
       "id": "aussen-standard-06",
       "room": "aussen",
       "title": "Carport · Dachbegrünung",
-      "lens": 50.0,
+      "lens": 50,
       "projection": "orthographic",
       "variant": "standard"
     },
@@ -262,7 +262,7 @@ window.HOUSE_DATA = {
       "id": "aussen-standard-07",
       "room": "aussen",
       "title": "Garten von der Straße",
-      "lens": 45.0,
+      "lens": 45,
       "projection": "perspective",
       "variant": "standard"
     },
@@ -270,7 +270,7 @@ window.HOUSE_DATA = {
       "id": "aussen-standard-08",
       "room": "aussen",
       "title": "Terrasse und Pergola",
-      "lens": 48.0,
+      "lens": 48,
       "projection": "perspective",
       "variant": "standard"
     },
@@ -278,7 +278,7 @@ window.HOUSE_DATA = {
       "id": "aussen-standard-09",
       "room": "aussen",
       "title": "Dach und Photovoltaik",
-      "lens": 50.0,
+      "lens": 50,
       "projection": "orthographic",
       "variant": "standard"
     },
@@ -286,7 +286,7 @@ window.HOUSE_DATA = {
       "id": "aussen-standard-10",
       "room": "aussen",
       "title": "Fassade · Materialdetails",
-      "lens": 50.0,
+      "lens": 50,
       "projection": "orthographic",
       "variant": "standard"
     },
@@ -294,7 +294,7 @@ window.HOUSE_DATA = {
       "id": "aussen-standard-11",
       "room": "aussen",
       "title": "Grundstück · Übersicht",
-      "lens": 45.0,
+      "lens": 45,
       "projection": "orthographic",
       "variant": "standard"
     },
@@ -302,7 +302,7 @@ window.HOUSE_DATA = {
       "id": "aussen-greige-01",
       "room": "aussen",
       "title": "Gesamthaus · Nordost",
-      "lens": 24.0,
+      "lens": 24,
       "projection": "orthographic",
       "variant": "aussen-greige"
     },
@@ -310,7 +310,7 @@ window.HOUSE_DATA = {
       "id": "aussen-greige-02",
       "room": "aussen",
       "title": "Gesamthaus · Südwest",
-      "lens": 24.0,
+      "lens": 24,
       "projection": "orthographic",
       "variant": "aussen-greige"
     },
@@ -318,7 +318,7 @@ window.HOUSE_DATA = {
       "id": "aussen-greige-03",
       "room": "aussen",
       "title": "Südwest / Südost",
-      "lens": 50.0,
+      "lens": 50,
       "projection": "orthographic",
       "variant": "aussen-greige"
     },
@@ -326,7 +326,7 @@ window.HOUSE_DATA = {
       "id": "aussen-greige-04",
       "room": "aussen",
       "title": "Nordost / Nordwest",
-      "lens": 50.0,
+      "lens": 50,
       "projection": "orthographic",
       "variant": "aussen-greige"
     },
@@ -334,7 +334,7 @@ window.HOUSE_DATA = {
       "id": "aussen-greige-05",
       "room": "aussen",
       "title": "Carport · Zufahrt",
-      "lens": 35.0,
+      "lens": 35,
       "projection": "perspective",
       "variant": "aussen-greige"
     },
@@ -342,7 +342,7 @@ window.HOUSE_DATA = {
       "id": "aussen-greige-06",
       "room": "aussen",
       "title": "Carport · Dachbegrünung",
-      "lens": 50.0,
+      "lens": 50,
       "projection": "orthographic",
       "variant": "aussen-greige"
     },
@@ -350,7 +350,7 @@ window.HOUSE_DATA = {
       "id": "aussen-greige-07",
       "room": "aussen",
       "title": "Garten von der Straße",
-      "lens": 45.0,
+      "lens": 45,
       "projection": "perspective",
       "variant": "aussen-greige"
     },
@@ -358,7 +358,7 @@ window.HOUSE_DATA = {
       "id": "aussen-greige-08",
       "room": "aussen",
       "title": "Terrasse und Pergola",
-      "lens": 48.0,
+      "lens": 48,
       "projection": "perspective",
       "variant": "aussen-greige"
     },
@@ -366,7 +366,7 @@ window.HOUSE_DATA = {
       "id": "aussen-greige-09",
       "room": "aussen",
       "title": "Dach und Photovoltaik",
-      "lens": 50.0,
+      "lens": 50,
       "projection": "orthographic",
       "variant": "aussen-greige"
     },
@@ -374,7 +374,7 @@ window.HOUSE_DATA = {
       "id": "aussen-greige-10",
       "room": "aussen",
       "title": "Fassade · Materialdetails",
-      "lens": 50.0,
+      "lens": 50,
       "projection": "orthographic",
       "variant": "aussen-greige"
     },
@@ -382,7 +382,7 @@ window.HOUSE_DATA = {
       "id": "aussen-greige-11",
       "room": "aussen",
       "title": "Grundstück · Übersicht",
-      "lens": 45.0,
+      "lens": 45,
       "projection": "orthographic",
       "variant": "aussen-greige"
     },
@@ -390,7 +390,7 @@ window.HOUSE_DATA = {
       "id": "aussen-creme-01",
       "room": "aussen",
       "title": "Gesamthaus · Nordost",
-      "lens": 24.0,
+      "lens": 24,
       "projection": "orthographic",
       "variant": "aussen-creme"
     },
@@ -398,7 +398,7 @@ window.HOUSE_DATA = {
       "id": "aussen-creme-02",
       "room": "aussen",
       "title": "Gesamthaus · Südwest",
-      "lens": 24.0,
+      "lens": 24,
       "projection": "orthographic",
       "variant": "aussen-creme"
     },
@@ -406,7 +406,7 @@ window.HOUSE_DATA = {
       "id": "aussen-creme-03",
       "room": "aussen",
       "title": "Südwest / Südost",
-      "lens": 50.0,
+      "lens": 50,
       "projection": "orthographic",
       "variant": "aussen-creme"
     },
@@ -414,7 +414,7 @@ window.HOUSE_DATA = {
       "id": "aussen-creme-04",
       "room": "aussen",
       "title": "Nordost / Nordwest",
-      "lens": 50.0,
+      "lens": 50,
       "projection": "orthographic",
       "variant": "aussen-creme"
     },
@@ -422,7 +422,7 @@ window.HOUSE_DATA = {
       "id": "aussen-creme-05",
       "room": "aussen",
       "title": "Carport · Zufahrt",
-      "lens": 35.0,
+      "lens": 35,
       "projection": "perspective",
       "variant": "aussen-creme"
     },
@@ -430,7 +430,7 @@ window.HOUSE_DATA = {
       "id": "aussen-creme-06",
       "room": "aussen",
       "title": "Carport · Dachbegrünung",
-      "lens": 50.0,
+      "lens": 50,
       "projection": "orthographic",
       "variant": "aussen-creme"
     },
@@ -438,7 +438,7 @@ window.HOUSE_DATA = {
       "id": "aussen-creme-07",
       "room": "aussen",
       "title": "Garten von der Straße",
-      "lens": 45.0,
+      "lens": 45,
       "projection": "perspective",
       "variant": "aussen-creme"
     },
@@ -446,7 +446,7 @@ window.HOUSE_DATA = {
       "id": "aussen-creme-08",
       "room": "aussen",
       "title": "Terrasse und Pergola",
-      "lens": 48.0,
+      "lens": 48,
       "projection": "perspective",
       "variant": "aussen-creme"
     },
@@ -454,7 +454,7 @@ window.HOUSE_DATA = {
       "id": "aussen-creme-09",
       "room": "aussen",
       "title": "Dach und Photovoltaik",
-      "lens": 50.0,
+      "lens": 50,
       "projection": "orthographic",
       "variant": "aussen-creme"
     },
@@ -462,7 +462,7 @@ window.HOUSE_DATA = {
       "id": "aussen-creme-10",
       "room": "aussen",
       "title": "Fassade · Materialdetails",
-      "lens": 50.0,
+      "lens": 50,
       "projection": "orthographic",
       "variant": "aussen-creme"
     },
@@ -470,7 +470,7 @@ window.HOUSE_DATA = {
       "id": "aussen-creme-11",
       "room": "aussen",
       "title": "Grundstück · Übersicht",
-      "lens": 45.0,
+      "lens": 45,
       "projection": "orthographic",
       "variant": "aussen-creme"
     },
@@ -478,7 +478,7 @@ window.HOUSE_DATA = {
       "id": "aussen-hellgrau-01",
       "room": "aussen",
       "title": "Gesamthaus · Nordost",
-      "lens": 24.0,
+      "lens": 24,
       "projection": "orthographic",
       "variant": "aussen-hellgrau"
     },
@@ -486,7 +486,7 @@ window.HOUSE_DATA = {
       "id": "aussen-hellgrau-02",
       "room": "aussen",
       "title": "Gesamthaus · Südwest",
-      "lens": 24.0,
+      "lens": 24,
       "projection": "orthographic",
       "variant": "aussen-hellgrau"
     },
@@ -494,7 +494,7 @@ window.HOUSE_DATA = {
       "id": "aussen-hellgrau-03",
       "room": "aussen",
       "title": "Südwest / Südost",
-      "lens": 50.0,
+      "lens": 50,
       "projection": "orthographic",
       "variant": "aussen-hellgrau"
     },
@@ -502,7 +502,7 @@ window.HOUSE_DATA = {
       "id": "aussen-hellgrau-04",
       "room": "aussen",
       "title": "Nordost / Nordwest",
-      "lens": 50.0,
+      "lens": 50,
       "projection": "orthographic",
       "variant": "aussen-hellgrau"
     },
@@ -510,7 +510,7 @@ window.HOUSE_DATA = {
       "id": "aussen-hellgrau-05",
       "room": "aussen",
       "title": "Carport · Zufahrt",
-      "lens": 35.0,
+      "lens": 35,
       "projection": "perspective",
       "variant": "aussen-hellgrau"
     },
@@ -518,7 +518,7 @@ window.HOUSE_DATA = {
       "id": "aussen-hellgrau-06",
       "room": "aussen",
       "title": "Carport · Dachbegrünung",
-      "lens": 50.0,
+      "lens": 50,
       "projection": "orthographic",
       "variant": "aussen-hellgrau"
     },
@@ -526,7 +526,7 @@ window.HOUSE_DATA = {
       "id": "aussen-hellgrau-07",
       "room": "aussen",
       "title": "Garten von der Straße",
-      "lens": 45.0,
+      "lens": 45,
       "projection": "perspective",
       "variant": "aussen-hellgrau"
     },
@@ -534,7 +534,7 @@ window.HOUSE_DATA = {
       "id": "aussen-hellgrau-08",
       "room": "aussen",
       "title": "Terrasse und Pergola",
-      "lens": 48.0,
+      "lens": 48,
       "projection": "perspective",
       "variant": "aussen-hellgrau"
     },
@@ -542,7 +542,7 @@ window.HOUSE_DATA = {
       "id": "aussen-hellgrau-09",
       "room": "aussen",
       "title": "Dach und Photovoltaik",
-      "lens": 50.0,
+      "lens": 50,
       "projection": "orthographic",
       "variant": "aussen-hellgrau"
     },
@@ -550,7 +550,7 @@ window.HOUSE_DATA = {
       "id": "aussen-hellgrau-10",
       "room": "aussen",
       "title": "Fassade · Materialdetails",
-      "lens": 50.0,
+      "lens": 50,
       "projection": "orthographic",
       "variant": "aussen-hellgrau"
     },
@@ -558,7 +558,7 @@ window.HOUSE_DATA = {
       "id": "aussen-hellgrau-11",
       "room": "aussen",
       "title": "Grundstück · Übersicht",
-      "lens": 45.0,
+      "lens": 45,
       "projection": "orthographic",
       "variant": "aussen-hellgrau"
     },
@@ -566,7 +566,7 @@ window.HOUSE_DATA = {
       "id": "aussen-sandgrau-01",
       "room": "aussen",
       "title": "Gesamthaus · Nordost",
-      "lens": 24.0,
+      "lens": 24,
       "projection": "orthographic",
       "variant": "aussen-sandgrau"
     },
@@ -574,7 +574,7 @@ window.HOUSE_DATA = {
       "id": "aussen-sandgrau-02",
       "room": "aussen",
       "title": "Gesamthaus · Südwest",
-      "lens": 24.0,
+      "lens": 24,
       "projection": "orthographic",
       "variant": "aussen-sandgrau"
     },
@@ -582,7 +582,7 @@ window.HOUSE_DATA = {
       "id": "aussen-sandgrau-03",
       "room": "aussen",
       "title": "Südwest / Südost",
-      "lens": 50.0,
+      "lens": 50,
       "projection": "orthographic",
       "variant": "aussen-sandgrau"
     },
@@ -590,7 +590,7 @@ window.HOUSE_DATA = {
       "id": "aussen-sandgrau-04",
       "room": "aussen",
       "title": "Nordost / Nordwest",
-      "lens": 50.0,
+      "lens": 50,
       "projection": "orthographic",
       "variant": "aussen-sandgrau"
     },
@@ -598,7 +598,7 @@ window.HOUSE_DATA = {
       "id": "aussen-sandgrau-05",
       "room": "aussen",
       "title": "Carport · Zufahrt",
-      "lens": 35.0,
+      "lens": 35,
       "projection": "perspective",
       "variant": "aussen-sandgrau"
     },
@@ -606,7 +606,7 @@ window.HOUSE_DATA = {
       "id": "aussen-sandgrau-06",
       "room": "aussen",
       "title": "Carport · Dachbegrünung",
-      "lens": 50.0,
+      "lens": 50,
       "projection": "orthographic",
       "variant": "aussen-sandgrau"
     },
@@ -614,7 +614,7 @@ window.HOUSE_DATA = {
       "id": "aussen-sandgrau-07",
       "room": "aussen",
       "title": "Garten von der Straße",
-      "lens": 45.0,
+      "lens": 45,
       "projection": "perspective",
       "variant": "aussen-sandgrau"
     },
@@ -622,7 +622,7 @@ window.HOUSE_DATA = {
       "id": "aussen-sandgrau-08",
       "room": "aussen",
       "title": "Terrasse und Pergola",
-      "lens": 48.0,
+      "lens": 48,
       "projection": "perspective",
       "variant": "aussen-sandgrau"
     },
@@ -630,7 +630,7 @@ window.HOUSE_DATA = {
       "id": "aussen-sandgrau-09",
       "room": "aussen",
       "title": "Dach und Photovoltaik",
-      "lens": 50.0,
+      "lens": 50,
       "projection": "orthographic",
       "variant": "aussen-sandgrau"
     },
@@ -638,7 +638,7 @@ window.HOUSE_DATA = {
       "id": "aussen-sandgrau-10",
       "room": "aussen",
       "title": "Fassade · Materialdetails",
-      "lens": 50.0,
+      "lens": 50,
       "projection": "orthographic",
       "variant": "aussen-sandgrau"
     },
@@ -646,7 +646,7 @@ window.HOUSE_DATA = {
       "id": "aussen-sandgrau-11",
       "room": "aussen",
       "title": "Grundstück · Übersicht",
-      "lens": 45.0,
+      "lens": 45,
       "projection": "orthographic",
       "variant": "aussen-sandgrau"
     },
@@ -654,7 +654,7 @@ window.HOUSE_DATA = {
       "id": "aussen-dunkelgrau-01",
       "room": "aussen",
       "title": "Gesamthaus · Nordost",
-      "lens": 24.0,
+      "lens": 24,
       "projection": "orthographic",
       "variant": "aussen-dunkelgrau"
     },
@@ -662,7 +662,7 @@ window.HOUSE_DATA = {
       "id": "aussen-dunkelgrau-02",
       "room": "aussen",
       "title": "Gesamthaus · Südwest",
-      "lens": 24.0,
+      "lens": 24,
       "projection": "orthographic",
       "variant": "aussen-dunkelgrau"
     },
@@ -670,7 +670,7 @@ window.HOUSE_DATA = {
       "id": "aussen-dunkelgrau-03",
       "room": "aussen",
       "title": "Südwest / Südost",
-      "lens": 50.0,
+      "lens": 50,
       "projection": "orthographic",
       "variant": "aussen-dunkelgrau"
     },
@@ -678,7 +678,7 @@ window.HOUSE_DATA = {
       "id": "aussen-dunkelgrau-04",
       "room": "aussen",
       "title": "Nordost / Nordwest",
-      "lens": 50.0,
+      "lens": 50,
       "projection": "orthographic",
       "variant": "aussen-dunkelgrau"
     },
@@ -686,7 +686,7 @@ window.HOUSE_DATA = {
       "id": "aussen-dunkelgrau-05",
       "room": "aussen",
       "title": "Carport · Zufahrt",
-      "lens": 35.0,
+      "lens": 35,
       "projection": "perspective",
       "variant": "aussen-dunkelgrau"
     },
@@ -694,7 +694,7 @@ window.HOUSE_DATA = {
       "id": "aussen-dunkelgrau-06",
       "room": "aussen",
       "title": "Carport · Dachbegrünung",
-      "lens": 50.0,
+      "lens": 50,
       "projection": "orthographic",
       "variant": "aussen-dunkelgrau"
     },
@@ -702,7 +702,7 @@ window.HOUSE_DATA = {
       "id": "aussen-dunkelgrau-07",
       "room": "aussen",
       "title": "Garten von der Straße",
-      "lens": 45.0,
+      "lens": 45,
       "projection": "perspective",
       "variant": "aussen-dunkelgrau"
     },
@@ -710,7 +710,7 @@ window.HOUSE_DATA = {
       "id": "aussen-dunkelgrau-08",
       "room": "aussen",
       "title": "Terrasse und Pergola",
-      "lens": 48.0,
+      "lens": 48,
       "projection": "perspective",
       "variant": "aussen-dunkelgrau"
     },
@@ -718,7 +718,7 @@ window.HOUSE_DATA = {
       "id": "aussen-dunkelgrau-09",
       "room": "aussen",
       "title": "Dach und Photovoltaik",
-      "lens": 50.0,
+      "lens": 50,
       "projection": "orthographic",
       "variant": "aussen-dunkelgrau"
     },
@@ -726,7 +726,7 @@ window.HOUSE_DATA = {
       "id": "aussen-dunkelgrau-10",
       "room": "aussen",
       "title": "Fassade · Materialdetails",
-      "lens": 50.0,
+      "lens": 50,
       "projection": "orthographic",
       "variant": "aussen-dunkelgrau"
     },
@@ -734,159 +734,15 @@ window.HOUSE_DATA = {
       "id": "aussen-dunkelgrau-11",
       "room": "aussen",
       "title": "Grundstück · Übersicht",
-      "lens": 45.0,
+      "lens": 45,
       "projection": "orthographic",
       "variant": "aussen-dunkelgrau"
-    },
-    {
-      "id": "wohnen-standard-01",
-      "room": "wohnen",
-      "title": "Wohnzimmer · Sitzgruppe im Raum",
-      "lens": 24.0,
-      "projection": "perspective",
-      "variant": "standard"
-    },
-    {
-      "id": "wohnen-standard-02",
-      "room": "wohnen",
-      "title": "Vom Essbereich zur Sitzgruppe",
-      "lens": 20,
-      "projection": "perspective",
-      "variant": "standard"
-    },
-    {
-      "id": "wohnen-standard-03",
-      "room": "wohnen",
-      "title": "Vom Wohnbereich durch den gesamten Raum",
-      "lens": 18,
-      "projection": "perspective",
-      "variant": "standard"
-    },
-    {
-      "id": "wohnen-standard-06",
-      "room": "wohnen",
-      "title": "Wohnbereich und Übergang zur Terrasse",
-      "lens": 20,
-      "projection": "perspective",
-      "variant": "standard"
-    },
-    {
-      "id": "wohnen-standard-08",
-      "room": "wohnen",
-      "title": "Wohnen und Essen · Draufsicht",
-      "lens": 50.0,
-      "projection": "orthographic",
-      "variant": "standard"
-    },
-    {
-      "id": "wohnen-standard-10",
-      "room": "wohnen",
-      "title": "Vom Flureingang · Zugang zur Sitzgruppe",
-      "lens": 22,
-      "projection": "perspective",
-      "variant": "standard"
-    },
-    {
-      "id": "wohnen-standard-11",
-      "room": "wohnen",
-      "title": "Von der Terrasse · Sessel und Essplatz",
-      "lens": 22,
-      "projection": "perspective",
-      "variant": "standard"
-    },
-    {
-      "id": "wohnen-standard-12",
-      "room": "wohnen",
-      "title": "Sitzgruppe · Draufsicht zum Wege-Vergleich",
-      "lens": 50,
-      "projection": "orthographic",
-      "variant": "standard"
-    },
-    {
-      "id": "wohnen-standard-13",
-      "room": "wohnen",
-      "title": "Sitzgruppe und Essplatz · räumlicher Überblick",
-      "lens": 25,
-      "projection": "perspective",
-      "variant": "standard"
-    },
-    {
-      "id": "wohnen-ein-sessel-01",
-      "room": "wohnen",
-      "title": "Wohnzimmer · Sitzgruppe im Raum",
-      "lens": 24.0,
-      "projection": "perspective",
-      "variant": "ein-sessel"
-    },
-    {
-      "id": "wohnen-ein-sessel-02",
-      "room": "wohnen",
-      "title": "Vom Essbereich zur Sitzgruppe",
-      "lens": 20,
-      "projection": "perspective",
-      "variant": "ein-sessel"
-    },
-    {
-      "id": "wohnen-ein-sessel-03",
-      "room": "wohnen",
-      "title": "Vom Wohnbereich durch den gesamten Raum",
-      "lens": 18,
-      "projection": "perspective",
-      "variant": "ein-sessel"
-    },
-    {
-      "id": "wohnen-ein-sessel-06",
-      "room": "wohnen",
-      "title": "Wohnbereich und Übergang zur Terrasse",
-      "lens": 20,
-      "projection": "perspective",
-      "variant": "ein-sessel"
-    },
-    {
-      "id": "wohnen-ein-sessel-08",
-      "room": "wohnen",
-      "title": "Wohnen und Essen · Draufsicht",
-      "lens": 50.0,
-      "projection": "orthographic",
-      "variant": "ein-sessel"
-    },
-    {
-      "id": "wohnen-ein-sessel-10",
-      "room": "wohnen",
-      "title": "Vom Flureingang · Zugang zur Sitzgruppe",
-      "lens": 22,
-      "projection": "perspective",
-      "variant": "ein-sessel"
-    },
-    {
-      "id": "wohnen-ein-sessel-11",
-      "room": "wohnen",
-      "title": "Von der Terrasse · Sessel und Essplatz",
-      "lens": 22,
-      "projection": "perspective",
-      "variant": "ein-sessel"
-    },
-    {
-      "id": "wohnen-ein-sessel-12",
-      "room": "wohnen",
-      "title": "Sitzgruppe · Draufsicht zum Wege-Vergleich",
-      "lens": 50,
-      "projection": "orthographic",
-      "variant": "ein-sessel"
-    },
-    {
-      "id": "wohnen-ein-sessel-13",
-      "room": "wohnen",
-      "title": "Sitzgruppe und Essplatz · räumlicher Überblick",
-      "lens": 25,
-      "projection": "perspective",
-      "variant": "ein-sessel"
     },
     {
       "id": "wohnen-zwei-sessel-nah-01",
       "room": "wohnen",
       "title": "Wohnzimmer · Sitzgruppe im Raum",
-      "lens": 24.0,
+      "lens": 24,
       "projection": "perspective",
       "variant": "zwei-sessel-nah"
     },
@@ -918,7 +774,7 @@ window.HOUSE_DATA = {
       "id": "wohnen-zwei-sessel-nah-08",
       "room": "wohnen",
       "title": "Wohnen und Essen · Draufsicht",
-      "lens": 50.0,
+      "lens": 50,
       "projection": "orthographic",
       "variant": "zwei-sessel-nah"
     },
@@ -958,7 +814,7 @@ window.HOUSE_DATA = {
       "id": "kueche-standard-01",
       "room": "kueche",
       "title": "Küche · Übersicht",
-      "lens": 24.0,
+      "lens": 24,
       "projection": "perspective",
       "variant": "standard"
     },
@@ -966,7 +822,7 @@ window.HOUSE_DATA = {
       "id": "kueche-standard-02",
       "room": "kueche",
       "title": "Küche · Weitwinkel",
-      "lens": 18.0,
+      "lens": 18,
       "projection": "perspective",
       "variant": "standard"
     },
@@ -974,7 +830,7 @@ window.HOUSE_DATA = {
       "id": "kueche-standard-03",
       "room": "kueche",
       "title": "Insel und Essplatz",
-      "lens": 22.0,
+      "lens": 22,
       "projection": "perspective",
       "variant": "standard"
     },
@@ -982,7 +838,7 @@ window.HOUSE_DATA = {
       "id": "kueche-standard-04",
       "room": "kueche",
       "title": "Spülbereich",
-      "lens": 28.0,
+      "lens": 28,
       "projection": "perspective",
       "variant": "standard"
     },
@@ -998,7 +854,7 @@ window.HOUSE_DATA = {
       "id": "kueche-standard-06",
       "room": "kueche",
       "title": "Kochinsel",
-      "lens": 26.0,
+      "lens": 26,
       "projection": "perspective",
       "variant": "standard"
     },
@@ -1022,7 +878,7 @@ window.HOUSE_DATA = {
       "id": "flur-eg-standard-02",
       "room": "flur-eg",
       "title": "IVAR und LINDBYN · Schrank und Spiegel",
-      "lens": 23.0,
+      "lens": 23,
       "projection": "perspective",
       "variant": "standard"
     },
@@ -1030,7 +886,7 @@ window.HOUSE_DATA = {
       "id": "flur-eg-standard-03",
       "room": "flur-eg",
       "title": "Bank und Glastür",
-      "lens": 23.0,
+      "lens": 23,
       "projection": "perspective",
       "variant": "standard"
     },
@@ -1046,7 +902,7 @@ window.HOUSE_DATA = {
       "id": "flur-eg-standard-05",
       "room": "flur-eg",
       "title": "Flur vom Wohnbereich",
-      "lens": 18.0,
+      "lens": 18,
       "projection": "perspective",
       "variant": "standard"
     },
@@ -1062,7 +918,7 @@ window.HOUSE_DATA = {
       "id": "flur-eg-standard-07",
       "room": "flur-eg",
       "title": "Anordnung im Erdgeschoss",
-      "lens": 50.0,
+      "lens": 50,
       "projection": "orthographic",
       "variant": "standard"
     },
@@ -1070,7 +926,7 @@ window.HOUSE_DATA = {
       "id": "flur-eg-standard-08",
       "room": "flur-eg",
       "title": "Treppe · Aufstieg",
-      "lens": 14.0,
+      "lens": 14,
       "projection": "perspective",
       "variant": "standard"
     },
@@ -1094,7 +950,7 @@ window.HOUSE_DATA = {
       "id": "hwr-standard-01",
       "room": "hwr",
       "title": "HWR · Blick vom Eingang",
-      "lens": 18.0,
+      "lens": 18,
       "projection": "perspective",
       "variant": "standard"
     },
@@ -1102,7 +958,7 @@ window.HOUSE_DATA = {
       "id": "hwr-standard-02",
       "room": "hwr",
       "title": "IKEA-Zeile und Siemens-Waschturm",
-      "lens": 19.0,
+      "lens": 19,
       "projection": "perspective",
       "variant": "standard"
     },
@@ -1126,7 +982,7 @@ window.HOUSE_DATA = {
       "id": "hwr-standard-05",
       "room": "hwr",
       "title": "HWR · Übersicht im Weitwinkel",
-      "lens": 18.0,
+      "lens": 18,
       "projection": "perspective",
       "variant": "standard"
     },
@@ -1142,7 +998,7 @@ window.HOUSE_DATA = {
       "id": "hwr-standard-07",
       "room": "hwr",
       "title": "HWR · Aufteilung nach Hausplan",
-      "lens": 50.0,
+      "lens": 50,
       "projection": "orthographic",
       "variant": "standard"
     },
@@ -1166,7 +1022,7 @@ window.HOUSE_DATA = {
       "id": "bad-eg-standard-01",
       "room": "bad-eg",
       "title": "Duschbad · Übersicht",
-      "lens": 22.0,
+      "lens": 22,
       "projection": "perspective",
       "variant": "standard"
     },
@@ -1174,7 +1030,7 @@ window.HOUSE_DATA = {
       "id": "bad-eg-standard-02",
       "room": "bad-eg",
       "title": "Waschtisch mit Spiegel",
-      "lens": 17.0,
+      "lens": 17,
       "projection": "perspective",
       "variant": "standard"
     },
@@ -1182,7 +1038,7 @@ window.HOUSE_DATA = {
       "id": "bad-eg-standard-03",
       "room": "bad-eg",
       "title": "Dusche",
-      "lens": 20.0,
+      "lens": 20,
       "projection": "perspective",
       "variant": "standard"
     },
@@ -1190,7 +1046,7 @@ window.HOUSE_DATA = {
       "id": "bad-eg-standard-04",
       "room": "bad-eg",
       "title": "Boden und Wand",
-      "lens": 19.0,
+      "lens": 19,
       "projection": "perspective",
       "variant": "standard"
     },
@@ -1198,7 +1054,7 @@ window.HOUSE_DATA = {
       "id": "bad-eg-standard-05",
       "room": "bad-eg",
       "title": "Duschbad · Draufsicht",
-      "lens": 50.0,
+      "lens": 50,
       "projection": "orthographic",
       "variant": "standard"
     },
@@ -1239,7 +1095,7 @@ window.HOUSE_DATA = {
       "id": "bad-eg-offen-standard-01",
       "room": "bad-eg",
       "title": "Duschbad · Übersicht",
-      "lens": 22.0,
+      "lens": 22,
       "projection": "perspective",
       "variant": "offen"
     },
@@ -1247,7 +1103,7 @@ window.HOUSE_DATA = {
       "id": "bad-eg-offen-standard-02",
       "room": "bad-eg",
       "title": "Waschtisch mit Spiegel",
-      "lens": 17.0,
+      "lens": 17,
       "projection": "perspective",
       "variant": "offen"
     },
@@ -1255,7 +1111,7 @@ window.HOUSE_DATA = {
       "id": "bad-eg-offen-standard-03",
       "room": "bad-eg",
       "title": "Dusche",
-      "lens": 20.0,
+      "lens": 20,
       "projection": "perspective",
       "variant": "offen"
     },
@@ -1263,7 +1119,7 @@ window.HOUSE_DATA = {
       "id": "bad-eg-offen-standard-04",
       "room": "bad-eg",
       "title": "Boden und Wand",
-      "lens": 19.0,
+      "lens": 19,
       "projection": "perspective",
       "variant": "offen"
     },
@@ -1271,7 +1127,7 @@ window.HOUSE_DATA = {
       "id": "bad-eg-offen-standard-05",
       "room": "bad-eg",
       "title": "Duschbad · Draufsicht",
-      "lens": 50.0,
+      "lens": 50,
       "projection": "orthographic",
       "variant": "offen"
     },
@@ -1312,7 +1168,7 @@ window.HOUSE_DATA = {
       "id": "arbeiten-alltag-01",
       "room": "arbeiten",
       "title": "Gesamtansicht",
-      "lens": 18.0,
+      "lens": 18,
       "projection": "perspective",
       "variant": "alltag"
     },
@@ -1320,7 +1176,7 @@ window.HOUSE_DATA = {
       "id": "arbeiten-alltag-02",
       "room": "arbeiten",
       "title": "Weitwinkel",
-      "lens": 16.0,
+      "lens": 16,
       "projection": "perspective",
       "variant": "alltag"
     },
@@ -1328,7 +1184,7 @@ window.HOUSE_DATA = {
       "id": "arbeiten-alltag-03",
       "room": "arbeiten",
       "title": "Arbeitsplatz",
-      "lens": 26.0,
+      "lens": 26,
       "projection": "perspective",
       "variant": "alltag"
     },
@@ -1336,7 +1192,7 @@ window.HOUSE_DATA = {
       "id": "arbeiten-alltag-04",
       "room": "arbeiten",
       "title": "Draufsicht",
-      "lens": 50.0,
+      "lens": 50,
       "projection": "orthographic",
       "variant": "alltag"
     },
@@ -1344,7 +1200,7 @@ window.HOUSE_DATA = {
       "id": "arbeiten-alltag-05",
       "room": "arbeiten",
       "title": "Vom Eingang",
-      "lens": 18.0,
+      "lens": 18,
       "projection": "perspective",
       "variant": "alltag"
     },
@@ -1376,7 +1232,7 @@ window.HOUSE_DATA = {
       "id": "arbeiten-gaeste-01",
       "room": "arbeiten",
       "title": "Gesamtansicht",
-      "lens": 18.0,
+      "lens": 18,
       "projection": "perspective",
       "variant": "gaeste"
     },
@@ -1384,7 +1240,7 @@ window.HOUSE_DATA = {
       "id": "arbeiten-gaeste-02",
       "room": "arbeiten",
       "title": "Weitwinkel",
-      "lens": 16.0,
+      "lens": 16,
       "projection": "perspective",
       "variant": "gaeste"
     },
@@ -1392,7 +1248,7 @@ window.HOUSE_DATA = {
       "id": "arbeiten-gaeste-03",
       "room": "arbeiten",
       "title": "Arbeitsplatz",
-      "lens": 26.0,
+      "lens": 26,
       "projection": "perspective",
       "variant": "gaeste"
     },
@@ -1400,7 +1256,7 @@ window.HOUSE_DATA = {
       "id": "arbeiten-gaeste-04",
       "room": "arbeiten",
       "title": "Draufsicht",
-      "lens": 50.0,
+      "lens": 50,
       "projection": "orthographic",
       "variant": "gaeste"
     },
@@ -1408,7 +1264,7 @@ window.HOUSE_DATA = {
       "id": "arbeiten-gaeste-05",
       "room": "arbeiten",
       "title": "Vom Eingang",
-      "lens": 18.0,
+      "lens": 18,
       "projection": "perspective",
       "variant": "gaeste"
     },
@@ -1424,7 +1280,7 @@ window.HOUSE_DATA = {
       "id": "kind-henrik-standard-01",
       "room": "kind-henrik",
       "title": "Vom Eingang · Weitwinkel",
-      "lens": 18.0,
+      "lens": 18,
       "projection": "perspective",
       "variant": "standard"
     },
@@ -1432,7 +1288,7 @@ window.HOUSE_DATA = {
       "id": "kind-henrik-standard-02",
       "room": "kind-henrik",
       "title": "Vom Fenster zur Spielecke",
-      "lens": 20.0,
+      "lens": 20,
       "projection": "perspective",
       "variant": "standard"
     },
@@ -1440,7 +1296,7 @@ window.HOUSE_DATA = {
       "id": "kind-henrik-standard-03",
       "room": "kind-henrik",
       "title": "Schreibtisch und Stauraum",
-      "lens": 24.0,
+      "lens": 24,
       "projection": "perspective",
       "variant": "standard"
     },
@@ -1448,7 +1304,7 @@ window.HOUSE_DATA = {
       "id": "kind-henrik-standard-04",
       "room": "kind-henrik",
       "title": "Bett unter der Dachschräge",
-      "lens": 24.0,
+      "lens": 24,
       "projection": "perspective",
       "variant": "standard"
     },
@@ -1472,7 +1328,7 @@ window.HOUSE_DATA = {
       "id": "kind-henrik-standard-07",
       "room": "kind-henrik",
       "title": "Anordnung im Hausgrundriss",
-      "lens": 24.0,
+      "lens": 24,
       "projection": "orthographic",
       "variant": "standard"
     },
@@ -1520,7 +1376,7 @@ window.HOUSE_DATA = {
       "id": "kind-freja-pax-reinsvoll-01",
       "room": "kind-freja",
       "title": "Vom Eingang · neue Aufteilung",
-      "lens": 18.0,
+      "lens": 18,
       "projection": "perspective",
       "variant": "pax-reinsvoll"
     },
@@ -1528,7 +1384,7 @@ window.HOUSE_DATA = {
       "id": "kind-freja-pax-reinsvoll-02",
       "room": "kind-freja",
       "title": "Vom Fenster zum Bett",
-      "lens": 19.0,
+      "lens": 19,
       "projection": "perspective",
       "variant": "pax-reinsvoll"
     },
@@ -1536,7 +1392,7 @@ window.HOUSE_DATA = {
       "id": "kind-freja-pax-reinsvoll-04",
       "room": "kind-freja",
       "title": "TROTTEN mit MacBook Neo und RÅSKOG",
-      "lens": 25.0,
+      "lens": 25,
       "projection": "perspective",
       "variant": "pax-reinsvoll"
     },
@@ -1544,7 +1400,7 @@ window.HOUSE_DATA = {
       "id": "kind-freja-pax-reinsvoll-05",
       "room": "kind-freja",
       "title": "Gesamter Raum",
-      "lens": 15.0,
+      "lens": 15,
       "projection": "perspective",
       "variant": "pax-reinsvoll"
     },
@@ -1552,7 +1408,7 @@ window.HOUSE_DATA = {
       "id": "kind-freja-pax-reinsvoll-06",
       "room": "kind-freja",
       "title": "Neue Anordnung im Hausgrundriss",
-      "lens": 50.0,
+      "lens": 50,
       "projection": "orthographic",
       "variant": "pax-reinsvoll"
     },
@@ -1600,7 +1456,7 @@ window.HOUSE_DATA = {
       "id": "kind-freja-pax-blumen-01",
       "room": "kind-freja",
       "title": "Vom Eingang · neue Aufteilung",
-      "lens": 18.0,
+      "lens": 18,
       "projection": "perspective",
       "variant": "pax-blumen"
     },
@@ -1608,7 +1464,7 @@ window.HOUSE_DATA = {
       "id": "kind-freja-pax-blumen-02",
       "room": "kind-freja",
       "title": "Vom Fenster zum Bett",
-      "lens": 19.0,
+      "lens": 19,
       "projection": "perspective",
       "variant": "pax-blumen"
     },
@@ -1616,7 +1472,7 @@ window.HOUSE_DATA = {
       "id": "kind-freja-pax-blumen-04",
       "room": "kind-freja",
       "title": "TROTTEN mit MacBook Neo und RÅSKOG",
-      "lens": 25.0,
+      "lens": 25,
       "projection": "perspective",
       "variant": "pax-blumen"
     },
@@ -1624,7 +1480,7 @@ window.HOUSE_DATA = {
       "id": "kind-freja-pax-blumen-05",
       "room": "kind-freja",
       "title": "Gesamter Raum",
-      "lens": 15.0,
+      "lens": 15,
       "projection": "perspective",
       "variant": "pax-blumen"
     },
@@ -1632,7 +1488,7 @@ window.HOUSE_DATA = {
       "id": "kind-freja-pax-blumen-06",
       "room": "kind-freja",
       "title": "Neue Anordnung im Hausgrundriss",
-      "lens": 50.0,
+      "lens": 50,
       "projection": "orthographic",
       "variant": "pax-blumen"
     },
@@ -1688,7 +1544,7 @@ window.HOUSE_DATA = {
       "id": "kind-freja-stuva-malm-01",
       "room": "kind-freja",
       "title": "Vom Eingang zur Schrankwand",
-      "lens": 18.0,
+      "lens": 18,
       "projection": "perspective",
       "variant": "stuva-malm"
     },
@@ -1696,7 +1552,7 @@ window.HOUSE_DATA = {
       "id": "kind-freja-stuva-malm-02",
       "room": "kind-freja",
       "title": "Vom Fenster zum Bett",
-      "lens": 19.0,
+      "lens": 19,
       "projection": "perspective",
       "variant": "stuva-malm"
     },
@@ -1704,7 +1560,7 @@ window.HOUSE_DATA = {
       "id": "kind-freja-stuva-malm-04",
       "room": "kind-freja",
       "title": "TROTTEN mit MacBook Neo und RÅSKOG",
-      "lens": 25.0,
+      "lens": 25,
       "projection": "perspective",
       "variant": "stuva-malm"
     },
@@ -1712,7 +1568,7 @@ window.HOUSE_DATA = {
       "id": "kind-freja-stuva-malm-05",
       "room": "kind-freja",
       "title": "Gesamter Raum",
-      "lens": 15.0,
+      "lens": 15,
       "projection": "perspective",
       "variant": "stuva-malm"
     },
@@ -1720,7 +1576,7 @@ window.HOUSE_DATA = {
       "id": "kind-freja-stuva-malm-06",
       "room": "kind-freja",
       "title": "Anordnung im Hausgrundriss",
-      "lens": 50.0,
+      "lens": 50,
       "projection": "orthographic",
       "variant": "stuva-malm"
     },
@@ -1736,7 +1592,7 @@ window.HOUSE_DATA = {
       "id": "schlafen-v4-01",
       "room": "schlafen",
       "title": "Vom Eingang · Weitwinkel",
-      "lens": 18.0,
+      "lens": 18,
       "projection": "perspective",
       "variant": "standard"
     },
@@ -1744,7 +1600,7 @@ window.HOUSE_DATA = {
       "id": "schlafen-v4-02",
       "room": "schlafen",
       "title": "Vom Fenster zur Nische",
-      "lens": 19.0,
+      "lens": 19,
       "projection": "perspective",
       "variant": "standard"
     },
@@ -1752,7 +1608,7 @@ window.HOUSE_DATA = {
       "id": "schlafen-v4-03",
       "room": "schlafen",
       "title": "MALM 180 × 200 unter der Schräge",
-      "lens": 22.0,
+      "lens": 22,
       "projection": "perspective",
       "variant": "standard"
     },
@@ -1760,7 +1616,7 @@ window.HOUSE_DATA = {
       "id": "schlafen-v4-04",
       "room": "schlafen",
       "title": "PAX und Arbeitsecke",
-      "lens": 18.0,
+      "lens": 18,
       "projection": "perspective",
       "variant": "standard"
     },
@@ -1768,7 +1624,7 @@ window.HOUSE_DATA = {
       "id": "schlafen-v4-05",
       "room": "schlafen",
       "title": "Großer PAX · GULLABERG in Weiß",
-      "lens": 18.0,
+      "lens": 18,
       "projection": "perspective",
       "variant": "standard"
     },
@@ -1776,7 +1632,7 @@ window.HOUSE_DATA = {
       "id": "schlafen-v4-06",
       "room": "schlafen",
       "title": "Arbeitsnische mit schwebender Birkenplatte",
-      "lens": 25.0,
+      "lens": 25,
       "projection": "perspective",
       "variant": "standard"
     },
@@ -1784,7 +1640,7 @@ window.HOUSE_DATA = {
       "id": "schlafen-v4-07",
       "room": "schlafen",
       "title": "Aufteilung im Hausgrundriss",
-      "lens": 50.0,
+      "lens": 50,
       "projection": "orthographic",
       "variant": "standard"
     },
@@ -2033,7 +1889,7 @@ window.HOUSE_DATA = {
       "id": "flur-og-standard-01",
       "room": "flur-og",
       "title": "Flur · Übersicht",
-      "lens": 22.0,
+      "lens": 22,
       "projection": "perspective",
       "variant": "standard"
     },
@@ -2041,7 +1897,7 @@ window.HOUSE_DATA = {
       "id": "flur-og-standard-02",
       "room": "flur-og",
       "title": "Flur · Weitwinkel",
-      "lens": 18.0,
+      "lens": 18,
       "projection": "perspective",
       "variant": "standard"
     },
@@ -2049,7 +1905,7 @@ window.HOUSE_DATA = {
       "id": "flur-og-standard-03",
       "room": "flur-og",
       "title": "Treppenankunft",
-      "lens": 25.0,
+      "lens": 25,
       "projection": "perspective",
       "variant": "standard"
     },
@@ -2057,7 +1913,7 @@ window.HOUSE_DATA = {
       "id": "flur-og-standard-04",
       "room": "flur-og",
       "title": "Blick die Treppe hinunter",
-      "lens": 18.0,
+      "lens": 18,
       "projection": "perspective",
       "variant": "standard"
     },
@@ -2073,7 +1929,7 @@ window.HOUSE_DATA = {
       "id": "grundrisse-standard-01",
       "room": "grundrisse",
       "title": "Erdgeschoss · Grundriss",
-      "lens": 24.0,
+      "lens": 24,
       "projection": "orthographic",
       "variant": "standard"
     },
@@ -2081,7 +1937,7 @@ window.HOUSE_DATA = {
       "id": "grundrisse-standard-02",
       "room": "grundrisse",
       "title": "Obergeschoss · Grundriss",
-      "lens": 24.0,
+      "lens": 24,
       "projection": "orthographic",
       "variant": "standard"
     },
@@ -2089,7 +1945,7 @@ window.HOUSE_DATA = {
       "id": "grundrisse-standard-03",
       "room": "grundrisse",
       "title": "Erdgeschoss · räumliche Übersicht",
-      "lens": 24.0,
+      "lens": 24,
       "projection": "orthographic",
       "variant": "standard"
     },
@@ -2097,7 +1953,7 @@ window.HOUSE_DATA = {
       "id": "grundrisse-standard-04",
       "room": "grundrisse",
       "title": "Obergeschoss · räumliche Übersicht",
-      "lens": 24.0,
+      "lens": 24,
       "projection": "orthographic",
       "variant": "standard"
     }
