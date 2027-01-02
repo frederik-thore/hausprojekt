@@ -6,6 +6,7 @@ if(D.version===125){
   D.version=129;
 }
 configureHall(D);
+configureHenrik(D);
 function showerNote(){
   return `<section class="bath-study" aria-label="Durchgänge im Duschbad">
     <div><h3>Dusche mit 35 cm Festglas</h3>
@@ -24,7 +25,7 @@ let visibleViews=[],current=null,floor='Alle',lens='all',lastFocus=null;
 function asset(v,thumb=false){
   const egOverview=['flur-eg-standard-07','grundrisse-standard-01','grundrisse-standard-03'].includes(v.id);
   const updatedFloorPlan=['grundrisse-standard-02','grundrisse-standard-04'].includes(v.id);
-  const version=v.room==='flur-og'?'20261231b':egOverview?'20261230f':v.room==='bad-eg'?'20261230e':v.room==='bad-og'||updatedFloorPlan?'20261213f':'20261213b';
+  const version=v.room==='kind-henrik'?'148':v.room==='flur-og'?'20261231b':egOverview?'20261230f':v.room==='bad-eg'?'20261230e':v.room==='bad-og'||updatedFloorPlan?'20261213f':'20261213b';
   return `images/${v.id}${thumb?'-thumb':''}.webp?v=${version}`;
 }
 const optics=v=>v.projection==='orthographic'?'Orthografisch':`${v.lens} mm`;
